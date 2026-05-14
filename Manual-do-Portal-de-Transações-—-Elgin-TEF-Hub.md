@@ -58,3 +58,40 @@ Após definir a senha e acessar o portal pela primeira vez, será necessário re
 Nos próximos logins, além do usuário e senha, será solicitado o código gerado pelo aplicativo autenticador cadastrado.
 
 Esse código é atualizado automaticamente a cada poucos segundos no aplicativo MFA.
+
+---
+
+# 6. Cadastro de Usuário para o Cliente Final
+
+A revenda poderá realizar o cadastro de usuários para seus clientes através do menu de gerenciamento de clientes no portal.
+
+## Passo a passo
+
+1. No menu lateral esquerdo, acessar:
+
+   **Clientes**
+
+2. Na tela de clientes, utilize o campo de filtro para localizar o cliente desejado.
+
+3. Após localizar o cliente, na coluna **Ações**, clique no ícone de **três pontinhos**.
+
+4. Selecione a opção:
+
+   **Detalhes Estabelecimento**
+
+5. Ao abrir a tela de detalhes do estabelecimento, acesse a aba:
+
+   **Usuários**
+
+6. Clique no botão:
+
+   **Adicionar Novo Usuário**
+
+7. Preencha as informações solicitadas para o novo usuário.
+
+8. Após concluir o cadastro, o usuário receberá um e-mail para:
+   - Criar/alterar a senha;
+   - Realizar o primeiro acesso ao portal;
+   - Configurar o MFA (autenticação em dois fatores).
+
+> O usuário cadastrado terá acesso apenas às informações e transações vinculadas ao estabelecimento correspondente.
