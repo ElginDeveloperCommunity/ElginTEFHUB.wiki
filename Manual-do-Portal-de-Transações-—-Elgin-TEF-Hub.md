@@ -61,7 +61,7 @@ Esse código é atualizado automaticamente a cada poucos segundos no aplicativo 
 
 ---
 
-# 6. Cadastro de Usuário para o Cliente Final
+## 6. Cadastro de Usuário para o Cliente Final
 
 A revenda poderá realizar o cadastro de usuários para seus clientes através do menu de gerenciamento de clientes no portal.
 
@@ -98,7 +98,7 @@ A revenda poderá realizar o cadastro de usuários para seus clientes através d
 
 ---
 
-# 7. Cadastro de Usuários da Revenda
+## 7. Cadastro de Usuários da Revenda
 
 A revenda também poderá realizar o cadastro de usuários internos para seus próprios funcionários.
 
