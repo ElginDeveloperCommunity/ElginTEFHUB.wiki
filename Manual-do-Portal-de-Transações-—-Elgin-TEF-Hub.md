@@ -95,3 +95,32 @@ A revenda poderá realizar o cadastro de usuários para seus clientes através d
    - Configurar o MFA (autenticação em dois fatores).
 
 > O usuário cadastrado terá acesso apenas às informações e transações vinculadas ao estabelecimento correspondente.
+
+---
+
+# 7. Cadastro de Usuários da Revenda
+
+A revenda também poderá realizar o cadastro de usuários internos para seus próprios funcionários.
+
+## Passo a passo
+
+1. No menu lateral esquerdo, acessar:
+
+   **Minha Empresa**
+
+2. Ao abrir a tela, acessar a aba:
+
+   **Usuários**
+
+3. Clique no botão:
+
+   **Adicionar Novo Usuário**
+
+4. Preencha as informações do funcionário que será cadastrado.
+
+5. Após concluir o cadastro, o usuário receberá um e-mail para:
+   - Criar/alterar a senha;
+   - Realizar o primeiro acesso ao portal;
+   - Configurar o MFA (autenticação em dois fatores).
+
+> Os usuários cadastrados pela revenda terão acesso ao portal conforme as permissões definidas durante o cadastro.
