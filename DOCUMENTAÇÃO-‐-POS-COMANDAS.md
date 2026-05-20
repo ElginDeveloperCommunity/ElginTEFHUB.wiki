@@ -27,7 +27,7 @@ Agora que você já entendeu um pouco como funciona a nossa solução POS COMAND
 ## 1. Configurando a ambiente
 
    Para iniciar você precisa ter uma SMARTPOS de produção dos modelos/adquirência mencionadas acima. 
-Com a SmartPOS em mãos, acione o time de integração pelo whatsapp _11 998519559_ para liberação do token para desenvolvimento.
+Com a SmartPOS em mãos, acione o time de integração pelo whatsapp _11 998519559_ para liberação do token de 4 digitos para.
 
 **Observação importante:** A SMARTPOS da PagSeguro e Stone, é necessário solicitar a liberação da aplicação junto a adquirência. Para isso, passe ao time de integração a informação abaixo:
 
