@@ -28,6 +28,7 @@ Agora que você já entendeu um pouco como funciona a nossa solução POS COMAND
 
    Para iniciar você precisa ter uma SMARTPOS de produção dos modelos/adquirência mencionadas acima. 
 Com a SmartPOS em mãos, acione o time de integração pelo whatsapp _11 998519559_ para liberação do token de 4 digitos para desenvolvimento. Senha padrão de ativação: 12345
+Você també receberá o token bear de 293 caracteres que deverá configurar no seu sistema para envio das requisições. 
 
 **Observação importante:** A SMARTPOS da PagSeguro e Stone, é necessário solicitar a liberação da aplicação junto a adquirência. Para isso, passe ao time de integração a informação abaixo:
 
