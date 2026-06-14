@@ -91,9 +91,6 @@
 
 ---
 
-Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)
-<br/>
-
 Abraço e até a próxima.<br/>
 Rafael Pessoa <br/>
 Equipe TEF Hub
