@@ -48,7 +48,13 @@
 3. Informar na POS o **token de homologação**: `NL1E` e senha: 12345.
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/189a68e1-e5fe-4781-9447-8f20afa1a3c0" />
 
-4. Acessar o menu da aplicação (ícone de três linhas), conforme ilustrado na imagem abaixo, e encaminhar ao suporte uma fotografia nítida para fins de cadastro.
+4. Acessar o menu da aplica
+ção (ícone de três linhas) no canto inferior esquerdo, conforme ilustrado na imagem abaixo, e encaminhar ao suporte uma fotografia nítida para fins de cadastro.
+
+<img width="491" height="475" alt="image" src="https://github.com/user-attachments/assets/4c61e143-52f6-4e0b-8e5d-9057dd94ee16" />
+
+
+
 5. Após a liberação pelo suporte técnico, efetuar a instalação da versão **04.02.01** do **Elgin TEF Hub**, disponível no link indicado. 
 [Instaladores POS PIN](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/tree/master/ELGIN%20TEF%20HUB/instaladores%20POS%20PINhttps://github.com/ElginDeveloperCommunity/ElginTEFHUB/tree/master/ELGIN%20TEF%20HUB/instaladores%20POS%20PIN)
 
