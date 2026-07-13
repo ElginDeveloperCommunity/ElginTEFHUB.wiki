@@ -22,6 +22,17 @@ Destina-se a desenvolvedores e integradores que necessitam incorporar funcionali
 
 <img width="262" height="416" alt="adquirencias" src="https://github.com/user-attachments/assets/5e6ef6f7-0129-448b-b6da-62bb7e85b840" />
 
+# OBS: Apos a finalização do desenvolvimento será necessario preencher o roteiro de homologação e enviar ao time de homologação para analise. 
+
+# Roteiro Homologação POS COMANDA: https://elginposcomanda.netlify.app/
+
+O roteiro deverá ser enviado aos emails: thais.santos@elgin.com.br, juliana.lange@elgin.com.br, felipe.moreira@elgin.com.br e marlon.muniz@elgin.com.br
+
+Colocar no titulo do email: ROTEIRO POS COMANDA e o seu CNPJ
+# Exemplo: ROTEIRO POS COMANDA 14200166000166
+
+Será necessario enviar também um video mostrando o seu sistema realizando uma venda ou multiplas vendas quando aplicado e um cancelamento.
+
 Agora que você já entendeu um pouco como funciona a nossa solução POS COMANDAS vamos começar!!
 
 ## 1. Configurando a ambiente
