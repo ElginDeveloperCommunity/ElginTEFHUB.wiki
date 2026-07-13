@@ -31,9 +31,9 @@ thais.santos@elgin.com.br, juliana.lange@elgin.com.br, felipe.moreira@elgin.com.
 ****Roteiro Homologação POS COMANDA:**** https://elginposcomanda.netlify.app/
 
 
+**OBS:** Colocar no titulo do email, ROTEIRO POS COMANDA e o seu CNPJ
 
-Colocar no titulo do email: ROTEIRO POS COMANDA e o seu CNPJ
-Exemplo: ROTEIRO POS COMANDA 14200166000166
+**Exemplo:** ROTEIRO POS COMANDA 14200166000166
 
 
 
