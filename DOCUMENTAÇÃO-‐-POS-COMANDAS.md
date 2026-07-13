@@ -24,11 +24,11 @@ Destina-se a desenvolvedores e integradores que necessitam incorporar funcionali
 
 ### Roteiro de Homologação POS COMANDA
 
-Apos a finalização do desenvolvimento será necessario preencher o roteiro de homologação e gravar video mostrando o seu sistema realizando uma venda ou multiplas vendas quando aplicado e um cancelamentoe. O roteiro e video deverá ser enviado para os emails abaixo:
+Apos a finalização do desenvolvimento será necessario preencher o roteiro de homologação e gravar video mostrando o seu sistema realizando uma venda ou multiplas vendas quando aplicado e um cancelamento. O roteiro e video deverá ser enviado para os emails abaixo:
 
 thais.santos@elgin.com.br, juliana.lange@elgin.com.br, felipe.moreira@elgin.com.br e marlon.muniz@elgin.com.br 
 
-Roteiro Homologação POS COMANDA: https://elginposcomanda.netlify.app/
+****Roteiro Homologação POS COMANDA:**** https://elginposcomanda.netlify.app/
 
 
 
