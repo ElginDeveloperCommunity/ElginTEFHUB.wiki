@@ -74,7 +74,7 @@ Toda requisição em homologação você usará a URL base descrita abaixo:
 
 Permite registrar uma URL para recebimento automático de eventos transacionais.
 
-`POST https://hml-elginpay-cap-core-gsfsbndphncyamdz.brazilsouth-01.azurewebsites.net/api/v1/Estabelecimento/`
+`POST https://hml-elginpay-cap-core-gsfsbndphncyamdz.brazilsouth-01.azurewebsites.net/api/v1/Estabelecimento/webhook`
 `Authorization: Bearer {token}`
 `Content-Type: application/json`
 
