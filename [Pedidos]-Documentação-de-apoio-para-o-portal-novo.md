@@ -4,28 +4,28 @@
 <br/>
 
 ## 👥 Inclusão e Edição de Usuários
-[Inclusão e Edição de Usuários Portal Elgin.pdf](https://github.com/user-attachments/files/30058617/Inclusao.e.Edicao.de.Usuarios.Portal.Elgin.pdf)
+[Inclusão e Edição de Usuários Portal Elgin 2.pdf](https://github.com/user-attachments/files/30141093/Inclusao.e.Edicao.de.Usuarios.Portal.Elgin.2.pdf)
 <br/>
 <br/>
 <br/>
 
 
 ## 📈 Cadastro de clientes
-[Cadastro de Clientes Portal Elgin.pdf](https://github.com/user-attachments/files/30058750/Cadastro.de.Clientes.Portal.Elgin.pdf)
+[Cadastro de Clientes Portal Elgin 2.pdf](https://github.com/user-attachments/files/30141102/Cadastro.de.Clientes.Portal.Elgin.2.pdf)
 <br/>
 <br/>
 <br/>
 
 
 ## ✅ Cadastro de pedidos
-[Cadastro de Pedido Portal Elgin.pdf](https://github.com/user-attachments/files/30058844/Cadastro.de.Pedido.Portal.Elgin.pdf)
+[Cadastro de Pedido Portal Elgin 2.pdf](https://github.com/user-attachments/files/30141109/Cadastro.de.Pedido.Portal.Elgin.2.pdf)
 <br/>
 <br/>
 <br/>
 
 
 ## ❌ Cancelamento de pedidos
-[Cancelamento de Pedidos Portal Elgin.pdf](https://github.com/user-attachments/files/30058846/Cancelamento.de.Pedidos.Portal.Elgin.pdf)
+[Cancelamento de Pedidos Portal Elgin 2.pdf](https://github.com/user-attachments/files/30141144/Cancelamento.de.Pedidos.Portal.Elgin.2.pdf)
 <br/>
 <br/>
 <br/>
