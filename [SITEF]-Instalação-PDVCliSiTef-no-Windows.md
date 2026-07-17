@@ -3,6 +3,9 @@
 Para a automação comercial comunicar-se com TEF, comumente é utilizada integração via biblioteca ou troca de arquivos.<br/>
 Casos nos quais a automação comercial utiliza troca de arquivos junto a SITEF (Cloud), era utilizado o Client Modular. **Agora está disponível o PDVCliSiTef❗**A evolução do Modular.
 
+**OBS: O MODULAR FOI TOTALMENTE DESCONTINUADO PELA FISERV.**
+
+
 🔹A título de uso (visão do cliente) continua da mesma forma, apresentando uma tela de controle e visualização do status da operação transacional/administrativa.
 
 🔥 Neste tópico focaremos no procedimento de instalação do PDVCliSiTef 👇
