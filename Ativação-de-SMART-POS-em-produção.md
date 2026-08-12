@@ -66,7 +66,7 @@ OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".
 Apos instalada a aplicação, vá na tela inicial da SMART POS e localize a aplicação SMART TEF como mostra na tela abaixo:
 
 
-<img width="350" height="400" alt="app" src="https://github.com/user-attachments/assets/86685f79-3b33-4ca2-b3d0-3ec909f744d2" />
+<img width="350" height="300 alt="app" src="https://github.com/user-attachments/assets/86685f79-3b33-4ca2-b3d0-3ec909f744d2" />
 
 
 ## Ativando a aplicação SMART TEF
@@ -74,7 +74,7 @@ Apos instalada a aplicação, vá na tela inicial da SMART POS e localize a apli
 Abra a aplicação SMART TEF e siga a ordem de ativação usando o Token e senha que você coletou no portal de pedidos.
 
 
-<img width="500" height="100" alt="e7fd66a3-67f3-4166-9dd6-67888d5f2a53" src="https://github.com/user-attachments/assets/93cd3f4b-d5cf-4327-a5f9-9370800a0706" />
+<img width="500" height="1000" alt="e7fd66a3-67f3-4166-9dd6-67888d5f2a53" src="https://github.com/user-attachments/assets/93cd3f4b-d5cf-4327-a5f9-9370800a0706" />
 
 
 
