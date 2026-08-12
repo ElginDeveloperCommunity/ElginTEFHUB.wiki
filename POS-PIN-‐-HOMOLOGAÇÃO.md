@@ -11,7 +11,7 @@
 
 ## Procedimento de Homologação
 
-1. Para POS das adquirentes **Stone** ou **PagSeguro**, é obrigatório o acionamento prévio do suporte técnico.
+1. Para POS das adquirentes **Stone** , **PagSeguro** ou **PIC PAY**  é obrigatório o acionamento prévio do suporte técnico.
 2. Realizar a instalação do aplicativo **Smart TEF** na POS.
 3. Informar na POS o **token de homologação**: `NL1E` e senha: 12345.
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/189a68e1-e5fe-4781-9447-8f20afa1a3c0" />
