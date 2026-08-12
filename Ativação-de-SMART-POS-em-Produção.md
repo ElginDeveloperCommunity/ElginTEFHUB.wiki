@@ -12,9 +12,9 @@ Segue abaixo a lista de adquirencias/modelos que seu cliente pode utilizar.
 <img width="350" height="400" alt="804e85ed-95ee-402d-b3e4-4045a6223727" src="https://github.com/user-attachments/assets/84f41a48-9baa-4bbb-93cb-2839b893ded2" />
 
 
-**### ATENÇÃO 💡💡**
+### ATENÇÃO 💡💡
 
-``A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
+### A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
 Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 
@@ -52,11 +52,9 @@ De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY precisa de 
 
 Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
 
+<img width="1024" height="1489" alt="WhatsApp Image 2026-08-12 at 15 48 22" src="https://github.com/user-attachments/assets/8daa5352-26f2-4e49-a991-68cf7dee14b9" />
 
-<img width="1024" height="1536" alt="7f866bb7-52a5-4abc-ad60-17266471543c" src="https://github.com/user-attachments/assets/01b8e3c9-d3d3-4c21-98db-58b0c39c14a7" />
 
-
-**OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".**
 
 ## Localizando a aplicação após instalação:
 
