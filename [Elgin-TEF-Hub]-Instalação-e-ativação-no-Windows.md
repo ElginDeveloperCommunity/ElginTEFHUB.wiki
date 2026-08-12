@@ -84,7 +84,7 @@
 
 ➡️ Desta forma o download será efetivado no computador.
 
-## 🔌📄 Instalando o TEF Hub
+## 🔌📄 Instalando o Elgin TEF Hub
 
 1️⃣ Selecione **"Abrir arquivo"**:
 
@@ -126,7 +126,7 @@
 <img width="723" height="510" alt="image" src="https://github.com/user-attachments/assets/294761eb-dd90-423a-b44e-b47749b1515e" /><br/>
 
 
-## ⚙ Configurando o TEF Hub
+## ⚙ Configurando o Elgin TEF Hub
 
 1️⃣ Após o computador ser reiniciado, selecione o ícone de bandeira do Windows (**Passo 1**), no campo de digitação, digite "**Explorador de Arquivos**" (**Passo 2**) e em seguida, clique em "**Abrir**" (**Passo 3**).
 
