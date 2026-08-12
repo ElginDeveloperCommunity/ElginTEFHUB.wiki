@@ -50,12 +50,12 @@ De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY tem um proc
 Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
 
 
-<img width="1280" height="640" alt="1f083388-dc8f-406f-bac4-991c4dcbddac" src="https://github.com/user-attachments/assets/0129ff61-f2c9-47a9-af6e-6433691a2a35" />
+<img width="1200" height="640" alt="1f083388-dc8f-406f-bac4-991c4dcbddac" src="https://github.com/user-attachments/assets/0129ff61-f2c9-47a9-af6e-6433691a2a35" />
 
 
 
-Para as outras adquirencias, basta entrar na loja de aplicativos e baixar a aplicação "smart tef".
-OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".
+### Para as outras adquirencias, basta entrar na loja de aplicativos e baixar a aplicação "smart tef".
+### OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".
 
 ## Localizando a aplicação apos instalação:
 
