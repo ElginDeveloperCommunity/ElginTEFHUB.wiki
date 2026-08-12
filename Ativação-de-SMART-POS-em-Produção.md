@@ -7,9 +7,8 @@ O primeiro passo é você cadastrar o pedido de seu cliente no [Portal de Pedido
 
 Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o documento de apoio  [clicando aqui](https://github.com/user-attachments/files/30273661/Cadastro.de.Pedido.Portal.Elgin.3.pdf)
 
-Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? 
+### Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? 
 
-## **Lista SMART POS Homologadas**
 
 
 <img width="350" height="400" alt="804e85ed-95ee-402d-b3e4-4045a6223727" src="https://github.com/user-attachments/assets/84f41a48-9baa-4bbb-93cb-2839b893ded2" />
