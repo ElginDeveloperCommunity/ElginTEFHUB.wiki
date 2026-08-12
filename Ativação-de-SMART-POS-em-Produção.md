@@ -56,7 +56,7 @@ Apos a aplicação liberada para baixar a aplicação siga os seguintes passos d
 
 
 
-## Localizando a aplicação após instalação:
+## 🔎 Localizando a aplicação após instalação:
 
 Apos instalada a aplicação, vá na tela inicial da SMART POS e localize a aplicação SMART TEF, ou SMART TEF MOBI no caso da adquirencia REDE como mostra na tela abaixo:
 
