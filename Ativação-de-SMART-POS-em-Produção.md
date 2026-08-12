@@ -27,7 +27,7 @@ Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 
 Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial clique na guia "Mensagens" como mostra o exemplo abaixo:
 
-<img width="1100 height="400" alt="WhatsApp Image 2026-08-12 at 13 18 11" src="https://github.com/user-attachments/assets/4086176c-8302-44c6-8b38-456cf250b259" />
+<img width="1100" height="400" alt="WhatsApp Image 2026-08-12 at 13 18 11" src="https://github.com/user-attachments/assets/4086176c-8302-44c6-8b38-456cf250b259" />
 
 
 Apos isso aparecerá no corpo da mensagem as informações que você precisa. Mas atenção é preciso ler atentamente as informações. 
