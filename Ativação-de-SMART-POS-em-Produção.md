@@ -46,20 +46,17 @@ Uma observação, essa informação só aparecerá apos o seu pedido ser process
 
 ##  - Baixando a aplicação SMART TEF na SMART POS.
 
-De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY tem um processo diferente para baixar a aplicação, pois como dito anteriormente precisamos primeiro liberar junto a adquirencia. 
+De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação confirme mencionado anteriormente. 
 
 Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
 
 
-<img width="1200" height="640" alt="1f083388-dc8f-406f-bac4-991c4dcbddac" src="https://github.com/user-attachments/assets/0129ff61-f2c9-47a9-af6e-6433691a2a35" />
+<img width="1024" height="1536" alt="7f866bb7-52a5-4abc-ad60-17266471543c" src="https://github.com/user-attachments/assets/01b8e3c9-d3d3-4c21-98db-58b0c39c14a7" />
 
 
-
-
-**Para as outras adquirencias, basta entrar na loja de aplicativos e baixar a aplicação "smart tef".**
 **OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".**
 
-## Localizando a aplicação apos instalação:
+## Localizando a aplicação após instalação:
 
 Apos instalada a aplicação, vá na tela inicial da SMART POS e localize a aplicação SMART TEF, ou SMART TEF MOBI no caso da adquirencia REDE como mostra na tela abaixo:
 
