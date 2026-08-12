@@ -5,19 +5,87 @@
 
 **Este tópico aborda os procedimentos referentes ao download, instalação e ativação do TEF Hub no computador!** 🖥️
 
+## 📝 Requisitos mínimos
+💻 Possuir o Sistema Operacional Windows 10 ou Windows 11 instalado no computador<br/>
+📂 Conta do usuário no Windows possuir acesso à leitura, gravação e escrita de arquivos <br/>
+🛜 Acesso à internet <br/>
+🌐 Acesso à um navegador de internet (Exemplo: Microsoft Edge, Google Chrome, Firefox Mozilla e entre outros) <br/>
+ℹ️ Informação de qual é o CNPJ será utilizado no TEF <br/>
+🔎 Informação se o Sistema de vendas utiliza TEF versão x86 (x32) ou x64. Caso não saiba, consulte seu fornecedor de sistema de vendas <br/>
+
 > [!NOTE]  
 > 💡 A arquitetura (x86 ou x64) do executável do pacote TEF Hub **refere-se a qual o sistema de vendas foi compilado**, **não ao sistema operacional (Windows)** utilizado.
 
-## ️📩 Download do TEF Hub
+## ️📩 Download do Elgin TEF Hub
+❗ Abra o navegador de internet de sua preferência. **Aqui utilizaremos o Microsoft Edge.**<br/>
+### 🌍 Abrindo o navegador de Internet 
 
-Via o Github Elgin (https://github.com/ElginDeveloperCommunity), selecione as opções:
+1️⃣ No computador com acesso à internet, selecione o ícone de bandeira do Windows (**Passo 1**), no campo de digitação, digite "Microsoft Edge" (**Passo 2**) e em seguida, clique em "Abrir" (**Passo 3**). <br/>
+<img width="1205" height="707" alt="image" src="https://github.com/user-attachments/assets/6ad6220b-985f-4c1f-a845-ccb604d9a623" /><br/>
 
-➡ `ElginTEFHUB` 👉 `ELGIN TEF HUB` 👉 `Instaladores Windows` 👉 `86Elgin TEFHUB-v<xx.xx.xx>.exe` **ou** `64Elgin TEFHUB-v<xx.xx.xx>.exe` 👉 **`View raw`**, assim o download será iniciado.
+### 📡 Acessando o Github Elgin 
 
-🔹Exemplo da tela a selecionar "View Raw" (Instalador x86):
-<img width="1049" height="210" alt="image" src="https://github.com/user-attachments/assets/a31e3df2-f0ce-4140-84e2-33b7970faaa3" /><br/>
+2️⃣ Com o navegador Microsoft Edge aberto, busque por "**Github Elgin**" na barra de pesquisa.<br/>
+<img width="1361" height="301" alt="image" src="https://github.com/user-attachments/assets/a4543a80-1794-49f7-ad0c-b9fa4345e90c" /><br/>
+
+3️⃣ Em seguida, clique na tecla 'Enter' do seu teclado.<br/><br/>
+<img width="240" height="360" alt="image" src="https://github.com/user-attachments/assets/28754a94-e568-4c86-938d-3bda2a8feb62" /><br/>
+
+4️⃣ Clique em "Automação Elgin/Bematech ElginDeveloperCommunity - Github" Link: (https://github.com/ElginDeveloperCommunity):<br/>
+<img width="839" height="399" alt="image" src="https://github.com/user-attachments/assets/e162d8d9-aaa4-4aa6-852e-913cbdb1fadf" /><br/>
+
+### 🔍 Encontrando o instalador Elgin TEF Hub
+
+1️⃣ Clique em "ElginTEFHUB":
+<img width="1362" height="499" alt="image" src="https://github.com/user-attachments/assets/91911592-cc71-4931-b9ac-2f6dc2804e42" /><br/>
+
+2️⃣ Clique em "ELGIN TEF HUB":
+<img width="1364" height="472" alt="image" src="https://github.com/user-attachments/assets/11c13f77-5acc-4194-abb9-4ef0d7ddffe9" /><br/>
+
+3️⃣ Clique em "Instaladores Windows":
+<img width="1345" height="469" alt="image" src="https://github.com/user-attachments/assets/22df554a-1597-4889-a2a4-58fdf3a9511a" /><br/><br/>
+
+### 🔻 Realizando o download do instalador Elgin TEF Hub
+
+> [!IMPORTANT]  
+> 🚨 IMPORTANTE❗ Neste passo, é necessário que saiba qual arquitetura TEF (x86 ou x64) seu sistema de vendas utiliza. Caso não saiba, consulte o fornecedor do seu sistema de vendas.
+> **Neste exemplo, utilizaremos a versão x86.**
+<br/><br/>
+
+🚨 Caso seu sistema de vendas utilize TEF x86/x32, selecione **`[86Elgin TEFHUB-vxx.xx.xx.exe]`**<br/>
+🚨 Caso seu sistema de vendas utilize TEF x64, selecione **`[64Elgin TEFHUB-vxx.xx.xx.exe]`**
+<br/>
+
+1️⃣ **Neste exemplo, utilizaremos a versão x86. Caso utilize a versão x64, siga o mesmo passo, porém selecionando a opção [64Elgin TEFHUB-vxx.xx.xx.exe]**. <br/>‼️ Aqui selecionamos **"[86Elgin TEFHUB-vxx.xx.xx.exe]"**<br/><br/>
+<img width="1333" height="375" alt="image" src="https://github.com/user-attachments/assets/9d7c4f68-e791-4d38-be36-d2523e505cf8" /><br/>
+
+2️⃣ Em seguida, a opção `"View raw"` <br/>
+
+<img width="1029" height="232" alt="image" src="https://github.com/user-attachments/assets/a41f9137-ff8f-4f81-a249-b254580f3d6d" /><br/>
+
+3️⃣ E o download será iniciado:<br/>
+
+<img width="1359" height="492" alt="image" src="https://github.com/user-attachments/assets/de19ba17-7a9f-407b-9137-afa080e4db7e" /><br/>
+
+👉 **Caso após o download ser finalizado, seja apresentada a mensagem **"86Elgin TEFHUB-vxx.xx.xx.exe normalmente não é baixado. Verifique se você confia 86Elgin TEFHUB-vxx.xx.xx.exe antes de abri-lo."**:**<br/>
+<img width="373" height="248" alt="image" src="https://github.com/user-attachments/assets/d880ab60-0d5c-464f-831d-8b11d53a93ac" /><br/>
+
+👇 Siga o tópico a Em caso de erro no Download. <br/> Caso não seja apresentado erro, siga o tópico Instalando o TEF Hub.<br/>
+
+## ❌ Em caso de erro no Download
+### ⚠️ Confirmação de download
+
+➡️ Selecione os 3 pontinhos (**"..."**) e **"Manter"**:<br/>
+<img width="519" height="364" alt="image" src="https://github.com/user-attachments/assets/6deb26a2-b5b4-4205-a656-9062ceab8329" /><br/>
+
+➡️ Feito isso, selecione a setinha presente em **"Excluir"** e em seguida, **"Manter mesmo assim"**:<br/>
+<img width="447" height="571" alt="image" src="https://github.com/user-attachments/assets/4d32c37f-7e53-4537-89d4-1d77fd8d738e" /><br/>
+
+➡️ Desta forma o download será efetivado no computador.
 
 ## 🔌📄 Instalando o TEF Hub
+1️⃣ Selecione 
+
 
 1️⃣ Ao iniciar o instalador TEF Hub, será apresentada a tela **informativa** referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. Para avançar, selecione "OK":
 
