@@ -86,7 +86,7 @@
 
 ## 🔌📄 Instalando o Elgin TEF Hub
 
-1️⃣ Selecione **"Abrir arquivo"**:
+1️⃣ Selecione **"Abrir arquivo"**:<br/>
 
 <img width="526" height="221" alt="image" src="https://github.com/user-attachments/assets/f1f04e08-e1bf-4494-a790-df4493ea2ebe" /><br/>
 
@@ -109,15 +109,15 @@
 
 <img width="722" height="510" alt="image" src="https://github.com/user-attachments/assets/3c870179-ceb3-4dcb-a988-be66344bde3b" /><br/>
 
-5️⃣ Selecione "Avançar":
+5️⃣ Selecione "Avançar":<br/>
 
 <img width="673" height="456" alt="image" src="https://github.com/user-attachments/assets/50ee60c1-c8d4-4bd3-b6ae-8c230c401e4a" /><br/>
 
-6️⃣ Selecione "Instalar":
+6️⃣ Selecione "Instalar":<br/>
 
 <img width="673" height="458" alt="image" src="https://github.com/user-attachments/assets/55327bd0-2418-4202-909f-88347c2d7d6f" /><br/>
 
-7️⃣ A instalação será iniciada:
+7️⃣ A instalação será iniciada:<br/>
 
 <img width="671" height="456" alt="image" src="https://github.com/user-attachments/assets/f1a94a41-c168-4018-828e-9f52215f9bf6" /><br/>
 
@@ -125,45 +125,33 @@
 
 <img width="723" height="510" alt="image" src="https://github.com/user-attachments/assets/294761eb-dd90-423a-b44e-b47749b1515e" /><br/>
 
+## ⚙ Configurando o Elgin TEF Hub<br/>
 
-## ⚙ Configurando o Elgin TEF Hub
+1️⃣ Após o computador ser reiniciado, selecione o ícone 'Elgin E1_TEFPassivo GP TEF', presente na barra de tarefas (print a seguir), com o botão direito do mouse (<img width="26" height="26" alt="image" src="https://github.com/user-attachments/assets/b34f7e29-7ac8-4ae2-8094-206a103c636f" />) <br/>
+<img width="871" height="244" alt="image" src="https://github.com/user-attachments/assets/a169278a-804e-4540-8e88-85d5607b1542" /><br/>
 
-1️⃣ Após o computador ser reiniciado, selecione o ícone de bandeira do Windows (**Passo 1**), no campo de digitação, digite "**Explorador de Arquivos**" (**Passo 2**) e em seguida, clique em "**Abrir**" (**Passo 3**).
+ℹ️ Botão direito do mouse:<br/><br/>
+<img width="312" height="312" alt="image" src="https://github.com/user-attachments/assets/088a5609-4150-415c-9e32-e49568388e80" /><br/>
 
-<img width="840" height="752" alt="image" src="https://github.com/user-attachments/assets/58635b0c-5d03-4a76-b5fd-7c5312bbd73e" /><br/>
+2️⃣ Em seguida, selecione "**Operação Administrativa**":<br/>
+<img width="307" height="195" alt="image" src="https://github.com/user-attachments/assets/aeee04e4-05fe-4a08-9e99-cac4596032fd" /><br/>
 
-2️⃣ Selecione "**Disco Local (C:)**":<br/>
+3️⃣ Selecione "**1 - Administracao Ativacao**":<br/>
+<img width="846" height="619" alt="image" src="https://github.com/user-attachments/assets/164ce0b1-1974-4174-8630-19389a1560e3" /><br/>
 
-<img width="452" height="587" alt="image" src="https://github.com/user-attachments/assets/a8be5a9a-9ee6-46c5-b805-0891766cd32f" /><br/>
+4️⃣ Informe o CNPJ do cliente/lojista (sem as pontuações) e em seguida, selecione "OK":<br/>
 
-3️⃣ Selecione a pasta "**Elgin**":<br/>
+<img width="800" height="343" alt="image" src="https://github.com/user-attachments/assets/f3f53ea3-7ed4-4ae9-b8d3-5cdc6f593fab" /><br/>
 
-<img width="723" height="588" alt="image" src="https://github.com/user-attachments/assets/64e29596-a4c9-4330-9ec5-61e4ef016d1f" /><br/>
+5️⃣ Na tela seguindo, a qual solicitará o ID do terminal, selecione "OK" mantendo o campo de preenchimento vazio:<br/>
 
-4️⃣ Selecione a pasta "**TEF**":<br/>
+<img width="799" height="346" alt="image" src="https://github.com/user-attachments/assets/9ba46d7e-63a6-4bb9-a9e5-40910fb098ff" /><br/>
 
-<img width="703" height="221" alt="image" src="https://github.com/user-attachments/assets/23445a12-c8d9-4890-8b39-ec5c6b239d7d" /><br/>
+6️⃣ Assim em caso de sucesso, retornará "Terminal [xxxxxxxxx] habilitado com sucesso":<br/>
 
-5️⃣ Abra/inicie (clicando duas vezes no app com o botão esquerda do mouse) o aplicativo **"projeto_teste_tefpay.exe"**:<br/>
+<img width="846" height="169" alt="image" src="https://github.com/user-attachments/assets/690166d3-ba2f-4601-9a56-a57b06565a88" /><br/>
 
-<img width="803" height="644" alt="image" src="https://github.com/user-attachments/assets/f86e29e8-6710-4499-8739-d1dd8d64a339" /><br/>
-
-📌 O **"projeto_teste_tefpay.exe"** aberto: 
-<img width="454" height="530" alt="image" src="https://github.com/user-attachments/assets/ee8e5458-12eb-4fa9-a103-39324b89d39f" /><br/>
-
-6️⃣ Em "Funções", selecione "Venda", assim será iniciada a tela de ativação. Nesta informe o CNPJ do cliente (sem as pontuações) e em seguida, selecione "OK":
-
-<img width="800" height="343" alt="image" src="https://github.com/user-attachments/assets/f3f53ea3-7ed4-4ae9-b8d3-5cdc6f593fab" />
-
-7️⃣ Na tela seguindo, a qual solicitará o ID do terminal, selecione "OK" mantendo o campo de preenchimento vazia:
-
-<img width="799" height="346" alt="image" src="https://github.com/user-attachments/assets/9ba46d7e-63a6-4bb9-a9e5-40910fb098ff" />
-
-8️⃣ Assim em caso de sucesso, retornará "Terminal [xxxxxxxxx] habilitado com sucesso":
-
-<img width="846" height="169" alt="image" src="https://github.com/user-attachments/assets/690166d3-ba2f-4601-9a56-a57b06565a88" />
-
-9️⃣ Feito isso, **o TEF estará ativado e liberado para uso.**
+7️⃣ Feito isso, **o TEF estará ativado e liberado para uso.**<br/>
 
 Até a próxima! <br/>
 👍 Elgin TEF Hub
