@@ -9,7 +9,7 @@ Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero
 
 Segue abaixo a lista de adquirencias/modelos que seu cliente pode utilizar.
 
-<img width="350" height="400" alt="POS" src="https://github.com/user-attachments/assets/93923ef1-4229-468f-8889-55d473a39da9" />
+<img width="350" height="400" alt="804e85ed-95ee-402d-b3e4-4045a6223727" src="https://github.com/user-attachments/assets/84f41a48-9baa-4bbb-93cb-2839b893ded2" />
 
 
 ### ATENÇÃO: A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
@@ -46,7 +46,7 @@ Uma observação, essa informação só aparecerá apos o seu pedido ser process
 
 ##  - Baixando a aplicação SMART TEF na SMART POS.
 
-De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação confirme mencionado anteriormente. 
+De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. 
 
 Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
 
