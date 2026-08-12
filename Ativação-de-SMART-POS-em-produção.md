@@ -77,6 +77,11 @@ Abra a aplicação SMART TEF e siga a ordem de ativação usando o Token e senha
 <img width="500" height="1000" alt="e7fd66a3-67f3-4166-9dd6-67888d5f2a53" src="https://github.com/user-attachments/assets/93cd3f4b-d5cf-4327-a5f9-9370800a0706" />
 
 
+Prontinho viu como é fácil? 
+Agora você precisa retornar ao pedido do seu cliente no portal para concluir o processo. 
+
+...... 
+
 
 
 
