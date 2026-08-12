@@ -1,9 +1,14 @@
-## Olá parceiro de software e revenda TEF!
+## Olá, parceiro de software e revenda TEF!
 
 <!--Para instalação e configuração do TEF Hub, [clique aqui](https://youtu.be/0ezma8r6V8s) para assistir. 
 [![InstalacaoConfiguracaoTEFHub](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://youtu.be/0ezma8r6V8s "Instalação e configuração TEFHub") -->
 
 **Este tópico aborda os procedimentos referentes ao download, instalação e ativação do TEF Hub no computador!** 🖥️
+
+## Requisitos mínimos
+ℹ️
+ℹ️
+ℹ️
 
 > [!NOTE]  
 > 💡 A arquitetura (x86 ou x64) do executável do pacote TEF Hub **refere-se a qual o sistema de vendas foi compilado**, **não ao sistema operacional (Windows)** utilizado.
