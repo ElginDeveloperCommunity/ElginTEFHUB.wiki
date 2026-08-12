@@ -36,13 +36,13 @@
 
 ### 🔍 Encontrando o instalador Elgin TEF Hub
 
-1️⃣ Clique em "ElginTEFHUB":
+1️⃣ Clique em "ElginTEFHUB":<br/>
 <img width="1362" height="499" alt="image" src="https://github.com/user-attachments/assets/91911592-cc71-4931-b9ac-2f6dc2804e42" /><br/>
 
-2️⃣ Clique em "ELGIN TEF HUB":
+2️⃣ Clique em "ELGIN TEF HUB":<br/>
 <img width="1364" height="472" alt="image" src="https://github.com/user-attachments/assets/11c13f77-5acc-4194-abb9-4ef0d7ddffe9" /><br/>
 
-3️⃣ Clique em "Instaladores Windows":
+3️⃣ Clique em "Instaladores Windows":<br/>
 <img width="1345" height="469" alt="image" src="https://github.com/user-attachments/assets/22df554a-1597-4889-a2a4-58fdf3a9511a" /><br/><br/>
 
 ### 🔻 Realizando o download do instalador Elgin TEF Hub
@@ -84,18 +84,20 @@
 ➡️ Desta forma o download será efetivado no computador.
 
 ## 🔌📄 Instalando o TEF Hub
-1️⃣ Selecione 
 
+1️⃣ Selecione **"Abrir arquivo"**:
 
-1️⃣ Ao iniciar o instalador TEF Hub, será apresentada a tela **informativa** referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. Para avançar, selecione "OK":
+<img width="526" height="221" alt="image" src="https://github.com/user-attachments/assets/f1f04e08-e1bf-4494-a790-df4493ea2ebe" /><br/>
+
+2️⃣ Ao iniciar o instalador TEF Hub, será apresentada a tela **informativa** referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. Para avançar, selecione "OK":<br/>
 
 <img width="405" height="201" alt="image" src="https://github.com/user-attachments/assets/09d7d0a1-b7ac-4b2f-bf6d-fffb520742c8" /><br/>
 
-2️⃣ Selecione "Avançar":<br/>
+3️⃣ Selecione "Avançar":<br/>
 
 <img width="673" height="459" alt="image" src="https://github.com/user-attachments/assets/63535f0d-a11b-4a26-8c47-ba1be6edd261" /><br/>
 
-3️⃣ Selecione as opções desejadas e em seguida, selecione "Avançar":<br/>
+4️⃣ Selecione as opções desejadas e em seguida, selecione "Avançar":<br/>
 
 🎯Explicando as opções:<br/>
 * ℹ️ **`Gerenciador Padrão`**: Instalação obrigatória caso o sistema de vendas comunique-se com o TEF via troca de arquivos.<br/>
@@ -106,19 +108,19 @@
 
 <img width="722" height="510" alt="image" src="https://github.com/user-attachments/assets/3c870179-ceb3-4dcb-a988-be66344bde3b" /><br/>
 
-4️⃣ Selecione "Avançar":
+5️⃣ Selecione "Avançar":
 
 <img width="673" height="456" alt="image" src="https://github.com/user-attachments/assets/50ee60c1-c8d4-4bd3-b6ae-8c230c401e4a" /><br/>
 
-5️⃣ Selecione "Instalar":
+6️⃣ Selecione "Instalar":
 
 <img width="673" height="458" alt="image" src="https://github.com/user-attachments/assets/55327bd0-2418-4202-909f-88347c2d7d6f" /><br/>
 
-6️⃣ A instalação será iniciada:
+7️⃣ A instalação será iniciada:
 
 <img width="671" height="456" alt="image" src="https://github.com/user-attachments/assets/f1a94a41-c168-4018-828e-9f52215f9bf6" /><br/>
 
-7️⃣ Marque a opção "Sim, reiniciar o computador agora" para que o TEF seja instalado por completo no computador.
+8️⃣ Marque a opção "Sim, reiniciar o computador agora" para que o TEF seja instalado por completo no computador.
 
 <img width="723" height="510" alt="image" src="https://github.com/user-attachments/assets/294761eb-dd90-423a-b44e-b47749b1515e" /><br/>
 
