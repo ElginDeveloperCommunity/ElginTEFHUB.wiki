@@ -83,8 +83,21 @@ Abra a aplicação SMART TEF e siga a ordem de ativação usando o Token e senha
 
 
 
+
 Prontinho viu como é fácil? 
-Agora você precisa retornar ao pedido do seu cliente no portal para concluir o processo. 
+
+Agora você precisa retornar ao pedido do seu cliente no portal para concluir o processo.
+
+
+
+Após ativação da aplicação, caso for utilizar a solução POS PIN basta seguir o processo de instalação do Elgin TEF HUB [clicando aqui](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)
+
+Caso for usar o POS COMANDAS, você receberá no campo "mensagens" no portal de pedidos o Token Bear do cliente para voce configurar no seu sistema.
+
+
+Continuar ...... 
+
+
 
 ...... 
 
