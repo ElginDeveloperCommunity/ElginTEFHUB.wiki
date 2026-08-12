@@ -5,7 +5,7 @@
 
 **Este tópico aborda os procedimentos referentes ao download, instalação e ativação do TEF Hub no computador!** 🖥️
 
-## 📝 Requisitos mínimos
+## 📝 Pré-Requisitos
 💻 Possuir o Sistema Operacional Windows 10 ou Windows 11 instalado no computador<br/>
 📂 Conta do usuário no Windows possuir acesso à leitura, gravação e escrita de arquivos <br/>
 🛜 Acesso à internet <br/>
