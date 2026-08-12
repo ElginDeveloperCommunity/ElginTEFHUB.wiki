@@ -27,7 +27,7 @@ Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
            * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
            * Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
 
-Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguardar. Assim que o cadastro for feito você receberá no campo mensagens do pedido o Token e Senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
+Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguardar. Assim que a liberação for feita, você receberá no campo mensagens do pedido o Token e Senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
 
        ❗ Importante: Fique atento ao seu email, qualquer alteração no pedido você receberá o alerta por lá OK?
 
