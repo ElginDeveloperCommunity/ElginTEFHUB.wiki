@@ -5,7 +5,7 @@ O primeiro passo é você cadastrar o pedido de seu cliente no portal de pedidos
 
 Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você receberá no campo mensagens do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
 
-## - Quais SMART POS posso utilizar?
+## **Quais SMART POS posso utilizar?**
 
 Segue abaixo a lista de adquirencias/modelos que seu cliente pode utilizar.
 
