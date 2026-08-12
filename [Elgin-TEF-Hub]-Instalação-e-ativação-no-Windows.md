@@ -11,7 +11,7 @@
 📂 Conta do usuário no Windows possuir acesso à leitura, gravação e escrita de arquivos <br/>
 🛜 Acesso à internet <br/>
 🌐 Acesso à um navegador de internet (Exemplo: Microsoft Edge, Google Chrome, Firefox Mozilla e entre outros) <br/>
-ℹ️ Informação de qual é o CNPJ será utilizado no TEF <br/>
+ℹ️ Informação de qual CNPJ será utilizado no TEF <br/>
 🔎 Informação se o Sistema de vendas utiliza TEF versão x86 (x32) ou x64. Caso não saiba, consulte seu fornecedor de sistema de vendas <br/>
 
 > [!NOTE]  
