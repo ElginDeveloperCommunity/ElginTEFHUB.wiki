@@ -1,3 +1,55 @@
+
+Olá Parceiro Elgin, essa documentação tem o intuito de te ajudar na ativação da SMART POS de seu cliente para que esteja funcional para utilização em produção.
+O primeiro passo é você cadastrar o pedido de seu cliente no portal de pedidos https://tefelgin2.com.br/, caso precise de ajuda pode falar com o executivo elgin que te atende :)
+
+Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você recebera no historico do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
+
+## ATENÇÃO: A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
+
+Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
+
+           * Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal
+           * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
+           * Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
+
+
+##  - Como localizar o TOKEN e Senha no pedido?
+
+Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial clique na guia "Mensagens" como mostra o exemplo abaixo:
+
+
+<img width="1522" height="746" alt="tela 1" src="https://github.com/user-attachments/assets/aca4127c-4a97-44cb-ab4d-e87383421c46" />
+
+Apos isso aparecerá no corpo da mensagem as informações que você precisa. Mas atenção é preciso ler atentamente as informações. 
+No corpo da mensagem terá o Token e a senha que precisa para ativar a aplicação. 
+
+<img width="1456" height="781" alt="imagem 2" src="https://github.com/user-attachments/assets/8afb5bc8-471f-4cf3-866a-b489dd8cd589" />
+
+Uma observação, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time, fique atendo ai seu email que você receberá uma notificação. 
+
+
+
+##  - Baixando a aplicação SMART TEF na SMART POS.
+
+De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY tem um processo diferente para baixar a aplicação, pois como dito anteriormente precisamos primeiro liberar junto a adquirencia. 
+
+Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
+
+<img width="837" height="232" alt="pagseguro" src="https://github.com/user-attachments/assets/21db0b9e-04c4-4f18-9dd2-447f4ffab827" />
+
+<img width="1145" height="135" alt="Stone" src="https://github.com/user-attachments/assets/338a6ab7-3afe-4d41-8197-1e0f4de89399" />
+
+<img width="1147" height="132" alt="picpay" src="https://github.com/user-attachments/assets/28079320-4a0f-4e67-96b0-90a07d8b6f74" />
+
+
+Para as outras adquirencias, basta entrar na loja de aplicativos e baiaxar a aplicação "smart tef".
+OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".
+
+
+
+
+
+
 ![WhatsApp Image 2026-02-03 at 17 26 11 (2)](https://github.com/user-attachments/assets/372b58b4-3e2a-4ca9-b5df-2fca2eb9a475)
 
 Link para download da versão do POS PIN: 
