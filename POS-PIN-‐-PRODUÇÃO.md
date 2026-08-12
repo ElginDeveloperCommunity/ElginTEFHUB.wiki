@@ -18,7 +18,7 @@ Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial clique na guia "Mensagens" como mostra o exemplo abaixo:
 
 
-<img width="1522" height="746" alt="tela 1" src="https://github.com/user-attachments/assets/aca4127c-4a97-44cb-ab4d-e87383421c46" />
+<img width="1200" height="746" alt="tela 1" src="https://github.com/user-attachments/assets/aca4127c-4a97-44cb-ab4d-e87383421c46" />
 
 Apos isso aparecerá no corpo da mensagem as informações que você precisa. Mas atenção é preciso ler atentamente as informações. 
 No corpo da mensagem terá o Token e a senha que precisa para ativar a aplicação. 
