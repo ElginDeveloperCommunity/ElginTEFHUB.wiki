@@ -12,7 +12,9 @@ Segue abaixo a lista de adquirencias/modelos que seu cliente pode utilizar.
 <img width="350" height="400" alt="804e85ed-95ee-402d-b3e4-4045a6223727" src="https://github.com/user-attachments/assets/84f41a48-9baa-4bbb-93cb-2839b893ded2" />
 
 
-### ATENÇÃO: A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
+**### ATENÇÃO 💡💡**
+
+``A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
 Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 
