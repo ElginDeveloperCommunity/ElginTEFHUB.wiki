@@ -4,7 +4,7 @@ O primeiro passo é você cadastrar o pedido de seu cliente no portal de pedidos
 
 Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você recebera no historico do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
 
-## ATENÇÃO: A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
+# ATENÇÃO: A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
 Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 
