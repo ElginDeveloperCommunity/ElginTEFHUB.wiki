@@ -4,6 +4,13 @@ O primeiro passo é você cadastrar o pedido de seu cliente no portal de pedidos
 
 Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você recebera no historico do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
 
+## - Quais SMART POS posso utilizar?
+
+Segue abaixo a lista de adquirencias/modelos que seu cliente pode utilizar.
+
+<img width="562" height="607" alt="POS" src="https://github.com/user-attachments/assets/93923ef1-4229-468f-8889-55d473a39da9" />
+
+
 ### ATENÇÃO: A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
 Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
@@ -11,6 +18,8 @@ Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
            * Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal
            * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
            * Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
+
+**Já colocou o pedido de seu cliente? Se sim, só prosseguir com os procedimentos abaixo**
 
 
 ##  - Como localizar o TOKEN e Senha no pedido?
@@ -25,7 +34,7 @@ No corpo da mensagem terá o Token e a senha que precisa para ativar a aplicaç�
 
 <img width="1100" height="400" alt="imagem 2" src="https://github.com/user-attachments/assets/8afb5bc8-471f-4cf3-866a-b489dd8cd589" />
 
-Uma observação, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time, fique atendo ai seu email que você receberá uma notificação. 
+Uma observação, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time, fique atento ai seu email que você receberá uma notificação. 
 
 
 
