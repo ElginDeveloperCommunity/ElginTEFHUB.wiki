@@ -1,26 +1,35 @@
 
 Olá Parceiro Elgin, essa documentação tem o intuito de te ajudar na ativação da SMART POS de seu cliente para que esteja funcional para utilização em produção.
 
-O primeiro passo é você cadastrar o pedido de seu cliente no portal de pedidos https://tefelgin2.com.br/, caso precise de ajuda pode falar com o executivo elgin que te atende :)
+## Cadastro do Pedido (Portal de pedidos Elgin)
 
-Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você receberá no campo mensagens do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
+O primeiro passo é você cadastrar o pedido de seu cliente no [Portal de Pedidos Elgin](https://tefelgin2.com.br/)
 
-## **Quais SMART POS posso utilizar?**
+Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o documento de apoio  [clicando aqui](https://github.com/user-attachments/files/30273661/Cadastro.de.Pedido.Portal.Elgin.3.pdf)
 
-Segue abaixo a lista de adquirencias/modelos que seu cliente pode utilizar.
+Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? 
+
+## **Lista SMART POS Homologadas**
+
 
 <img width="350" height="400" alt="804e85ed-95ee-402d-b3e4-4045a6223727" src="https://github.com/user-attachments/assets/84f41a48-9baa-4bbb-93cb-2839b893ded2" />
 
 
-### ATENÇÃO 💡💡
+### ATENÇÃO ❗❗❗
 
-### A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
+### A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso para você, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
 Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 
            * Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal
            * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
            * Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
+
+Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você receberá no campo mensagens do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
+
+       ❗ Fique atento ao seu email, qualquer alteração no pedido você receberá o alerta por lá OK?
+
+
 
 **Já colocou o pedido de seu cliente? Se sim, só seguir com os procedimentos abaixo**
 
