@@ -90,11 +90,11 @@ Agora você precisa retornar ao pedido do seu cliente no portal para concluir o 
 
 Veja abaixo qual a solução irá utilizar e siga o procedimento. 
 
-### POS PIN
+### Se for usar POS PIN
 
 Após ativação da aplicação, caso for utilizar a solução POS PIN basta seguir o processo de instalação do Elgin TEF HUB [clicando aqui](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)
 
-### POS COMANDA
+### Se for usar POS COMANDA
 
 você receberá no campo "mensagens" no portal de pedidos o Token Bear do cliente para voce configurar no seu sistema.
 Duvidas de como configurar dentro do seu sistema, acionar o time de desenvolvimento do seu sistema para orientação.
