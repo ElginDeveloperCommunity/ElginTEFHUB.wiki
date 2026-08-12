@@ -20,7 +20,8 @@ Destina-se a desenvolvedores e integradores que necessitam incorporar funcionali
 
 ### Modelos de POS/Adquirências Homologadas
 
-<img width="542" height="510" alt="POS" src="https://github.com/user-attachments/assets/249b8b8d-119d-45bc-8b24-f26c272d6c8c" />
+<img width="562" height="607" alt="POS" src="https://github.com/user-attachments/assets/469cea93-3c05-4fc0-979a-739a21b1c1ae" />
+
 
 
 ### Roteiro de Homologação POS COMANDA
