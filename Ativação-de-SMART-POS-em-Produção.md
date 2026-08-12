@@ -15,8 +15,8 @@ Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o
 
 
        ### ATENÇÃO ❗❗❗
-       A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, mas fique tranquilo, 
-       nós que fazemos isso para você.
+       A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, 
+       mas fique tranquilo, nós que fazemos isso para você.
        Por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
 Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
