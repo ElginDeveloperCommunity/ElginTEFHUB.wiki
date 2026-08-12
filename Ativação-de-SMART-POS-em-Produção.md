@@ -79,8 +79,7 @@ Apos instalada a aplicação, vá na tela inicial da SMART POS e localize a apli
 Abra a aplicação SMART TEF e siga a ordem de ativação usando o Token e senha que você coletou no portal de pedidos.
 
 
-<img width="900" height="700" alt="c047a9e5-ef13-403f-bf99-32beb10030f2" src="https://github.com/user-attachments/assets/0d2e6f3d-888b-4b10-aef4-5b3c6a9fb8b9" />
-
+<img width="900" height="700" alt="WhatsApp Image 2026-08-12 at 17 17 54" src="https://github.com/user-attachments/assets/9aafbdd8-9b25-4415-b7f3-cfb9b6ac6f93" />
 
 
 
