@@ -87,5 +87,4 @@ Agora você precisa retornar ao pedido do seu cliente no portal para concluir o 
 
 
 
-Link para download da versão do POS PIN: 
-[Instaladores POS PIN](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/tree/master/ELGIN%20TEF%20HUB/instaladores%20POS%20PIN)
+
