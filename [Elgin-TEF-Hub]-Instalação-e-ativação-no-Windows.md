@@ -25,13 +25,13 @@
 
 ### 📡 Acessando o Github Elgin 
 
-2️⃣ Com o navegador Microsoft Edge aberto, busque por "**Github Elgin**" na barra de pesquisa.<br/>
+1️⃣ Com o navegador Microsoft Edge aberto, busque por "**Github Elgin**" na barra de pesquisa.<br/>
 <img width="1361" height="301" alt="image" src="https://github.com/user-attachments/assets/a4543a80-1794-49f7-ad0c-b9fa4345e90c" /><br/>
 
-3️⃣ Em seguida, clique na tecla 'Enter' do seu teclado.<br/><br/>
+2️⃣ Em seguida, clique na tecla 'Enter' do seu teclado.<br/><br/>
 <img width="240" height="360" alt="image" src="https://github.com/user-attachments/assets/28754a94-e568-4c86-938d-3bda2a8feb62" /><br/>
 
-4️⃣ Clique em "Automação Elgin/Bematech ElginDeveloperCommunity - Github" Link: (https://github.com/ElginDeveloperCommunity):<br/>
+3️⃣ Clique em "Automação Elgin/Bematech ElginDeveloperCommunity - Github" Link: (https://github.com/ElginDeveloperCommunity):<br/>
 <img width="839" height="399" alt="image" src="https://github.com/user-attachments/assets/e162d8d9-aaa4-4aa6-852e-913cbdb1fadf" /><br/>
 
 ### 🔍 Encontrando o instalador Elgin TEF Hub
