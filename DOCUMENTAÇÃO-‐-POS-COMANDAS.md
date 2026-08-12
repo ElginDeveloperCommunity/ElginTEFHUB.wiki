@@ -20,7 +20,8 @@ Destina-se a desenvolvedores e integradores que necessitam incorporar funcionali
 
 ### Modelos de POS/Adquirências Homologadas
 
-<img width="350" height="400" alt="804e85ed-95ee-402d-b3e4-4045a6223727" src="https://github.com/user-attachments/assets/7c65243b-f5aa-4dd9-a1e6-1a85c8f1815f" />
+<img width="350" height="400" alt="WhatsApp Image 2026-08-12 at 16 48 31" src="https://github.com/user-attachments/assets/d1c55110-a6c2-49fa-82a4-160b7c2b04f1" />
+
 
 
 
