@@ -51,9 +51,9 @@ Apos a aplicação liberada para baixar a aplicação siga os seguintes passos d
 
 <img width="400" height="132" alt="pagseguro" src="https://github.com/user-attachments/assets/21db0b9e-04c4-4f18-9dd2-447f4ffab827" />
 
-<img width="592" height="180" alt="Stone" src="https://github.com/user-attachments/assets/2e5d41ca-4fc5-4366-81d5-d7924f3664f5" />
+<img width="400" height="132" alt="Stone" src="https://github.com/user-attachments/assets/2e5d41ca-4fc5-4366-81d5-d7924f3664f5" />
 
-<img width="592" height="176" alt="picpay" src="https://github.com/user-attachments/assets/f9db95be-98b1-40a2-87a8-28c2383b6a6a" />
+<img width="400" height="132" alt="picpay" src="https://github.com/user-attachments/assets/f9db95be-98b1-40a2-87a8-28c2383b6a6a" />
 
 
 
