@@ -14,9 +14,10 @@ Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o
 <img width="350" height="400" alt="804e85ed-95ee-402d-b3e4-4045a6223727" src="https://github.com/user-attachments/assets/84f41a48-9baa-4bbb-93cb-2839b893ded2" />
 
 
-### ATENÇÃO ❗❗❗
-
-### A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso para você, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
+       ### ATENÇÃO ❗❗❗
+       A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, mas fique tranquilo, 
+       nós que fazemos isso para você.
+       Por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
 Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 
@@ -24,9 +25,9 @@ Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
            * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
            * Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
 
-Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você receberá no campo mensagens do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
+Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguardar. Assim que o cadastro for feito você receberá no campo mensagens do pedido o Token e Senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
 
-       ❗ Fique atento ao seu email, qualquer alteração no pedido você receberá o alerta por lá OK?
+       ❗ Importante: Fique atento ao seu email, qualquer alteração no pedido você receberá o alerta por lá OK?
 
 
 
@@ -41,11 +42,12 @@ Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial cliqu
 
 
 Apos isso aparecerá no corpo da mensagem as informações que você precisa. Mas atenção é preciso ler atentamente as informações. 
-No corpo da mensagem terá o Token e a senha que precisa para ativar a aplicação. 
+No corpo da mensagem terá o Token e a Senha liberada para seu cliente. 
 
-Guarde esse token/senha. Você utilizará ele para ativar todas as POS que você cadastrou para o seu cliente no pedido.
+      ❗Guarde esse token/senha. Você utilizará ele para ativar todas as POS que você cadastrou para o seu cliente no pedido.
+      ❗O Token é unico para cada cliente
 
-Importante: O token é unico para cada cliente
+
 
 <img width="1100" height="400" alt="8d4c489e-94e4-4e07-9116-9e1be33e9fa7" src="https://github.com/user-attachments/assets/8ebdc0d4-82da-42f2-9cf9-590d5670f914" />
 
