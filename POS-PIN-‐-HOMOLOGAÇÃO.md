@@ -5,41 +5,8 @@
 
 ## 🖥️ Modelos Homologados por Adquirente
 
-### 💳 Cielo
-- L300  
-- DX8000  
+<img width="542" height="510" alt="POS" src="https://github.com/user-attachments/assets/d17cf6eb-1548-4e69-a0a2-0b86dc1fe061" />
 
-### 💳 GetNet
-- A8  
-- P2  
-- N910  
-- DX8000  
-
-### 💳 PagSeguro
-- P2  
-- A930  
-
-### 💳 Rede
-- L400  
-
-### 💳 Stone
-- A8  
-- P2  
-- L400  
-
-### 💳 Vero
-- L300  
-- GPOS700  
-- P2  
-
-### 💳 Caixa
-- Clover  
-
-### 💳 Bin
-- Clover  
-
-### 💳 Sicredi
-- Clover  
 
 ## Procedimento de Homologação
 
