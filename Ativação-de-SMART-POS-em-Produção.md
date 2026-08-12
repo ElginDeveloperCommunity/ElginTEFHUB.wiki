@@ -19,7 +19,7 @@ Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o
        mas fique tranquilo, nós que fazemos isso para você.
        Por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 
-Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
+       Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 
            * Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal
            * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
