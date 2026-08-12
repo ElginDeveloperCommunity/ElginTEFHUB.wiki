@@ -66,18 +66,18 @@
 
 3️⃣ E o download será iniciado:<br/>
 
-<img width="1359" height="492" alt="image" src="https://github.com/user-attachments/assets/de19ba17-7a9f-407b-9137-afa080e4db7e" /><br/>
+<img width="919" height="379" alt="image" src="https://github.com/user-attachments/assets/a87a1f4d-4cdf-4fe7-bc99-5f94a20043b2" /><br/>
 
-👉 **Caso após o download ser finalizado, seja apresentada a mensagem **"86Elgin TEFHUB-vxx.xx.xx.exe normalmente não é baixado. Verifique se você confia 86Elgin TEFHUB-vxx.xx.xx.exe antes de abri-lo."**:**<br/>
+👉 **Caso após o download ser finalizado, seja apresentada a mensagem **"86Elgin TEFHUB-vxx.xx.xx.exe normalmente não é baixado. Verifique se você confia 86Elgin TEFHUB-vxx.xx.xx.exe antes de abri-lo."**:**<br/><br/>
 <img width="373" height="248" alt="image" src="https://github.com/user-attachments/assets/d880ab60-0d5c-464f-831d-8b11d53a93ac" /><br/>
 
-👇 Siga o tópico a Em caso de erro no Download. <br/> Caso não seja apresentado erro, siga o tópico Instalando o TEF Hub.<br/>
+❌⚠️ Caso **seja** apresentado erro, siga o tópico [Em caso de erro no Download](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows#-em-caso-de-erro-no-download). <br/> 🔌📄 Caso **não seja** apresentado erro, siga o tópico [Instalando o TEF Hub](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows#-instalando-o-tef-hub).<br/>
 
 ## ❌ Em caso de erro no Download
 ### ⚠️ Confirmação de download
 
 ➡️ Selecione os 3 pontinhos (**"..."**) e **"Manter"**:<br/>
-<img width="519" height="364" alt="image" src="https://github.com/user-attachments/assets/6deb26a2-b5b4-4205-a656-9062ceab8329" /><br/>
+<img width="481" height="235" alt="image" src="https://github.com/user-attachments/assets/9cc740e1-bc91-48b4-adad-bf6f41fd7138" /><br/>
 
 ➡️ Feito isso, selecione a setinha presente em **"Excluir"** e em seguida, **"Manter mesmo assim"**:<br/>
 <img width="447" height="571" alt="image" src="https://github.com/user-attachments/assets/4d32c37f-7e53-4537-89d4-1d77fd8d738e" /><br/>
@@ -128,23 +128,42 @@
 
 ## ⚙ Configurando o TEF Hub
 
-1️⃣ Após o passo 7 (do tópico "Instalando o TEF Hub") ser realizado, siga ao diretório `C:\Elgin\TEF` e inicie o aplicativo "projeto_teste_tefpay.exe":
+1️⃣ Após o computador ser reiniciado, selecione o ícone de bandeira do Windows (**Passo 1**), no campo de digitação, digite "**Explorador de Arquivos**" (**Passo 2**) e em seguida, clique em "**Abrir**" (**Passo 3**).
 
+<img width="840" height="752" alt="image" src="https://github.com/user-attachments/assets/58635b0c-5d03-4a76-b5fd-7c5312bbd73e" /><br/>
+
+2️⃣ Selecione "**Disco Local (C:)**":<br/>
+
+<img width="452" height="587" alt="image" src="https://github.com/user-attachments/assets/a8be5a9a-9ee6-46c5-b805-0891766cd32f" /><br/>
+
+3️⃣ Selecione a pasta "**Elgin**":<br/>
+
+<img width="723" height="588" alt="image" src="https://github.com/user-attachments/assets/64e29596-a4c9-4330-9ec5-61e4ef016d1f" /><br/>
+
+4️⃣ Selecione a pasta "**TEF**":<br/>
+
+<img width="703" height="221" alt="image" src="https://github.com/user-attachments/assets/23445a12-c8d9-4890-8b39-ec5c6b239d7d" /><br/>
+
+5️⃣ Abra/inicie (clicando duas vezes no app com o botão esquerda do mouse) o aplicativo **"projeto_teste_tefpay.exe"**:<br/>
+
+<img width="803" height="644" alt="image" src="https://github.com/user-attachments/assets/f86e29e8-6710-4499-8739-d1dd8d64a339" /><br/>
+
+📌 O **"projeto_teste_tefpay.exe"** aberto: 
 <img width="454" height="530" alt="image" src="https://github.com/user-attachments/assets/ee8e5458-12eb-4fa9-a103-39324b89d39f" /><br/>
 
-2️⃣ Em "Funções", selecione "Venda", assim será iniciada a tela de ativação. Nesta informe o CNPJ do cliente (sem as pontuações) e em seguida, selecione "OK":
+6️⃣ Em "Funções", selecione "Venda", assim será iniciada a tela de ativação. Nesta informe o CNPJ do cliente (sem as pontuações) e em seguida, selecione "OK":
 
 <img width="800" height="343" alt="image" src="https://github.com/user-attachments/assets/f3f53ea3-7ed4-4ae9-b8d3-5cdc6f593fab" />
 
-3️⃣ Na tela seguindo, a qual solicitará o ID do terminal, selecione "OK" mantendo o campo de preenchimento vazia:
+7️⃣ Na tela seguindo, a qual solicitará o ID do terminal, selecione "OK" mantendo o campo de preenchimento vazia:
 
 <img width="799" height="346" alt="image" src="https://github.com/user-attachments/assets/9ba46d7e-63a6-4bb9-a9e5-40910fb098ff" />
 
-4️⃣ Assim em caso de sucesso, retornará "Terminal [xxxxxxxxx] habilitado com sucesso":
+8️⃣ Assim em caso de sucesso, retornará "Terminal [xxxxxxxxx] habilitado com sucesso":
 
 <img width="846" height="169" alt="image" src="https://github.com/user-attachments/assets/690166d3-ba2f-4601-9a56-a57b06565a88" />
 
-5️⃣ Feito isso, **o TEF estará ativado e liberado para uso.**
+9️⃣ Feito isso, **o TEF estará ativado e liberado para uso.**
 
 Até a próxima! <br/>
 👍 Elgin TEF Hub
