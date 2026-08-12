@@ -62,7 +62,7 @@ De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisa d
 
 Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
 
-<img width="1024" height="1489" alt="WhatsApp Image 2026-08-12 at 15 48 22" src="https://github.com/user-attachments/assets/8daa5352-26f2-4e49-a991-68cf7dee14b9" />
+<img width="1024" height="1400" alt="WhatsApp Image 2026-08-12 at 15 48 22" src="https://github.com/user-attachments/assets/8daa5352-26f2-4e49-a991-68cf7dee14b9" />
 
 
 
