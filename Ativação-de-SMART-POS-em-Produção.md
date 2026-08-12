@@ -54,8 +54,9 @@ Apos a aplicação liberada para baixar a aplicação siga os seguintes passos d
 
 
 
-### Para as outras adquirencias, basta entrar na loja de aplicativos e baixar a aplicação "smart tef".
-### OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".
+
+**Para as outras adquirencias, basta entrar na loja de aplicativos e baixar a aplicação "smart tef".**
+**OBS: Somente nas smart POS da Rede, o nome da aplicação é "Smart TEF MOBI".**
 
 ## Localizando a aplicação apos instalação:
 
