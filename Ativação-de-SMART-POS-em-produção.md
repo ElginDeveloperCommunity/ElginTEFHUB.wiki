@@ -52,10 +52,10 @@ Apos a aplicação liberada para baixar a aplicação siga os seguintes passos d
 <img width="400" height="232" alt="pagseguro" src="https://github.com/user-attachments/assets/21db0b9e-04c4-4f18-9dd2-447f4ffab827" />
 
 
-<img width="700" height="100" alt="Stone" src="https://github.com/user-attachments/assets/338a6ab7-3afe-4d41-8197-1e0f4de89399" />
+<img width="300 height="100" alt="Stone" src="https://github.com/user-attachments/assets/338a6ab7-3afe-4d41-8197-1e0f4de89399" />
 
 
-<img width="700" height="100" alt="picpay" src="https://github.com/user-attachments/assets/28079320-4a0f-4e67-96b0-90a07d8b6f74" />
+<img width="300 height="100" alt="picpay" src="https://github.com/user-attachments/assets/28079320-4a0f-4e67-96b0-90a07d8b6f74" />
 
 
 Para as outras adquirencias, basta entrar na loja de aplicativos e baiaxar a aplicação "smart tef".
