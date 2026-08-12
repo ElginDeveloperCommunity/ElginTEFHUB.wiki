@@ -48,7 +48,7 @@ Uma observação, essa informação só aparecerá apos o seu pedido ser process
 
 ### [⬇️](https://gist.github.com/scottschreckengaust/60d50cfa61f9474e55cd5e85e29825ac?#)Baixando a aplicação SMART TEF na SMART POS.
 
-De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. 
+De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. 
 
 Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
 
