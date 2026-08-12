@@ -25,7 +25,7 @@ Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 **Já colocou o pedido de seu cliente? Se sim, só seguir com os procedimentos abaixo**
 
 
-##  - Como localizar o TOKEN e Senha no pedido?
+##  Como localizar o TOKEN e Senha no pedido?
 
 Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial clique na guia "Mensagens" como mostra o exemplo abaixo:
 
@@ -46,7 +46,7 @@ Uma observação, essa informação só aparecerá apos o seu pedido ser process
 
 
 
-##  - Baixando a aplicação SMART TEF na SMART POS.
+### [⬇️](https://gist.github.com/scottschreckengaust/60d50cfa61f9474e55cd5e85e29825ac?#)Baixando a aplicação SMART TEF na SMART POS.
 
 De todas as adquirencias liberadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. 
 
