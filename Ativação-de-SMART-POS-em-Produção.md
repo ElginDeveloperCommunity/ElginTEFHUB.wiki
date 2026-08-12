@@ -1,6 +1,8 @@
 
 Olá Parceiro Elgin, essa documentação tem o intuito de te ajudar na ativação da SMART POS de seu cliente para que esteja funcional para utilização em produção.
 
+Então vamos lá!!
+
 ## Cadastro do Pedido (Portal de pedidos Elgin)
 
 O primeiro passo é você cadastrar o pedido de seu cliente no [Portal de Pedidos Elgin](https://tefelgin2.com.br/)
