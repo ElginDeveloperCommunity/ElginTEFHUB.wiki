@@ -9,7 +9,7 @@ Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero
 
 Segue abaixo a lista de adquirencias/modelos que seu cliente pode utilizar.
 
-<img width="350" height="450" alt="POS" src="https://github.com/user-attachments/assets/93923ef1-4229-468f-8889-55d473a39da9" />
+<img width="350" height="600" alt="POS" src="https://github.com/user-attachments/assets/93923ef1-4229-468f-8889-55d473a39da9" />
 
 
 ### ATENÇÃO: A SMARTPOS da PagSeguro, Stone e Picpay, é necessário solicitar a liberação da aplicação junto a adquirência, mas fique tranquilo, nós que fazemos isso, por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
