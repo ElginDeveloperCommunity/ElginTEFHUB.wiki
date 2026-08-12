@@ -20,7 +20,7 @@ Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
            * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
            * Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
 
-**Já colocou o pedido de seu cliente? Se sim, só prosseguir com os procedimentos abaixo**
+**Já colocou o pedido de seu cliente? Se sim, só seguir com os procedimentos abaixo**
 
 
 ##  - Como localizar o TOKEN e Senha no pedido?
