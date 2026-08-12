@@ -21,12 +21,12 @@
 ### 🌍 Abrindo o navegador de Internet 
 
 1️⃣ No computador com acesso à internet, selecione o ícone de bandeira do Windows (**Passo 1**), no campo de digitação, digite "Microsoft Edge" (**Passo 2**) e em seguida, clique em "Abrir" (**Passo 3**). <br/>
-<img width="1205" height="707" alt="image" src="https://github.com/user-attachments/assets/6ad6220b-985f-4c1f-a845-ccb604d9a623" /><br/>
+<img width="1078" height="767" alt="image" src="https://github.com/user-attachments/assets/bbcb089c-7053-44dc-90a4-d9b7ca869876" />
 
 ### 📡 Acessando o Github Elgin 
 
 1️⃣ Com o navegador Microsoft Edge aberto, busque por "**Github Elgin**" na barra de pesquisa.<br/>
-<img width="1361" height="301" alt="image" src="https://github.com/user-attachments/assets/a4543a80-1794-49f7-ad0c-b9fa4345e90c" /><br/>
+<img width="1112" height="228" alt="image" src="https://github.com/user-attachments/assets/5e43cbdb-50c5-4b29-b483-01d3b8a45a09" />
 
 2️⃣ Em seguida, clique na tecla 'Enter' do seu teclado.<br/><br/>
 <img width="240" height="360" alt="image" src="https://github.com/user-attachments/assets/28754a94-e568-4c86-938d-3bda2a8feb62" /><br/>
