@@ -33,6 +33,10 @@ Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial cliqu
 Apos isso aparecerá no corpo da mensagem as informações que você precisa. Mas atenção é preciso ler atentamente as informações. 
 No corpo da mensagem terá o Token e a senha que precisa para ativar a aplicação. 
 
+Guarde esse token/senha. Você utilizará ele para ativar todas as POS que você cadastrou para o seu cliente no pedido.
+
+Importante: O token é unico para cada cliente
+
 <img width="1100" height="400" alt="imagem 2" src="https://github.com/user-attachments/assets/8afb5bc8-471f-4cf3-866a-b489dd8cd589" />
 
 Uma observação, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time, fique atento ai seu email que você receberá uma notificação. 
