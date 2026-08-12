@@ -1,5 +1,6 @@
 
 Olá Parceiro Elgin, essa documentação tem o intuito de te ajudar na ativação da SMART POS de seu cliente para que esteja funcional para utilização em produção.
+
 O primeiro passo é você cadastrar o pedido de seu cliente no portal de pedidos https://tefelgin2.com.br/, caso precise de ajuda pode falar com o executivo elgin que te atende :)
 
 Apos cadastrar o seu pedido, informando a quantidade de POS, adquirencia, numero de PDVs é só aguardar. Assim que o cadastro for feito você recebera no historico do pedido o Token e senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
