@@ -128,8 +128,8 @@ Duvidas de como configurar dentro do seu sistema, acionar o time de desenvolvime
 Para localizar o TOKEN do POS COMANDA no portal de pedidos, retorne ao pedido do seu cliente na guia "Geral" e role a barra de rolagem até  o final no campo "Dados adicionais", você terá o token para configuração do seu sistema conforme imagens abaixo:
 
 
-<img width="800" height="600" alt="Captura de tela 2026-08-13 155656" src="https://github.com/user-attachments/assets/42024fbb-61f5-4a40-9891-72d804ff6794" />
-<img width="800" height="600" alt="Captura de tela 2026-08-13 155757" src="https://github.com/user-attachments/assets/3730c415-c003-4f87-b454-ab527ef6ffe3" />
+<img width="600" height="400" alt="Captura de tela 2026-08-13 155656" src="https://github.com/user-attachments/assets/42024fbb-61f5-4a40-9891-72d804ff6794" />
+<img width="600" height="400 alt="Captura de tela 2026-08-13 155757" src="https://github.com/user-attachments/assets/3730c415-c003-4f87-b454-ab527ef6ffe3" />
 
 
 
