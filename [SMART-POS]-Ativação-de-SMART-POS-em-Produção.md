@@ -127,8 +127,15 @@ Continuar ......
 
 
 
-...... 
 
+
+
+
+### Abaixo segue algumas Boas Práticas para que o seu cliente tenha a melhor experiencia com as soluções SMART POS. 
+
+
+
+<img width="800" height="1300" alt="WhatsApp Image 2026-08-13 at 14 54 33" src="https://github.com/user-attachments/assets/5f2002ba-964e-4637-b9fa-2b440121f4ff" />
 
 
 
