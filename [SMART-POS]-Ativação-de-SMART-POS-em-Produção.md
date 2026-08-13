@@ -87,13 +87,23 @@ Abra a aplicação SMART TEF e siga a ordem de ativação usando o Token e senha
 Prontinho viu como é fácil? 
 
 Agora você precisa retornar ao pedido do seu cliente no portal para concluir o processo.
-
-Veja abaixo algumas Boas Práticas que o seu cliente pode seguir para ter a melhor experiencia com a solução POS PIN/POS COMANDA.
-
-<img width="800" height="1300" alt="WhatsApp Image 2026-08-13 at 14 54 33" src="https://github.com/user-attachments/assets/5ef3a43a-0218-4145-be30-5e7a92ff7bd0" />
+Para isso, acesso novamente o pedido de seu cliente e vai na guia "Emails", ali voce tera o email que recebeu sobre a ativação da POS.
 
 
-### Qual o próximo passo?
+<img width="1563" height="597" alt="Captura de tela 2026-08-13 150433" src="https://github.com/user-attachments/assets/ff1d9b14-9143-432c-bc8e-a8a5be092293" />
+
+Visualizando a mensagem você terá a seguinte tela, clique em "Acessar link" para informar que a ativação da POS foi feita com sucesso. 
+
+<img width="916" height="547" alt="Captura de tela 2026-08-13 150650" src="https://github.com/user-attachments/assets/3db12c6d-fb84-45e5-9e74-0c1486b00063" />
+
+Você recebera a seguinte mensagem: 
+
+<img width="962" height="651" alt="image" src="https://github.com/user-attachments/assets/2b9004d5-4a0f-4cfe-afe2-8e5333bf01dd" />
+
+
+Após isso só aguardar para que seu pedido seja finalizado. Logo após a finalização você estará liberado para seguir com as instalações no PDV do cliente seguindo as orientações de acordo com a solução que ele for utilizar.
+
+### Pedido finalizado, Qual o próximo passo?
 
 Veja abaixo qual a solução irá utilizar e siga o procedimento. 
 
