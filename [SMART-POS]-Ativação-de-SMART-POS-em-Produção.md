@@ -139,7 +139,7 @@ Para localizar o TOKEN do POS COMANDA no portal de pedidos, retorne ao pedido do
 
 
 
-<img width="500" height="900" alt="WhatsApp Image 2026-08-13 at 14 54 33" src="https://github.com/user-attachments/assets/5f2002ba-964e-4637-b9fa-2b440121f4ff" />
+<img width="500" height="850" alt="WhatsApp Image 2026-08-13 at 14 54 33" src="https://github.com/user-attachments/assets/5f2002ba-964e-4637-b9fa-2b440121f4ff" />
 
 
 
