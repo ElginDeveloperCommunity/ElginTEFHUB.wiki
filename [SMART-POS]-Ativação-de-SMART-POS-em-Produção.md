@@ -34,7 +34,7 @@ Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguard
 **Já colocou o pedido de seu cliente? Se sim, só seguir com os procedimentos abaixo**
 
 
-##  Como localizar o TOKEN e Senha no pedido?
+##  🔎Como localizar o TOKEN e Senha no pedido?
 
 Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial clique na guia "Mensagens" como mostra o exemplo abaixo:
 
