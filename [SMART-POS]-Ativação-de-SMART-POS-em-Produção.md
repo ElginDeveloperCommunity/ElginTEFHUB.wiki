@@ -103,6 +103,11 @@ Você recebera a seguinte mensagem:
 
 Após isso só aguardar para que seu pedido seja finalizado. Logo após a finalização você estará liberado para seguir com as instalações no PDV do cliente seguindo as orientações de acordo com a solução que ele for utilizar.
 
+Você receberá a mensagem de liberação de pedido
+<img width="783" height="423" alt="Captura de tela 2026-08-13 151454" src="https://github.com/user-attachments/assets/7ccfbc95-9c73-40b1-a0ce-1b493fb21ce0" />
+
+
+
 ### Pedido finalizado, Qual o próximo passo?
 
 Veja abaixo qual a solução irá utilizar e siga o procedimento. 
