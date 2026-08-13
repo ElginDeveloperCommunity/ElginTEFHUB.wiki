@@ -112,12 +112,12 @@ Você receberá a mensagem de liberação de pedido
 
 Veja abaixo qual a solução irá utilizar e siga o procedimento. 
 
-<img width="780" height="166" alt="02 POS PIN" src="https://github.com/user-attachments/assets/47407875-ec4f-4ac0-b034-ba679b8d788c" />
+### POS PIN
 
 
 Após ativação da aplicação, caso for utilizar a solução POS PIN basta seguir o processo de instalação do Elgin TEF HUB [clicando aqui](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)
 
-<img width="780" height="166" alt="01 POS COMANDA" src="https://github.com/user-attachments/assets/81b6bce5-fe73-4479-ab8a-de779417b17b" />
+### POS COMANDA
 
 
 você receberá no campo "mensagens" no portal de pedidos o Token Bear do cliente para voce configurar no seu sistema.
