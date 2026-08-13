@@ -3,7 +3,7 @@ Olá Parceiro Elgin, essa documentação tem o intuito de te ajudar na ativaçã
 
 Então vamos lá!!
 
-## Cadastro do Pedido (Portal de pedidos Elgin)
+## 📝Cadastro do Pedido (Portal de pedidos Elgin)
 
 O primeiro passo é você cadastrar o pedido de seu cliente no [Portal de Pedidos Elgin](https://tefelgin2.com.br/)
 
