@@ -84,7 +84,7 @@ Abra a aplicação SMART TEF e siga a ordem de ativação usando o Token e senha
 <img width="800" height="600" alt="WhatsApp Image 2026-08-12 at 17 20 56" src="https://github.com/user-attachments/assets/9b2e4153-c45a-4f89-8437-5872491a02d3" />
 
 
-### Prontinho viu como é fácil? 
+### Pronto!! viu como é fácil? 
 
 Agora você precisa retornar ao pedido do seu cliente no portal para concluir o processo.
 Para isso, acesso novamente o pedido de seu cliente e vai na guia "Emails", ali voce tera o email que recebeu sobre a ativação da POS.
