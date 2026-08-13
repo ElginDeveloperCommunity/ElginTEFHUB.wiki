@@ -118,7 +118,7 @@ Veja abaixo qual a solução irá utilizar e siga o procedimento.
 
 Após ativação da aplicação, caso for utilizar a solução POS PIN basta seguir o processo de instalação do Elgin TEF HUB [clicando aqui](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)
 
-
+---------------------------------------------------------------------------------------------------
 <img width="400" height="100" alt="Captura de tela 2026-08-13 153123" src="https://github.com/user-attachments/assets/aae0aa01-96b9-47f3-a10e-0b5b3ac6a16e" />
 
 
