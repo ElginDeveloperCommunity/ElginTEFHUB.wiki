@@ -122,7 +122,7 @@ Após ativação da aplicação, caso for utilizar a solução POS PIN basta seg
 <img width="400" height="100" alt="Captura de tela 2026-08-13 153123" src="https://github.com/user-attachments/assets/aae0aa01-96b9-47f3-a10e-0b5b3ac6a16e" />
 
 
-Após a ativação da aplicação, caso for usar POS Comanda, você receberá no campo "mensagens" no portal de pedidos apos a liberação do pedido o Token Bear do cliente para você configurar no seu sistema.
+Após a ativação da aplicação, caso for usar POS Comanda, Apos o pedido liberado, você receberá no campo "mensagens" no portal de pedidos o Token Bear do cliente para você configurar no seu sistema.
 Duvidas de como configurar dentro do seu sistema, acionar o time de desenvolvimento do seu sistema para orientação.
 
 Veja exemplo na imagem abaixo:
