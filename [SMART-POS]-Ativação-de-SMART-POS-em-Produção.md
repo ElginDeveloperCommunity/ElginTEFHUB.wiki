@@ -57,11 +57,12 @@ No corpo da mensagem terá o Token e a Senha liberada para seu cliente.
 
 
 
-### [⬇️](https://gist.github.com/scottschreckengaust/60d50cfa61f9474e55cd5e85e29825ac?#)Baixando a aplicação SMART TEF na SMART POS.
+### ⬇️Baixando a aplicação SMART TEF na SMART POS.
 
-De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. 
+De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. As outras adquirencias a aplicação está na loja pública por isso não precisa liberar. 
+VocÊ será avisado no campo mensagens no pedido e tambem por email assim que puder baixar a aplicação na POS.
 
-Apos a aplicação liberada para baixar a aplicação siga os seguintes passos de acordo com a adquirencia que você vai utilizar.
+Após a aplicação liberada, siga os seguintes passos de acordo com a adquirencia que você vai utilizar para baixar a aplicação SMART TEF.
 
 <img width="1024" height="1400" alt="WhatsApp Image 2026-08-12 at 15 48 22" src="https://github.com/user-attachments/assets/8daa5352-26f2-4e49-a991-68cf7dee14b9" />
 
