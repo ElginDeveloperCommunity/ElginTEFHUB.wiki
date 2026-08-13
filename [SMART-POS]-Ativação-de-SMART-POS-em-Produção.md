@@ -38,7 +38,7 @@ Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguard
 
 Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial clique na guia "Mensagens" como mostra o exemplo abaixo:
 
-<img width="1100" height="400" alt="WhatsApp Image 2026-08-12 at 13 18 11" src="https://github.com/user-attachments/assets/4086176c-8302-44c6-8b38-456cf250b259" />
+<img width="1050" height="400" alt="WhatsApp Image 2026-08-12 at 13 18 11" src="https://github.com/user-attachments/assets/4086176c-8302-44c6-8b38-456cf250b259" />
 
 
 Apos isso aparecerá no corpo da mensagem as informações que você precisa. Mas atenção é preciso ler atentamente as informações. 
@@ -49,7 +49,7 @@ No corpo da mensagem terá o Token e a Senha liberada para seu cliente.
 
 
 
-<img width="1100" height="400" alt="8d4c489e-94e4-4e07-9116-9e1be33e9fa7" src="https://github.com/user-attachments/assets/8ebdc0d4-82da-42f2-9cf9-590d5670f914" />
+<img width="1050" height="400" alt="8d4c489e-94e4-4e07-9116-9e1be33e9fa7" src="https://github.com/user-attachments/assets/8ebdc0d4-82da-42f2-9cf9-590d5670f914" />
 
 
       ❗Atenção, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time, fique atento ao seu email que você receberá uma notificação. 
