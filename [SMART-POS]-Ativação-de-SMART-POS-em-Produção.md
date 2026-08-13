@@ -60,7 +60,7 @@ No corpo da mensagem terá o Token e a Senha liberada para seu cliente.
 ### ⬇️Baixando a aplicação SMART TEF na SMART POS.
 
 De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisa de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. As outras adquirencias a aplicação está na loja pública por isso não precisa liberar. 
-VocÊ será avisado no campo mensagens no pedido e tambem por email assim que puder baixar a aplicação na POS.
+Você será avisado no campo mensagens no pedido e tambem por email assim que puder baixar a aplicação na POS.
 
 Após a aplicação liberada, siga os seguintes passos de acordo com a adquirencia que você vai utilizar para baixar a aplicação SMART TEF.
 
