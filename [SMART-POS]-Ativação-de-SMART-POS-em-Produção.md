@@ -108,7 +108,7 @@ Você receberá a mensagem de liberação de pedido
 
 
 
-### Pedido finalizado, Qual o próximo passo?
+### Pedido liberado, Qual o próximo passo?
 
 Veja abaixo qual a solução irá utilizar e siga o procedimento. 
 
