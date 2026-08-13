@@ -71,8 +71,7 @@ Apos a aplicação liberada para baixar a aplicação siga os seguintes passos d
 Apos instalada a aplicação, vá na tela inicial da SMART POS e localize a aplicação SMART TEF, ou SMART TEF MOBI no caso da adquirencia REDE como mostra na tela abaixo:
 
 
-<img width="350" height="600" alt="app" src="https://github.com/user-attachments/assets/86685f79-3b33-4ca2-b3d0-3ec909f744d2" />
-
+<img width="737" height="637" alt="redepag" src="https://github.com/user-attachments/assets/dfe7d531-25e3-406f-ba47-b3e8b42c4351" />
 
 ## Ativando a aplicação SMART TEF
 
