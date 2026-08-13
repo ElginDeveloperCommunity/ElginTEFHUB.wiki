@@ -52,7 +52,8 @@ No corpo da mensagem terá o Token e a Senha liberada para seu cliente.
 <img width="1000" height="400" alt="8d4c489e-94e4-4e07-9116-9e1be33e9fa7" src="https://github.com/user-attachments/assets/8ebdc0d4-82da-42f2-9cf9-590d5670f914" />
 
 
-      ❗Atenção, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time, fique atento ao seu email que você receberá uma notificação. 
+      ❗Atenção, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time.
+       Fique atento ao seu email que você receberá uma notificação. 
 
 
 
