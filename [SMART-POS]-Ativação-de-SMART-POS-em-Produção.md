@@ -90,7 +90,7 @@ Agora você precisa retornar ao pedido do seu cliente no portal para concluir o 
 Para isso, acesso novamente o pedido de seu cliente e vai na guia "Emails", ali voce tera o email que recebeu sobre a ativação da POS.
 
 
-<img width="1563" height="597" alt="Captura de tela 2026-08-13 150433" src="https://github.com/user-attachments/assets/ff1d9b14-9143-432c-bc8e-a8a5be092293" />
+<img width="1000" height="400" alt="Captura de tela 2026-08-13 150433" src="https://github.com/user-attachments/assets/ff1d9b14-9143-432c-bc8e-a8a5be092293" />
 
 Visualizando a mensagem você terá a seguinte tela, clique em "Acessar link" para informar que a ativação da POS foi feita com sucesso. 
 
