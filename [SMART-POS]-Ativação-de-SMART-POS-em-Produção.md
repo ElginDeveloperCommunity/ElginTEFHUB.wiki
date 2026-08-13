@@ -88,9 +88,9 @@ Prontinho viu como é fácil?
 
 Agora você precisa retornar ao pedido do seu cliente no portal para concluir o processo.
 
-Veja abaixo algumas boas praticas que o seu cliente pode seguir para ter a melhor experiencia com a solução POS PIN/POS COMANDA.
+Veja abaixo algumas Boas Práticas que o seu cliente pode seguir para ter a melhor experiencia com a solução POS PIN/POS COMANDA.
 
-<img width="1024" height="1536" alt="WhatsApp Image 2026-08-13 at 14 54 33" src="https://github.com/user-attachments/assets/5ef3a43a-0218-4145-be30-5e7a92ff7bd0" />
+<img width="800" height="1300" alt="WhatsApp Image 2026-08-13 at 14 54 33" src="https://github.com/user-attachments/assets/5ef3a43a-0218-4145-be30-5e7a92ff7bd0" />
 
 
 ### Qual o próximo passo?
