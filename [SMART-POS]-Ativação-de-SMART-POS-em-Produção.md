@@ -64,7 +64,8 @@ Você será avisado no campo mensagens no pedido e tambem por email assim que pu
 
 Após a aplicação liberada, siga os seguintes passos de acordo com a adquirencia que você vai utilizar para baixar a aplicação SMART TEF.
 
-<img width="1024" height="1400" alt="WhatsApp Image 2026-08-12 at 15 48 22" src="https://github.com/user-attachments/assets/8daa5352-26f2-4e49-a991-68cf7dee14b9" />
+
+<img width="1024" height="1400" alt="WhatsApp Image 2026-08-13 at 14 52 23" src="https://github.com/user-attachments/assets/ebc81bdb-f8d7-4a56-a556-f44e0f290cc2" />
 
 
 
