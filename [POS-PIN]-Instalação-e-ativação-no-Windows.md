@@ -53,23 +53,23 @@
 > **Neste exemplo, utilizaremos a versão x86.**
 <br/><br/>
 
-🚨 Caso seu sistema de vendas utilize TEF x86/x32, selecione **`[Elgin TEFHUB-vxx.xx.xx 64.exe]`**<br/>
-🚨 Caso seu sistema de vendas utilize TEF x64, selecione **`[Elgin TEFHUB-vxx.xx.xx 86.exe]`**
+🚨 Caso seu sistema de vendas utilize TEF x86/x32, selecione **`[Elgin TEFHUB-vxx.xx.xx 86.exe]`**<br/>
+🚨 Caso seu sistema de vendas utilize TEF x64, selecione **`[Elgin TEFHUB-vxx.xx.xx 64.exe]`**
 <br/>
 
-1️⃣ **Neste exemplo, utilizaremos a versão x86. Caso utilize a versão x64, siga o mesmo passo, porém selecionando a opção [64Elgin TEFHUB-vxx.xx.xx.exe]**. <br/>‼️ Aqui utilizamos a **"[86Elgin TEFHUB-vxx.xx.xx.exe]"**<br/><br/>
-<img width="1015" height="452" alt="image" src="https://github.com/user-attachments/assets/33e40559-8458-4d35-988f-070bf89956ca" /><br/>
+1️⃣ **Neste exemplo, utilizaremos a versão x86. Caso utilize a versão x64, siga o mesmo passo, porém selecionando a opção [Elgin TEFHUB-vxx.xx.xx.exe 64]**. <br/>‼️ Aqui utilizamos a **"[Elgin TEFHUB-vxx.xx.xx.exe 86]"**<br/><br/>
+<img width="1010" height="323" alt="image" src="https://github.com/user-attachments/assets/9a27be8c-f689-41ac-82e3-17d2970e64a9" /><br/>
 
 2️⃣ Em seguida, a opção `"View raw"` <br/>
 
-<img width="1029" height="232" alt="image" src="https://github.com/user-attachments/assets/a41f9137-ff8f-4f81-a249-b254580f3d6d" /><br/>
+<img width="1029" height="232" alt="image" src="https://github.com/user-attachments/assets/73b7cdb8-ebc3-4e20-a270-3f1565793993" /><br/>
 
 3️⃣ E o download será iniciado:<br/>
 
-<img width="919" height="379" alt="image" src="https://github.com/user-attachments/assets/a87a1f4d-4cdf-4fe7-bc99-5f94a20043b2" /><br/>
+<img width="884" height="298" alt="image" src="https://github.com/user-attachments/assets/6b3f1a34-e8a8-4bfd-84dc-b92583190e84" /><br/>
 
-👉 **Caso após o download ser finalizado, seja apresentada a mensagem **"86Elgin TEFHUB-vxx.xx.xx.exe normalmente não é baixado. Verifique se você confia 86Elgin TEFHUB-vxx.xx.xx.exe antes de abri-lo."**:**<br/><br/>
-<img width="373" height="248" alt="image" src="https://github.com/user-attachments/assets/d880ab60-0d5c-464f-831d-8b11d53a93ac" /><br/>
+👉 **Caso após o download ser finalizado, seja apresentada a mensagem **"Elgin TEFHUB-vxx.xx.xx 86.exe normalmente não é baixado. Verifique se você confia Elgin TEFHUB-vxx.xx.xx 86.exe antes de abri-lo."**:**<br/><br/>
+<img width="392" height="302" alt="image" src="https://github.com/user-attachments/assets/ef26979d-3847-4340-be71-d5e828fecb09" /><br/>
 
 ❌⚠️ Caso **seja** apresentado erro, siga o tópico [Em caso de erro no Download](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows#-em-caso-de-erro-no-download). <br/> 🔌📄 Caso **não seja** apresentado erro, siga o tópico [Instalando o TEF Hub](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows#-instalando-o-tef-hub).<br/>
 
@@ -77,18 +77,18 @@
 ### ⚠️ Confirmação de download
 
 ➡️ Selecione os 3 pontinhos (**"..."**) e **"Manter"**:<br/>
-<img width="481" height="235" alt="image" src="https://github.com/user-attachments/assets/9cc740e1-bc91-48b4-adad-bf6f41fd7138" /><br/>
+<img width="518" height="416" alt="image" src="https://github.com/user-attachments/assets/8b91e4ed-1c73-494e-831b-f5dba5cc12d9" /><br/>
 
 ➡️ Feito isso, selecione a setinha presente em **"Excluir"** e em seguida, **"Manter mesmo assim"**:<br/>
-<img width="447" height="571" alt="image" src="https://github.com/user-attachments/assets/4d32c37f-7e53-4537-89d4-1d77fd8d738e" /><br/>
+<img width="447" height="571" alt="image" src="https://github.com/user-attachments/assets/1fbbae6a-9029-4126-9d39-7ab00cbee468" /><br/>
 
 ➡️ Desta forma o download será efetivado no computador.
 
-## 🔌📄 Instalando o Elgin TEF Hub
+## 🔌📄 Instalando o Elgin POS PIN
 
 1️⃣ Selecione **"Abrir arquivo"**:<br/>
 
-<img width="526" height="221" alt="image" src="https://github.com/user-attachments/assets/f1f04e08-e1bf-4494-a790-df4493ea2ebe" /><br/>
+<img width="402" height="235" alt="image" src="https://github.com/user-attachments/assets/5d9e20b7-1f22-4063-a7a7-3808cddb410b" /><br/>
 
 2️⃣ Ao iniciar o instalador TEF Hub, será apresentada a tela **informativa** referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. Para avançar, selecione "OK":<br/>
 
