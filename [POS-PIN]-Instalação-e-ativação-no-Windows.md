@@ -3,7 +3,8 @@
 <!--Para instalação e configuração do TEF Hub, [clique aqui](https://youtu.be/0ezma8r6V8s) para assistir. 
 [![InstalacaoConfiguracaoTEFHub](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://youtu.be/0ezma8r6V8s "Instalação e configuração TEFHub") -->
 
-**Este tópico aborda os procedimentos referentes ao download, instalação e ativação do ELGIN POS PIN no computador!** 🖥️
+**Este tópico aborda os procedimentos referentes ao download, instalação e ativação do ELGIN POS PIN no computador!** 🖥️<br/><br/>
+<img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os públicos. As instruções à seguir são descritas a fim de auxiliá-los 😉**
 
 ## 📝 Pré-requisitos
 💻 Possuir o Sistema Operacional Windows 10 ou Windows 11 instalado no computador<br/>
@@ -90,7 +91,7 @@
 
 <img width="402" height="235" alt="image" src="https://github.com/user-attachments/assets/5d9e20b7-1f22-4063-a7a7-3808cddb410b" /><br/>
 
-2️⃣ Ao iniciar o instalador TEF Hub, será apresentada a tela **informativa** referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. Para avançar, selecione "OK":<br/>
+2️⃣ **Ao iniciar o instalador TEF Hub, será apresentada a tela informativa referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. É recomendado que seu computador possua pelo menos 4096 MB de memória RAM livres. Caso não possua, problemas como lentidões, falhas de instalação e afins podem ocorrer:**<br/>
 
 <img width="405" height="201" alt="image" src="https://github.com/user-attachments/assets/09d7d0a1-b7ac-4b2f-bf6d-fffb520742c8" /><br/>
 
