@@ -100,12 +100,12 @@ Você recebera a seguinte mensagem:
 <img width="762" height="451" alt="image" src="https://github.com/user-attachments/assets/2b9004d5-4a0f-4cfe-afe2-8e5333bf01dd" />
 
 
-Após isso só aguardar para que seu pedido seja finalizado. Logo após a finalização você estará liberado para seguir com as instalações no PDV do cliente seguindo as orientações de acordo com a solução que ele for utilizar.
+Após isso só aguardar, em até 5 minutos o seu pedido será finalizado. 
 
-Você receberá a mensagem de liberação de pedido
+Você receberá a mensagem de liberação de pedido como mostra abaixo:
 <img width="583" height="223" alt="Captura de tela 2026-08-13 151454" src="https://github.com/user-attachments/assets/7ccfbc95-9c73-40b1-a0ce-1b493fb21ce0" />
 
-
+Logo após a finalização você estará liberado para seguir com as instalações no PDV do cliente seguindo as orientações de acordo com a solução que ele for utilizar (POS PIN ou POS COMANDA).
 
 ## Pedido liberado, Qual o próximo passo?
 
