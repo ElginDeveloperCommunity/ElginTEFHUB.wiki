@@ -64,7 +64,7 @@ No corpo da mensagem terá o Token e a Senha liberada para seu cliente.
 De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisam de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. As outras adquirencias a aplicação está na loja pública por isso não precisa liberar.  
 Você será avisado no campo mensagens no pedido e tambem por email assim que puder baixar a aplicação na POS.  
 
-<h1>Clique na sua adquirencia abaixo e veja o processo para baixar a aplicação SMART TEF:</h1>  
+<h3>Clique na sua adquirencia abaixo e veja o processo para baixar a aplicação SMART TEF:</h3>  
 
 [PAG SEGURO](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-pagseguro)  
 [STONE](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-stone)  
