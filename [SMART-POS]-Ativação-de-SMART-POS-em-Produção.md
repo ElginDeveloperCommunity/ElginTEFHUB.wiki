@@ -43,16 +43,18 @@ Para isso é bem simples, acesse o pedido de seu cliente e na tela inicial cliqu
 Após isso aparecerá no corpo da mensagem as informações que você precisa. Mas atenção é preciso ler atentamente as informações. 
 No corpo da mensagem terá o Token e a Senha liberada para seu cliente. 
 
-      ❗Guarde esse token/senha. Você utilizará ele para ativar todas as POS que você cadastrou para o seu cliente no pedido.
-      ❗O Token é unico para cada cliente
+> [!NOTE]
+> Guarde esse token/senha. Você utilizará ele para ativar todas as POS que você cadastrou para o seu cliente no pedido.  
+> O Token é unico para cada cliente
 
 
 
 <img width="1000" height="400" alt="8d4c489e-94e4-4e07-9116-9e1be33e9fa7" src="https://github.com/user-attachments/assets/8ebdc0d4-82da-42f2-9cf9-590d5670f914" />
 
 
-      ❗Atenção, essa informação só aparecerá apos o seu pedido ser processado pelo nosso time.
-       Fique atento ao seu email que você receberá uma notificação. 
+>[!NOTE]
+> Essa informação só aparecerá apos o seu pedido ser processado pelo nosso time.  
+> Fique atento ao seu email que você receberá uma notificação. 
 
 
 
@@ -99,10 +101,11 @@ Você recebera a seguinte mensagem:
 <img width="762" height="451" alt="image" src="https://github.com/user-attachments/assets/2b9004d5-4a0f-4cfe-afe2-8e5333bf01dd" />
 
 
-Após isso só aguardar, em até 5 minutos o seu pedido será finalizado. 
+Após isso só aguardar, em até 5 minutos o seu pedido será finalizado.  
 
-Você receberá a mensagem de liberação de pedido como mostra abaixo:
-<img width="583" height="223" alt="Captura de tela 2026-08-13 151454" src="https://github.com/user-attachments/assets/7ccfbc95-9c73-40b1-a0ce-1b493fb21ce0" />
+Você receberá a mensagem de liberação de pedido como mostra abaixo:  
+
+<img width="583" height="223" alt="Captura de tela 2026-08-13 151454" src="https://github.com/user-attachments/assets/7ccfbc95-9c73-40b1-a0ce-1b493fb21ce0" />  
 
 Logo após a finalização você estará liberado para seguir com as instalações no PDV do cliente seguindo as orientações de acordo com a solução que ele for utilizar (POS PIN ou POS COMANDA).
 
