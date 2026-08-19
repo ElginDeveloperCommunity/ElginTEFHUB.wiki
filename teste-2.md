@@ -66,13 +66,13 @@ Você será avisado no campo mensagens no pedido e tambem por email assim que pu
 
 <h3>Clique na sua adquirencia abaixo e veja o processo para baixar a aplicação SMART TEF:</h3>  
 
-[PAG SEGURO](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-pagseguro)  
-[STONE](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-stone)  
+[Pag Seguro](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-pagseguro)  
+[Stone](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-stone)  
 [PicPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-picpay)  
 [Cielo](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-cielo)  
 [Clover](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-clover)  
-[GET NET](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-getnet)  
-[REDE](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-rede)  
+[Get Net](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-getnet)  
+[Rede](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-rede)  
 [SafraPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-safrapay)  
 [Vero](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-vero)  
 [Sipag](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/teste-2#-sipag)  
