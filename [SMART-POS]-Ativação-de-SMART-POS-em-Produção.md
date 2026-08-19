@@ -11,23 +11,22 @@ Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o
 
 ### Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? Veja a lista abaixo:
 
-<img width="350" height="400" alt="WhatsApp Image 2026-08-12 at 16 48 31" src="https://github.com/user-attachments/assets/79995a99-a183-478b-ae70-57027a870f31" />
+<img width="350" height="400" alt="WhatsApp Image 2026-08-12 at 16 48 31" src="https://github.com/user-attachments/assets/79995a99-a183-478b-ae70-57027a870f31" />      
 
 
-       ### ATENÇÃO ❗❗❗
-       A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, 
-       mas fique tranquilo, nós que fazemos isso para você.
-       Por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
-
-       Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
-
-           * Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal
-           * Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
-           * Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
-
-Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguardar. Assim que a liberação for feita, você receberá no campo mensagens do pedido o Token e Senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente. 
-
-       ❗ Importante: Fique atento ao seu email, qualquer alteração no pedido você receberá o alerta por lá OK?
+> [!IMPORTANT]
+>A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, 
+>mas fique tranquilo, nós que fazemos isso para você.
+>Por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
+>Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
+>
+>- Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal
+> - Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
+>- Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
+>
+>Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguardar. Assim que a liberação for feita, você receberá no campo mensagens do >pedido o Token e Senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente.   
+>
+>Fique atento ao seu email, qualquer alteração no pedido você receberá o alerta por lá OK?
 
 
 
