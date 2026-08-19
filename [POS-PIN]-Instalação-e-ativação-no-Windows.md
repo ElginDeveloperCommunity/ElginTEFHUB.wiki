@@ -28,7 +28,7 @@
 ### 📡 Acessando o Github Elgin 
 
 1️⃣ Com o navegador Microsoft Edge aberto, busque por "**Github Elgin**" na barra de pesquisa.<br/>
-<img width="1079" height="326" alt="image" src="https://github.com/user-attachments/assets/2c913db7-f161-437f-9646-54dcda97ae22" />
+<img width="1084" height="187" alt="image" src="https://github.com/user-attachments/assets/58635399-839e-4525-84ad-2e71ac5a7ff4" /><br/>
 
 2️⃣ Em seguida, clique na tecla 'Enter' do seu teclado.<br/><br/>
 <img width="240" height="360" alt="image" src="https://github.com/user-attachments/assets/28754a94-e568-4c86-938d-3bda2a8feb62" /><br/>
