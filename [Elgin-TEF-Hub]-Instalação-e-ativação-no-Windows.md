@@ -3,8 +3,8 @@
 <!--Para instalação e configuração do TEF Hub, [clique aqui](https://youtu.be/0ezma8r6V8s) para assistir. 
 [![InstalacaoConfiguracaoTEFHub](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://youtu.be/0ezma8r6V8s "Instalação e configuração TEFHub") -->
 
-**Este tópico aborda os procedimentos referentes ao download, instalação e ativação do TEF Hub no computador!** 🖥️ <br/><br/>
-<img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os níveis de experiência técnica, do básico ao avançado. As instruções à seguir são para auxiliá-los 😉**
+**Esta documentação mostra como fazer o download, instalação e ativação do Elgin TEF Hub no computador!** 🖥️ <br/><br/>
+<img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os níveis de experiência técnica, do básico ao avançado.**
 
 ## 📝 Pré-requisitos
 💻 Possuir o Sistema Operacional Windows 10 ou Windows 11 instalado no computador<br/>
@@ -12,11 +12,8 @@
 📂 Conta do usuário no Windows possuir acesso à leitura, gravação e escrita de arquivos <br/>
 🛜 Acesso à internet <br/>
 🌐 Acesso à um navegador de internet (Exemplo: Microsoft Edge, Google Chrome, Firefox Mozilla e entre outros) <br/>
-ℹ️ Informação de qual CNPJ será utilizado no TEF <br/>
-🔎 Informação se o Sistema de vendas utiliza TEF versão x86 (x32) ou x64. Caso não saiba, consulte seu fornecedor de sistema de vendas <br/>
-✅ O pedido Elgin TEF Hub do cliente em questão deve estar com o status "Finalizado com sucesso" no portal de pedidos (https://tefelgin2.com.br/) <br/>
-> [!NOTE]  
-> 💡 A arquitetura (x86 ou x64) do executável do pacote TEF Hub **refere-se a qual o sistema de vendas foi compilado**, **não ao sistema operacional (Windows)** utilizado.
+ℹ️ CNPJ do estabelecimento onde será instalado o TEF <br/>
+✅ O pedido do cliente em questão deve estar com o status "Finalizado com sucesso" no portal de pedidos (https://tefelgin2.com.br/) <br/>
 
 ## ️📩 Download do Elgin TEF Hub
 ❗ Abra o navegador de internet de sua preferência. **Aqui utilizaremos o Microsoft Edge.**<br/>
@@ -50,15 +47,16 @@
 ### 🔻 Realizando o download do instalador Elgin TEF Hub
 
 > [!IMPORTANT]  
-> 🚨 IMPORTANTE❗ Neste passo, é necessário que saiba qual arquitetura TEF (x86 ou x64) seu sistema de vendas utiliza. Caso não saiba, consulte o fornecedor do seu sistema de vendas.
+> 🚨 IMPORTANTE❗ Neste passo, é necessário saber qual arquitetura seu sistema de vendas utiliza (x86 ou x64).   
+Caso não saiba, consulte o fornecedor do seu sistema de vendas.  
 > **Neste exemplo, utilizaremos a versão x86.**
-<br/><br/>
-
-🚨 Caso seu sistema de vendas utilize TEF x86/x32, selecione **`[86Elgin TEFHUB-vxx.xx.xx.exe]`**<br/>
-🚨 Caso seu sistema de vendas utilize TEF x64, selecione **`[64Elgin TEFHUB-vxx.xx.xx.exe]`**
 <br/>
 
-1️⃣ **Neste exemplo, utilizaremos a versão x86. Caso utilize a versão x64, siga o mesmo passo, porém selecionando a opção [64Elgin TEFHUB-vxx.xx.xx.exe]**. <br/>‼️ Aqui utilizamos a **"[86Elgin TEFHUB-vxx.xx.xx.exe]"**<br/><br/>
+🚨 Caso seu sistema de vendas utilize arquitetura 32 bits, selecione **`[86Elgin TEFHUB-vxx.xx.xx.exe]`**<br/>
+🚨 Caso seu sistema de vendas utilize arquitetura 64 bits, selecione **`[64Elgin TEFHUB-vxx.xx.xx.exe]`**
+<br/>
+
+1️⃣ **Neste exemplo, utilizaremos a versão x86. Caso utilize a versão x64, siga o mesmo passo, porém selecionando a opção [64Elgin TEFHUB-vxx.xx.xx.exe]**.
 <img width="1015" height="452" alt="image" src="https://github.com/user-attachments/assets/33e40559-8458-4d35-988f-070bf89956ca" /><br/>
 
 2️⃣ Em seguida, a opção `"View raw"` <br/>
@@ -91,7 +89,7 @@
 
 <img width="526" height="221" alt="image" src="https://github.com/user-attachments/assets/f1f04e08-e1bf-4494-a790-df4493ea2ebe" /><br/>
 
-2️⃣ **Ao iniciar o instalador TEF Hub, será apresentada a tela informativa referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. É recomendado que seu computador possua pelo menos 4096 MB de memória RAM livres. Caso não possua, problemas como lentidões, falhas de instalação e afins podem ocorrer:**<br/>
+2️⃣ **Se a tela abaixo for apresentada, significa que o computador não possui os recursos mínimos para instalação do TEF (informados no início desse documento). A máquina deve ser substituída ou atualizada para atender aos requisitos, do contrário, problemas como lentidão no uso e falha nas vendas podem ocorrer:**<br/>
 
 <img width="405" height="201" alt="image" src="https://github.com/user-attachments/assets/09d7d0a1-b7ac-4b2f-bf6d-fffb520742c8" /><br/>
 
@@ -99,14 +97,14 @@
 
 <img width="673" height="459" alt="image" src="https://github.com/user-attachments/assets/63535f0d-a11b-4a26-8c47-ba1be6edd261" /><br/>
 
-4️⃣ Selecione as opções desejadas e em seguida, selecione "Avançar":<br/>
+4️⃣ Para uso no estabelecimento, selecione as opções de acordo com a imagem e clique em "Avançar":<br/>
 
 🎯Explicando as opções:<br/>
 * ℹ️ **`Gerenciador Padrão`**: Instalação obrigatória caso o sistema de vendas comunique-se com o TEF via troca de arquivos.<br/>
 * ℹ️ **`E1_Connect`**:  Instalação obrigatória caso o sistema de vendas seja executado via navegador (Web).<br/>
 * ℹ️ **`Cliente TEF`**:  Instalação obrigatória!<br/>
-  * ℹ️`Libs Homologação`: Caso o ambiente (PDV) seja utilizado para testes.<br/>
-  * ℹ️`Libs Produção`:  Caso o ambiente (PDV) seja utilizado para produção.<br/>
+  * ℹ️`Libs Homologação`: Selecione caso o PDV seja utilizado para testes (Desenvolvedores).<br/>
+  * ℹ️`Libs Produção`:  Selecione caso o PDV seja utilizado no estabelecimento (Lojista).<br/>
 
 <img width="722" height="510" alt="image" src="https://github.com/user-attachments/assets/3c870179-ceb3-4dcb-a988-be66344bde3b" /><br/>
 
@@ -153,6 +151,11 @@
 <img width="846" height="169" alt="image" src="https://github.com/user-attachments/assets/690166d3-ba2f-4601-9a56-a57b06565a88" /><br/>
 
 7️⃣ Feito isso, **o TEF estará ativado e liberado para uso.**<br/>
+<br/><br/>
+## ❓ Suporte e Dúvidas
 
+Em caso de dúvidas, entre em contato com nosso suporte via WhatsApp:
+ 
+📱 [**Clique aqui para falar com o atendimento**](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)<br/><br/>
 Até a próxima! <br/>
 👍 Elgin TEF Hub
