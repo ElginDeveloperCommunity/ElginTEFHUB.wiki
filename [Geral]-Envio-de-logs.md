@@ -6,7 +6,7 @@ No computador do cliente (o qual irá extrair os logs), inicie o aplicativo ELGI
 
 ## Download do aplicativo
 
-Clique aqui:  [ELGIN TEF HUB - LogUploader.zip](https://github.com/user-attachments/files/27170706/Uploader_v2.zip)
+Clique aqui:  [Elgin TEFHub - LogUploader-v3.zip](https://github.com/user-attachments/files/31472203/UploaderLogs.v3.zip)
 
 ![uploadLogs](https://github.com/user-attachments/assets/ecfc26dd-7564-4ea5-9a8f-4c5941937d61)
 
