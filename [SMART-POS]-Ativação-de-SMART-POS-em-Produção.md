@@ -15,14 +15,15 @@ Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o
 <img width="350" height="550" alt="b5d86802-80bd-4345-942d-d6d2ebf7ad75" src="https://github.com/user-attachments/assets/3b9fcfaa-696a-4a39-b9eb-e1b4d155886b" />
 
 > [!IMPORTANT]
->A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, 
+>A SMARTPOS da Pag Seguro, Stone, Picpay e Mercado Pago é necessário solicitar a **liberação** da aplicação junto a adquirência, 
 >mas fique tranquilo, nós que fazemos isso para você.
 >Por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 >Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
 >
->- Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal
-> - Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação
->- Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal.
+>- Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal. Prazo liberação 24 horas
+> - Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação. Prazo liberação 24 horas
+>- Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal. Prazo liberação 48 horas
+>- Mercado Pago - Informar o Número Serial (SN) está localizado atrás da bandeja de impressão do terminal e o email cadastrado no Mercado Pago. Prazo de liberação 72 horas uteis
 >
 >Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguardar. Assim que a liberação for feita, você receberá no campo mensagens do >pedido o Token e Senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente.   
 >
@@ -61,7 +62,7 @@ No corpo da mensagem terá o Token e a Senha liberada para seu cliente.
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>📲 Como instalar o aplicativo Smart TEF</h1><p>A instalação do aplicativo <strong>Smart TEF</strong> varia de acordo com o modelo e a adquirência do terminal.</p>  
-De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisam de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. As outras adquirencias a aplicação está na loja pública por isso não precisa liberar.  
+De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE, PICPAY e Mercado Pago precisam de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. As outras adquirencias a aplicação está na loja pública por isso não precisa liberar.  
 Você será avisado no campo mensagens no pedido e tambem por email assim que puder baixar a aplicação na POS.  
 
 <h3>Clique na sua adquirencia abaixo e veja o processo para baixar a aplicação SMART TEF:</h3>  
