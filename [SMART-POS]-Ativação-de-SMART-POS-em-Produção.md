@@ -75,7 +75,7 @@ Você será avisado no campo mensagens no pedido e tambem por email assim que pu
 [Rede](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-rede)  
 [SafraPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-safrapay)  
 [Vero](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-vero)  
-[Sipag](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-sipag)
+[Sipag](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-sipag) 
 [Mercado Pago](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-mercado-pagoo)  
 
 
