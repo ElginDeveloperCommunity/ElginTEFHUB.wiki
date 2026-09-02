@@ -10,9 +10,9 @@ O primeiro passo é você cadastrar o pedido de seu cliente no [Portal de Pedido
 Caso precise de ajuda pode falar com o executivo elgin que te atende ou baixar o documento de apoio  [clicando aqui](https://github.com/user-attachments/files/30273661/Cadastro.de.Pedido.Portal.Elgin.3.pdf)
 
 ### Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? Veja a lista abaixo:
+  
 
-<img width="350" height="400" alt="WhatsApp Image 2026-08-12 at 16 48 31" src="https://github.com/user-attachments/assets/79995a99-a183-478b-ae70-57027a870f31" />      
-
+<img width="350" height="550" alt="b5d86802-80bd-4345-942d-d6d2ebf7ad75" src="https://github.com/user-attachments/assets/3b9fcfaa-696a-4a39-b9eb-e1b4d155886b" />
 
 > [!IMPORTANT]
 >A SMARTPOS da Pag Seguro, Stone e Picpay, é necessário solicitar a **liberação** da aplicação junto a adquirência, 
