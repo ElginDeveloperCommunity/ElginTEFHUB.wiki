@@ -6,7 +6,8 @@
 ## 🖥️ Modelos Homologados por Adquirente
 
 
-<img width="562" height="607" alt="POS" src="https://github.com/user-attachments/assets/0e723afa-3731-4da0-866a-14233f6bdb18" />
+<img width="350" height="550" alt="b5d86802-80bd-4345-942d-d6d2ebf7ad75" src="https://github.com/user-attachments/assets/aa4c678c-c090-4f09-9879-5786e3e0da94" />
+
 
 
 ## Procedimento de Homologação
