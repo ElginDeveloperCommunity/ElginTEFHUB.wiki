@@ -113,7 +113,7 @@ Também é importante cadastrar a **credencial da API do Mercado Pago** para que
 
 Para configurar, siga o passo a passo disponível em:
 
-👉 [**Credenciais API — Smart POS Mercado Pago**](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/CREDENCIAIS-API-SMART-POS-MERCADO-PAGO#-credenciais-api-mp)
+👉 [**Credenciais API — Smart POS Mercado Pago**](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/CREDENCIAIS-API-SMART-POS-MERCADO-PAGO#credenciais)
 
 
 
