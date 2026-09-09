@@ -107,9 +107,7 @@ Após receber a atualização:
 
 > ⚠️ **IMPORTANTE:** Ao solicitar a vinculação, mantenha o **terminal ligado** até que ele receba a atualização.
 
----
-
-## 🔑 Credenciais de API
+## 🔑 Credenciais de API Mercado Pago
 
 Também é importante cadastrar a **credencial da API do Mercado Pago** para que o cliente possa realizar **estornos de transações** quando necessário.
 
