@@ -1,5 +1,5 @@
 
-> ⚠️ **ALERTA** ⚠️
+## CREDENCIAIS
 
 **Para realizar o ESTORNO das transações em CARTÃO será necessário configurar as credenciais de API do MERCADO PAGO. Siga os passos da seção "CREDENCIAIS API MP", abaixo.**
 
