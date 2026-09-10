@@ -14,7 +14,9 @@ Para configurar as credenciais da API do Mercado Pago, siga os passos apresentad
 
 
 
-https://github.com/user-attachments/assets/1d1cae9b-e0df-40de-aa6a-0164caf46301
+https://github.com/user-attachments/assets/47a00825-d326-478c-8788-d4dd3edf4e85
+
+
 
 
 <p align="left">
