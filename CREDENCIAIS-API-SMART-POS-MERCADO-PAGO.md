@@ -11,7 +11,10 @@
 ## 🔑 CREDENCIAIS API MP
 
 Para configurar as credenciais da API do Mercado Pago, siga os passos apresentados abaixo:
-<img width="1256" height="932" alt="mp (1)" src="https://github.com/user-attachments/assets/b0e9781b-b108-48ea-a3f7-1e3d21f73208" />
+
+
+
+https://github.com/user-attachments/assets/1d1cae9b-e0df-40de-aa6a-0164caf46301
 
 
 <p align="left">
