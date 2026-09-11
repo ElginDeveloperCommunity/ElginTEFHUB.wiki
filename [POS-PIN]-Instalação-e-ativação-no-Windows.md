@@ -47,16 +47,17 @@
 ### 🔻 Realizando o download do instalador Elgin POS PIN
 
 > [!IMPORTANT]  
-> 🚨 IMPORTANTE❗ Neste passo, é necessário que saiba qual arquitetura TEF (x86 ou x64) seu sistema de vendas utiliza. Caso não saiba, consulte o fornecedor do seu sistema de vendas.
+> 🚨 IMPORTANTE❗ Neste passo, é necessário saber qual arquitetura seu sistema de vendas utiliza (x86 ou x64).   
+Caso não saiba, consulte o fornecedor do seu sistema de vendas.  
 > **Neste exemplo, utilizaremos a versão x86.**
-<br/><br/>
-
-🚨 Caso seu sistema de vendas utilize TEF x86/x32, selecione **`[Elgin TEFHUB-vxx.xx.xx 86.exe]`**<br/>
-🚨 Caso seu sistema de vendas utilize TEF x64, selecione **`[Elgin TEFHUB-vxx.xx.xx 64.exe]`**
 <br/>
 
-1️⃣ **Neste exemplo, utilizaremos a versão x86. Caso utilize a versão x64, siga o mesmo passo, porém selecionando a opção [Elgin TEFHUB-vxx.xx.xx.exe 64]**. <br/>‼️ Aqui utilizamos a **"[Elgin TEFHUB-vxx.xx.xx.exe 86]"**<br/><br/>
-<img width="1010" height="323" alt="image" src="https://github.com/user-attachments/assets/9a27be8c-f689-41ac-82e3-17d2970e64a9" /><br/>
+🚨 Caso seu sistema de vendas utilize arquitetura 32 bits, selecione **`[86Elgin TEFHUB-vxx.xx.xx.exe]`**<br/>
+🚨 Caso seu sistema de vendas utilize arquitetura 64 bits, selecione **`[64Elgin TEFHUB-vxx.xx.xx.exe]`**
+<br/>
+
+1️⃣ **Neste exemplo, utilizaremos a versão x86. Caso utilize a versão x64, siga o mesmo passo, porém selecionando a opção [64Elgin TEFHUB-vxx.xx.xx.exe]**.
+<img width="1015" height="452" alt="image" src="https://github.com/user-attachments/assets/33e40559-8458-4d35-988f-070bf89956ca" /><br/>
 
 2️⃣ Em seguida, a opção `"View raw"` <br/>
 
