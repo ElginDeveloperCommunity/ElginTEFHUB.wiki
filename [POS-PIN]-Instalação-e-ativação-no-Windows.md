@@ -13,7 +13,7 @@
 🛜 Acesso à internet <br/>
 🌐 Acesso à um navegador de internet (Exemplo: Microsoft Edge, Google Chrome, Firefox Mozilla e entre outros) <br/>
 ℹ️ Informação de qual CNPJ será utilizado no TEF <br/>
-
+✅ O pedido do cliente em questão deve estar com o status "Finalizado com sucesso" no portal de pedidos (https://tefelgin2.com.br/) <br/>
 
 ## ️📩 Download do Elgin POS PIN
 ❗ Abra o navegador de internet de sua preferência. **Aqui utilizaremos o Microsoft Edge.**<br/>
