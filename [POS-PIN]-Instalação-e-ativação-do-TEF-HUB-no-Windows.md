@@ -4,6 +4,7 @@
 [![InstalacaoConfiguracaoTEFHub](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://youtu.be/0ezma8r6V8s "Instalação e configuração TEFHub") -->
 
 **Esta documentação mostra como fazer o download, instalação e ativação do Elgin POS PIN no computador!** 🖥️ <br/><br/>
+**Antes de iniciar, é necessário ter seguido os passos de ativação no POS, [clicando aqui](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o)** 🖥️ <br/><br/>
 <img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os níveis de experiência técnica, do básico ao avançado.**
 
 ## 📝 Pré-requisitos
