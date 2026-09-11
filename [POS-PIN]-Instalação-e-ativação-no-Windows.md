@@ -3,8 +3,8 @@
 <!--Para instalação e configuração do TEF Hub, [clique aqui](https://youtu.be/0ezma8r6V8s) para assistir. 
 [![InstalacaoConfiguracaoTEFHub](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://youtu.be/0ezma8r6V8s "Instalação e configuração TEFHub") -->
 
-**Este tópico aborda os procedimentos referentes ao download, instalação e ativação do ELGIN POS PIN no computador!** 🖥️<br/><br/>
-<img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os públicos. As instruções à seguir são descritas a fim de auxiliá-los 😉**
+**Esta documentação mostra como fazer o download, instalação e ativação do Elgin POS PIN no computador!** 🖥️ <br/><br/>
+<img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os níveis de experiência técnica, do básico ao avançado.**
 
 ## 📝 Pré-requisitos
 💻 Possuir o Sistema Operacional Windows 10 ou Windows 11 instalado no computador<br/>
