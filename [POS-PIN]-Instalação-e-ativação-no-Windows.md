@@ -89,7 +89,7 @@ Caso não saiba, consulte o fornecedor do seu sistema de vendas.
 
 <img width="402" height="235" alt="image" src="https://github.com/user-attachments/assets/5d9e20b7-1f22-4063-a7a7-3808cddb410b" /><br/>
 
-2️⃣ **Ao iniciar o instalador TEF Hub, será apresentada a tela informativa referente a recomendação da memória RAM mínima disponível no computador para o uso do TEF Hub. É recomendado que seu computador possua pelo menos 4096 MB de memória RAM livres. Caso não possua, problemas como lentidões, falhas de instalação e afins podem ocorrer:**<br/>
+2️⃣ **Se a tela abaixo for apresentada, significa que o computador não possui os recursos mínimos para instalação do TEF (informados no início desse documento). A máquina deve ser substituída ou atualizada para atender aos requisitos, do contrário, problemas como lentidão no uso e falha nas vendas podem ocorrer:**<br/>
 
 <img width="405" height="201" alt="image" src="https://github.com/user-attachments/assets/09d7d0a1-b7ac-4b2f-bf6d-fffb520742c8" /><br/>
 
