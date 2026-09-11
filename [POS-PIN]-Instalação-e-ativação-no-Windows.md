@@ -97,14 +97,14 @@ Caso não saiba, consulte o fornecedor do seu sistema de vendas.
 
 <img width="673" height="459" alt="image" src="https://github.com/user-attachments/assets/63535f0d-a11b-4a26-8c47-ba1be6edd261" /><br/>
 
-4️⃣ Selecione as opções desejadas e em seguida, selecione "Avançar":<br/>
+4️⃣ Para uso no estabelecimento, selecione as opções de acordo com a imagem e clique em "Avançar":<br/>
 
 🎯Explicando as opções:<br/>
 * ℹ️ **`Gerenciador Padrão`**: Instalação obrigatória caso o sistema de vendas comunique-se com o TEF via troca de arquivos.<br/>
 * ℹ️ **`E1_Connect`**:  Instalação obrigatória caso o sistema de vendas seja executado via navegador (Web).<br/>
 * ℹ️ **`Cliente TEF`**:  Instalação obrigatória!<br/>
-  * ℹ️`Libs Homologação`: Caso o ambiente (PDV) seja utilizado para testes.<br/>
-  * ℹ️`Libs Produção`:  Caso o ambiente (PDV) seja utilizado para produção.<br/>
+  * ℹ️`Libs Homologação`: Selecione caso o PDV seja utilizado para testes (Desenvolvedores).<br/>
+  * ℹ️`Libs Produção`:  Selecione caso o PDV seja utilizado no estabelecimento (Lojista).<br/>
 
 <img width="722" height="510" alt="image" src="https://github.com/user-attachments/assets/3c870179-ceb3-4dcb-a988-be66344bde3b" /><br/>
 
