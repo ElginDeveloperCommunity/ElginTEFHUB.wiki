@@ -75,7 +75,7 @@ Tela inicial das configurações PDVCliSiTef. <br/> Vamos iniciar pela opção "
 ### ➡️ Sistema <br/>
 Preencha as informações a seguir: <br/><br/>
 **Endereço do SiTef:** Informe `127.0.0.1`. É padrão para SITEF Cloud.<br/>
-**Código de Empresa SiTef:** Informe o código de empresa SITEF presente no pedido TEF (https://tefelgin.com.br/).<br/>
+**Código de Empresa SiTef:** Informe o código de empresa SITEF presente no pedido TEF (https://tefelgin2.com.br/).<br/>
 **Código de Terminal SiTef:** Informe o número do terminal.<br/>
 **Porta Serial/USB - Pinpad.:** Informe a porta COM do PINPad ou "AUTO_USB".<br/>
 **Mensagem Padrão:** Mensagem que será apresentada no PINPad <br/><br/>
