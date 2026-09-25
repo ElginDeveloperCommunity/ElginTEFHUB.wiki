@@ -1,14 +1,17 @@
-## Olá parceiro de software e revenda TEF Elgin!
+## Olá, parceiro de software e revenda TEF!
+
+**Esta documentação mostra como fazer o download, instalação e configuração do PDVCliSiTef no computador!** 🖥️ <br/><br/>
+<img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os níveis de experiência técnica, do básico ao avançado.**
 
 Para a automação comercial comunicar-se com TEF, comumente é utilizada integração via biblioteca ou troca de arquivos.<br/>
-Casos nos quais a automação comercial utiliza troca de arquivos junto a SITEF (Cloud), era utilizado o Client Modular. **Agora está disponível o PDVCliSiTef❗**A evolução do Modular.
 
-**OBS: O MODULAR FOI TOTALMENTE DESCONTINUADO PELA FISERV.**
-
-
-🔹A título de uso (visão do cliente) continua da mesma forma, apresentando uma tela de controle e visualização do status da operação transacional/administrativa.
-
-🔥 Neste tópico focaremos no procedimento de instalação do PDVCliSiTef 👇
+## 📝 Pré-requisitos
+💻 Possuir o Sistema Operacional Windows 10 ou Windows 11 instalado no computador<br/>
+📂 Conta do usuário no Windows possuir acesso à leitura, gravação e escrita de arquivos <br/>
+🛜 Acesso à internet <br/>
+🌐 Acesso à um navegador de internet (Exemplo: Microsoft Edge, Google Chrome, Firefox Mozilla e entre outros) <br/>
+ℹ️ CNPJ do estabelecimento onde será instalado o TEF <br/>
+✅ O pedido do cliente em questão deve estar com o status "Finalizado com sucesso" no portal de pedidos (https://tefelgin2.com.br/) <br/>
 
 ## 1️⃣🔌 Instalando o PDVCliSiTef
 Realize o download do PDVCliSiTef versão 1.2.1.7P, [clicando aqui](https://github.com/user-attachments/files/23487197/V1.2.1.7P.zip). <br/>
@@ -44,7 +47,7 @@ Após o PDVCliSiTef ser instalado, serão criados os diretórios a seguir: <br/>
 <img width="809" height="373" alt="image" src="https://github.com/user-attachments/assets/47faec8a-9f15-4cdc-8067-204d3f42d806" />
 
 ## 3️⃣🖥️ Iniciando o PDVCliSiTef
-Em "C:/PDVCliSiTef", abra o aplicativo PDVSitef.exe. Na bandeja do Windows deve ser aberto o ícone quadrado em branco:
+Em `C:/PDVCliSiTef`, abra o aplicativo PDVSitef.exe. Na bandeja do Windows deve ser aberto o ícone quadrado em branco:
 
 <img width="747" height="524" alt="image" src="https://github.com/user-attachments/assets/16ff10c3-44df-4d0c-8ea8-0b57807d8c46" /> <br/>
 
@@ -111,7 +114,10 @@ Por fim, na tela de configurações, selecione "9 - Encerra":
 
 Feito, o PDVCliSiTef está configurado.
 
-O PDVCliSiTef deve constar iniciado na barra de tarefas ou bandeja Windows. <br/> Caso não esteja, inicie-o novamente selecionando o executável `PDVSiTef` presente em `"C:/PDVCliSiTef"`.
+O PDVCliSiTef deve constar iniciado na barra de tarefas ou bandeja Windows. <br/>
+<img width="168" height="40" alt="image" src="https://github.com/user-attachments/assets/912f9f6c-38a0-4b80-a8b8-d74accc4022b" />
+
+Caso não esteja, inicie-o novamente selecionando o executável `PDVSiTef` presente em `"C:/PDVCliSiTef"`.
 
 Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
 
