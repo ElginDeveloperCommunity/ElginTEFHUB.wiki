@@ -1,6 +1,6 @@
 ## Olá, parceiro de software e revenda TEF!
 
-**Vamos falar sobre um dos itens que mais geram dúvidas em quem utiliza TEF. O PINPad ou comumente conhecida, maquininha de cartão.**
+**Vamos falar sobre um dos itens que mais geram dúvidas em quem utiliza TEF. O PINPad ou comumente conhecido, "maquininha de cartão".**
 
 ## 📇 O que é PINPad?
 O PINPad é o equipamento físico onde o cliente digita a senha e insere a senha. Utilizando quando o cliente possui TEF (*Transferência Eletrônica de Fundos*) em seu estabelecimento.
