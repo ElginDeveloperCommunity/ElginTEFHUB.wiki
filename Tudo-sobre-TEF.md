@@ -10,7 +10,7 @@ O TEF (*Transferência Eletrônica de Fundos*) é uma solução multiadquirente 
 
 Por meio do TEF, a comunicação entre o PDV (ponto de venda/sistema de vendas), integrador TEF e autorizadores (adquirentes/bancos) ocorre de forma ordenada.<br/>
 
-O uso de autorizadores/adquirentes é possível devido, também, ao uso do PINPad, ou comumente chamada, "a maquininha". Tratamos mais sobre ela no tópico "O que é e como utilizar PINPad?"  (https://elgin.hubdns.com.br/elgin-tef-hub/o-que-e-e-como-utilizar-pinpad).
+O uso de autorizadores/adquirentes é possível devido, também, ao uso do PINPad, ou comumente chamada, "a maquininha". Tratamos mais sobre ela no tópico "O que é e como utilizar PINPad?" (https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/PINPad:-O-que-%C3%A9-e-como-utilizar)
 
 ### 💬 As transações podem ser realizadas por mais de uma adquirente?
 
