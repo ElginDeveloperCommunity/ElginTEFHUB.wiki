@@ -117,11 +117,11 @@ Não, o TEF Hub Elgin trabalha com as TEF Houses. Ele é exatamente um *Hub* (ce
 
 Hoje o TEF Hub Elgin possui integrado os motores (TEF Houses):
 
--> Fiserv (SITEF);
--> Destaxa (VBI);
--> Conexão Tech (Scope);
--> Auttar (CTF).
-
+-> Fiserv (SITEF); <br/>
+-> Destaxa (VBI); <br/>
+-> Conexão Tech (Scope); <br/>
+-> Auttar (CTF). <br/>
+ 
 Ou seja, utilizando o TEF Hub Elgin não é necessário limitar-se ás opções de uma só TEF House.
 
 ## ❓ Suporte e Dúvidas
