@@ -39,11 +39,11 @@ Sou um lojista e desejo utilizar a adquirente "X" em transações débito e adqu
 [MULTIBANDEIRAS.xlsx](https://github.com/user-attachments/files/33581421/MULTIBANDEIRAS.xlsx)
 
 
-🔹**Passo 3:** Eu, lojista, preencherei a planilha e encaminharei ao time do sistema de vendas.
+🔹**Passo 4:** Eu, lojista, preencherei a planilha e encaminharei ao time do sistema de vendas.
 
-🔹**Passo 4:** O time do sistema de vendas/revenda do sistema de vendas, anexará esta planilha no pedido TEF (via https://tefelgin2.com.br/).
+🔹**Passo 5:** O time do sistema de vendas/revenda do sistema de vendas, anexará esta planilha no pedido TEF (via https://tefelgin2.com.br/). <br/><br/> 🔍 Para acessar o manal de inclusão de arquivos em pedidos, siga: <br/> https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BGeral%5D-Como-incluir-arquivos-no-pedido-TEF%3F
 
-🔹**Passo 5:** O time da Elgin realizará o procedimento de roteamento de multibandeiras no servidor.
+🔹**Passo 6:** O time da Elgin realizará o procedimento de roteamento de multibandeiras no servidor.
 
 > Com "multibandeiras" me refiro à Master, Visa, Elo, Cabal e afins. Bandeiras de cartões.
 
