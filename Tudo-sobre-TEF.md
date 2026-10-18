@@ -41,7 +41,7 @@ Sou um lojista e desejo utilizar a adquirente "X" em transações débito e adqu
 
 🔹**Passo 4:** Eu, lojista, preencherei a planilha e encaminharei ao time do sistema de vendas.
 
-🔹**Passo 5:** O time do sistema de vendas/revenda do sistema de vendas, anexará esta planilha no pedido TEF (via https://tefelgin2.com.br/). <br/><br/> 🔍 Para acessar o manal de inclusão de arquivos em pedidos, siga: <br/> https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BGeral%5D-Como-incluir-arquivos-no-pedido-TEF%3F
+🔹**Passo 5:** O time do sistema de vendas/revenda do sistema de vendas, anexará esta planilha no pedido TEF (via https://tefelgin2.com.br/). <br/><br/> 🔍 Para acessar o manal de inclusão de arquivos em pedidos, siga: <br/> https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BPortal-de-Pedidos%5D-Como-incluir-arquivos-no-pedido-TEF%3F
 
 🔹**Passo 6:** O time da Elgin realizará o procedimento de roteamento de multibandeiras no servidor.
 
