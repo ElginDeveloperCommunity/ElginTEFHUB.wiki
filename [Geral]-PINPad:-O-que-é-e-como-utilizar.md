@@ -75,7 +75,7 @@ Encontre o modelo do seu PINPad e então selecione "Software" > "Gertec-Full-Ins
 
 Em "Faça aqui o download do instalador de drivers da Ingenico", selecione "Baixar".
 
-🔹**Verifone:** https://www.verifone.com/pt-br
+🔹**Verifone:** https://docs.verifone.com/hardware-products/hardware/engage-devices/pxxx-series/p200
 
 Não foi encontrada a URL exata de download de seus drivers. Recomendamos que o cliente/revenda de software contate a fornecedora para assim, a instalação ser realizada.
 
