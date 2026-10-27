@@ -1,9 +1,10 @@
 ## Olá, parceiro de software e revenda TEF!
 
-**Esta documentação mostra como fazer o download, instalação e configuração do PDVCliSiTef no computador!** 🖥️ <br/><br/>
-**⚠ O PDVCliSiTef é a atualização do antigo, e descontinuado, Modular Client**.
+**Esta documentação mostra como fazer o download, instalação e configuração do PDVCliSiTef no computador!** 🖥️ <br/>
 
 <img width="30" height="28" alt="image" src="https://github.com/user-attachments/assets/09db0ad4-0657-4f55-9b9c-f33e06214427" /> **Este material é destinado à todos os níveis de experiência técnica, do básico ao avançado.**
+
+**⚠ O PDVCliSiTef é a atualização do antigo, e descontinuado, Modular Client**.
 
 Para a automação comercial comunicar-se com TEF, comumente é utilizada integração via biblioteca ou troca de arquivos.<br/>
 
