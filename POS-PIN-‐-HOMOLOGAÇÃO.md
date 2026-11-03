@@ -5,9 +5,7 @@
 
 ## 🖥️ Modelos Homologados por Adquirente
 
-
-<img width="350" height="550" alt="b5d86802-80bd-4345-942d-d6d2ebf7ad75" src="https://github.com/user-attachments/assets/aa4c678c-c090-4f09-9879-5786e3e0da94" />
-
+<img width="350" height="500" alt="WhatsApp Image 2026-11-03 at 13 05 29" src="https://github.com/user-attachments/assets/bfe14eb5-72a5-4276-94aa-d71a7a1d64d5" />
 
 
 ## Procedimento de Homologação
