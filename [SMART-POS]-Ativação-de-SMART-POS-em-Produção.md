@@ -11,7 +11,8 @@ Caso precise de ajuda pode falar com o executivo Elgin que te atende ou baixar o
 
 ### Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? Veja a lista abaixo:
   
-<img width="350" height="550" alt="WhatsApp Image 2026-11-03 at 13 05 29" src="https://github.com/user-attachments/assets/15293a60-31fc-4929-b94e-31bc0361de5e" />
+<img width="350" height="550" alt="WhatsApp Image 2026-11-03 at 14 08 01" src="https://github.com/user-attachments/assets/d304c651-3559-41c5-adb7-064055c50e73" />
+
 
 
 > [!IMPORTANT]
