@@ -11,8 +11,8 @@ Caso precise de ajuda pode falar com o executivo Elgin que te atende ou baixar o
 
 ### Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? Veja a lista abaixo:
   
+<img width="350" height="550" alt="WhatsApp Image 2026-11-03 at 13 05 29" src="https://github.com/user-attachments/assets/15293a60-31fc-4929-b94e-31bc0361de5e" />
 
-<img width="350" height="550" alt="b5d86802-80bd-4345-942d-d6d2ebf7ad75" src="https://github.com/user-attachments/assets/3b9fcfaa-696a-4a39-b9eb-e1b4d155886b" />
 
 > [!IMPORTANT]
 >A SMARTPOS da Pag Seguro, Stone, Picpay e Mercado Pago é necessário solicitar a **liberação** da aplicação junto a adquirência, 
