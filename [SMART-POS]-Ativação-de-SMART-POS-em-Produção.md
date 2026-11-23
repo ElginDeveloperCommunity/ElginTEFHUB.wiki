@@ -11,7 +11,7 @@ Caso precise de ajuda pode falar com o executivo Elgin que te atende ou baixar o
 
 ### Você já sabe quais SMART POS estão Homologadas e poderá ser utilizada no cliente? Veja a lista abaixo:
   
-<img width="350" height="550" alt="WhatsApp Image 2026-11-03 at 14 08 01" src="https://github.com/user-attachments/assets/d304c651-3559-41c5-adb7-064055c50e73" />
+<img width="350" height="550" alt="POS_ADQ_112026 3" src="https://github.com/user-attachments/assets/e6bbb92d-0638-46a2-b5e7-3316b2fdf854" />
 
 
 
@@ -62,7 +62,7 @@ No corpo da mensagem terá o Token e a Senha liberada para seu cliente.
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>📲 Como instalar o aplicativo Smart TEF</h1><p>A instalação do aplicativo <strong>Smart TEF</strong> varia de acordo com o modelo e a adquirência do terminal.</p>  
-De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE, PICPAY e Mercado Pago precisam de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. As outras adquirencias a aplicação está na loja pública por isso não precisa liberar.  
+De todas as adquirencias Homologadas, apenas PAGSEGURO, STONE e PICPAY precisam de liberação com a adquirencia para baixar a aplicação conforme mencionado anteriormente. As outras adquirencias a aplicação está na loja pública por isso não precisa liberar.  
 Você será avisado no campo mensagens no pedido e tambem por email assim que puder baixar a aplicação na POS.  
 
 <h3>Clique na sua adquirencia abaixo e veja o processo para baixar a aplicação SMART TEF:</h3>  
