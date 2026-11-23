@@ -16,7 +16,7 @@ Caso precise de ajuda pode falar com o executivo Elgin que te atende ou baixar o
 
 
 > [!IMPORTANT]
->A SMARTPOS da Pag Seguro, Stone, Picpay e Mercado Pago é necessário solicitar a **liberação** da aplicação junto a adquirência, 
+>A SMARTPOS da Pag Seguro, Ston e Picpay é necessário solicitar a **liberação** da aplicação junto a adquirência, 
 >mas fique tranquilo, nós que fazemos isso para você.
 >Por isso é importante você preencher todos os dados solicitados na hora de colocar o pedido de seu cliente ok?
 >Para essas 3 adquirencias é necessarios informar no pedido esses dados abaixo:
@@ -24,7 +24,6 @@ Caso precise de ajuda pode falar com o executivo Elgin que te atende ou baixar o
 >- Pagseguro – Informar o NS (número de série), está localizado atrás da bandeja de impressão do terminal. Prazo liberação 24 horas
 > - Stone – Informar  o stonecode, No terminal vá em Menu > Ajustes > Sobre e terá acesso a essa informação. Prazo liberação 24 horas
 >- Picpay - Informar o NS localizado atrás da bandeja de impressão do terminal. Prazo liberação 48 horas
->- Mercado Pago - Informar o Número Serial (SN) está localizado atrás da bandeja de impressão do terminal e o email cadastrado no Mercado Pago. Prazo de liberação 72 horas uteis
 >
 >Apos cadastrar o seu pedido, informando todos os dados solicitados é só aguardar. Assim que a liberação for feita, você receberá no campo mensagens do >pedido o Token e Senha que irá utilizar para ativar a aplicação "SMART TEF" na POS de seu cliente.   
 >
@@ -84,7 +83,7 @@ Você será avisado no campo mensagens no pedido e tambem por email assim que pu
 
 </blockquote><hr><h1>🔵 PagSeguro</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Clique sobre o ícone <strong>"Loja de apps"</strong>, presente na tela inicial.</p></li><li><p>Digite na busca o nome do aplicativo desejado:<br><strong>"Smart TEF"</strong></p></li><li><p>Após encontrar o aplicativo, clique em <strong>baixar/instalar</strong>.</p></li>
 
-## Se tiver problemas para instalação Verifique as soluções abaixo:
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
 
 - Caso a aplicação não apareça na loja de aplicativos, reinicie a POS conectado a internet e cheque novamente o aplicativo na loja. Importante também checar o histórico de seu pedido para saber se a aplicação já está liberada para instalação, Pagseguro tem o prazo de 24 horas para liberação da aplicação e se mesmo assim não aparecer, acione nosso suporte produção para auxilio. 
 - Importante que a SMART POS esteja conectada a internet, seja pelo chip 5G ou wifi (recomendado).
@@ -94,7 +93,7 @@ Você será avisado no campo mensagens no pedido e tambem por email assim que pu
 </ol><hr><h1>🟢 Stone</h1><h3>Como instalar o aplicativo</h3><p>Após a aplicação ser <strong>liberada pela adquirência</strong>:</p><ol><li><p>Reinicie o seu terminal POS conectado a internet.</p></li><li><p>Certifique-se de que o POS esteja <strong>conectado à internet</strong>.</p></li><li><p>A aplicação será <strong>instalada automaticamente</strong>.</p></li></ol>
 
 
-## Se tiver problemas para instalação Verifique as soluções abaixo:
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
 
 - Na Stone a aplicação é instalada automaticamente após liberada pela adquirencia e após a SMART POS ser reiniciada. Então é importante checar que a POS esteja conectada uma rede de internet e que a mesma esteja funcional. 
 - Importante também checar o histórico de seu pedido para saber se a aplicação já está liberada para instalação, Stone tem o prazo de 24 horas para liberação da aplicação e se mesmo assim não instalar, acione nosso suporte produção para auxilio. 
@@ -102,43 +101,127 @@ Você será avisado no campo mensagens no pedido e tambem por email assim que pu
 
 
 
-<hr><h1>🟢 PicPay</h1><h3>Como instalar o aplicativo</h3><p>Após a aplicação ser <strong>liberada pela adquirência</strong>:</p><ol><li><p>Reinicie o seu terminal POS.</p></li><li><p>Certifique-se de que o POS esteja <strong>conectado à internet</strong>.</p></li><li><p>A aplicação será <strong>instalada automaticamente</strong>.</p></li></ol><blockquote><p>⚠️ <strong>Importante:</strong> deixe seu POS sempre <strong>carregado</strong>. Bateria baixa pode prejudicar a instalação da aplicação.</p></blockquote><hr><h1>🔵 Cielo</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Acesse a aba <strong>Apps</strong> na sua máquina.</p></li><li><p>Selecione o aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li><li><p>Preencha com o <strong>usuário e senha</strong> criados no site Cielo.</p></li><li><p>Clique em <strong>"Confirmar"</strong>.</p></li><li><p>Agora você já pode acessar o aplicativo <strong>"Smart TEF"</strong>.</p></li></ol><hr><h1>🟢 Clover</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Na tela inicial da maquininha, abra o aplicativo <strong>"App Market"</strong>.</p></li><li><p>Procure pelo aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li></ol><hr><h1>🔴 GetNet</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Acesse a <strong>GetStore</strong>.</p></li><li><p>Procure pelo aplicativo <strong>"SMARTTEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li></ol><blockquote><p>⚠️ <strong>Atenção:</strong> na busca, digite <strong>SMARTTEF</strong> (tudo junto).</p></blockquote><hr><h1>🔴 Rede</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Clique sobre o ícone <strong>"Laranjinha Store"</strong>, presente na tela inicial de apps.</p></li><li><p>Após abrir a loja, clique sobre a <strong>lupa</strong> (canto superior direito).</p></li><li><p>Digite o nome do aplicativo:<br><strong>"Smart TEF MOBI"</strong></p></li><li><p>Após localizar o aplicativo, clique no botão <strong>"Instalar"</strong>.</p></li></ol><hr><h1>🟠 Safrapay</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Na tela inicial, clique nos <strong>3 pontinhos</strong> no canto superior direito.</p></li><li><p>Digite a função <strong>9998</strong>.</p></li><li><p>Selecione o aplicativo <strong>Safrapay Store</strong>.</p></li><li><p>Na loja, procure por:<br><strong>"SMARTTEF"</strong></p></li><li><p>Selecione o aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"INSTALAR"</strong> para instalar o aplicativo no terminal.</p></li></ol><hr><h1>🟣 Vero</h1><h3>Como instalar o aplicativo</h3><ol><li><p>No terminal, acesse a loja de aplicativos <strong>"Vero Store"</strong>.</p></li><li><p>Selecione o aplicativo desejado:<br><strong>"SMART TEF"</strong></p></li><li><p>Selecione o botão <strong>"INSTALAR"</strong> para instalar o aplicativo no terminal.</p></li></ol><hr><h1>🟦 SiPag</h1><h2>Como instalar o aplicativo?</h2><p>Identifique abaixo o <strong>MODELO do seu TERMINAL</strong> e siga a instrução correspondente para <strong>BAIXAR o aplicativo</strong>.</p><h3>⚠️ IMPORTANTE</h3><p>Para os dispositivos <strong>X990 e DX8000</strong>, a SiPag <strong>não disponibiliza loja de aplicativo</strong>.</p><p>O aplicativo vem <strong>instalado nativamente na máquina</strong>, não sendo necessário fazer instalação manual.</p><hr><h2>📱 Modelo P2</h2><ol><li><p>Na tela de apps, selecione <strong>"App Market"</strong>.</p></li><li><p>Busque o aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li><li><p>O app <strong>"Smart TEF"</strong> será exibido na tela de apps.</p></li></ol><hr><h3>🔎 Onde encontro o aplicativo?</h3><ol><li><p>Acesse a tela de aplicativos da maquininha.</p></li><li><p>Localize o app <strong>"Smart TEF"</strong>.</p></li></ol><p>Caso o aplicativo <strong>não esteja visível</strong>, siga o procedimento para atualização/instalação correspondente ao modelo do terminal.</p><hr><h2>📱 Modelo X990</h2><ol><li><p>Certifique-se de que o terminal esteja <strong>ligado, carregado e conectado a uma rede Wi-Fi (preferencialmente) ou rede móvel (via chip)</strong>.</p></li><li><p>Reinicie o terminal.</p></li><li><p>Após alguns minutos, o terminal se comunicará automaticamente com a plataforma e iniciará o <strong>download da atualização</strong>.</p></li><li><p>Não haverá exibição de tela de carregamento.</p></li><li><p>A atualização ocorre <strong>em segundo plano</strong>.</p></li></ol><blockquote><p>ℹ️ Após a atualização, o aplicativo <strong>Smart TEF</strong> deverá estar disponível na tela de aplicativos.</p></blockquote><hr><h2>📱 Modelo DX8000</h2><ol><li><p>Pressione o botão de <strong>liga/desliga</strong>.</p></li><li><p>Será exibido um menu na lateral direita da tela.</p></li><li><p>Clique em <strong>"Services"</strong>.</p></li><li><p>Clique em <strong>"TEM Call"</strong>.</p></li><li><p>Em seguida, clique em <strong>"Check for updates"</strong>.</p></li><li><p>Aguarde o processo de instalação.</p></li><li><p>Ao finalizar, clique em <strong>"Close"</strong>.</p></li><li><p>O aplicativo <strong>"Smart TEF"</strong> será exibido na tela de apps.</p></li></ol>  
-
-# 🔵 Mercado Pago
-
-## Como obter o Número Serial (SN)?
-
-O **Número Serial (SN)** está localizado atrás da **bandeja de impressão** do terminal.
-
-Para realizar a solicitação de vinculação, informe no **Portal de Pedidos**:
-
-- **Número Serial (SN)**
-- **E-mail cadastrado no Mercado Pago**
-
-## Qual o prazo para liberar?
-
-⏱️ O prazo para liberação é de **72 horas úteis**.
-
-## Como instalar o app após a liberação?
-
-Após receber a atualização:
-
-1. **Reinicie o terminal.**
-2. Faça login utilizando a sua **conta do Mercado Pago**.
-
-> ⚠️ **IMPORTANTE:** Ao solicitar a vinculação, mantenha o **terminal ligado** até que ele receba a atualização.
-
-## 🔑 Credenciais de API Mercado Pago
-
-Também é importante cadastrar a **credencial da API do Mercado Pago** para que o cliente possa realizar **estornos de transações** quando necessário.
-
-Para configurar, siga o passo a passo disponível em:
-
-👉 [**Credenciais API — Smart POS Mercado Pago**](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/CREDENCIAIS-API-SMART-POS-MERCADO-PAGO#credenciais)
+<hr><h1>🟢 PicPay</h1><h3>Como instalar o aplicativo</h3><p>Após a aplicação ser <strong>liberada pela adquirência</strong>:</p><ol><li><p>Reinicie o seu terminal POS.</p></li><li><p>Certifique-se de que o POS esteja <strong>conectado à internet</strong>.</p></li><li><p>A aplicação será <strong>instalada automaticamente</strong>.</p></li></ol>
 
 
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
 
-<hr><h2>💡 Observações importantes</h2><ul><li><p>Mantenha o terminal <strong>conectado à internet</strong> durante o processo.</p></li><li><p>Mantenha o terminal <strong>carregado</strong> para evitar interrupções.</p></li><li><p>Em terminais que dependem de liberação da adquirência, a instalação somente ocorrerá após a <strong>liberação da aplicação</strong>.</p></li><li><p>Para os modelos SiPag <strong>X990 e DX8000</strong>, o aplicativo é instalado por meio do processo de atualização do terminal.</p></li></ul></body></html><!--EndFragment-->
+- Na PicPay a aplicação é instalada automaticamente após liberada pela adquirencia e após a SMART POS ser reiniciada. Então é importante checar que a POS esteja conectada uma rede de internet e que a mesma esteja funcional. 
+- Importante também checar o histórico de seu pedido para saber se a aplicação já está liberada para instalação, PicPay tem o prazo de 48 horas para liberação da aplicação e se mesmo assim não instalar, acione nosso suporte produção para auxilio. 
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+
+
+<hr><h1>🔵 Cielo</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Acesse a aba <strong>Apps</strong> na sua máquina.</p></li><li><p>Selecione o aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li><li><p>Preencha com o <strong>usuário e senha</strong> criados no site Cielo.</p></li><li><p>Clique em <strong>"Confirmar"</strong>.</p></li><li><p>Agora você já pode acessar o aplicativo <strong>"Smart TEF"</strong>.</p></li></ol>
+
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se a sua SMART POS não tiver a loja de aplicativos disponível você precisa acionar a adquirencia para verificação. No seu caso a própria Cielo.
+- Na instalação de aplicativos pela loja você precisa digitar seu login e senha cielo. Duvidas sobre o login, ou qualquer problema relacionado a ele, você deve acionar a Cielo.
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+- Mantenha o SMART POS conectado a internet.
+- Se caso não encontrar o aplicativo SMART TEF na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+
+<hr><h1>🟢 Clover</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Na tela inicial da maquininha, abra o aplicativo <strong>"App Market"</strong>.</p></li><li><p>Procure pelo aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li></ol>
+
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se a sua SMART POS não tiver a loja de aplicativos disponível você precisa acionar a adquirencia para verificação. No seu caso o suporte da clover.
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+- Mantenha o SMART POS conectado a internet.
+- Se caso não encontrar o aplicativo SMART TEF na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+
+<hr><h1>🔴 GetNet</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Acesse a <strong>GetStore</strong>.</p></li><li><p>Procure pelo aplicativo <strong>"SMARTTEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li></ol><blockquote><p>⚠️ <strong>Atenção:</strong> na busca, digite <strong>SMARTTEF</strong> (tudo junto).</p></blockquote>
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se a sua SMART POS não tiver a loja de aplicativos disponível você precisa acionar a adquirencia para verificação. No seu caso a própria GetNet.
+- As vezes a loja de aplicativos da GetNet (GETSTORE) pode solicitar o login e senha que é fornecido quando você adquire a SMAT POS junto adquirencia. 
+Em caso de duvidas, você precisa acionar a GetNet.
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+- Mantenha o SMART POS conectado a internet.
+- Se caso não encontrar o aplicativo SMART TEF na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+<hr><h1>🔴 Rede</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Clique sobre o ícone <strong>"Laranjinha Store"</strong>, presente na tela inicial de apps.</p></li><li><p>Após abrir a loja, clique sobre a <strong>lupa</strong> (canto superior direito).</p></li><li><p>Digite o nome do aplicativo:<br><strong>"Smart TEF MOBI"</strong></p></li><li><p>Após localizar o aplicativo, clique no botão <strong>"Instalar"</strong>.</p></li></ol>
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se a sua SMART POS não tiver a loja de aplicativos disponível você precisa acionar a adquirencia para verificação. No seu caso a própria Rede.
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+- Mantenha o SMART POS conectado a internet.
+- Se caso não encontrar o aplicativo SMART TEF MOBI na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+
+<hr><h1>🟠 Safrapay</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Na tela inicial, clique nos <strong>3 pontinhos</strong> no canto superior direito.</p></li><li><p>Digite a função <strong>9998</strong>.</p></li><li><p>Selecione o aplicativo <strong>Safrapay Store</strong>.</p></li><li><p>Na loja, procure por:<br><strong>"SMARTTEF"</strong></p></li><li><p>Selecione o aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"INSTALAR"</strong> para instalar o aplicativo no terminal.</p></li></ol>
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se a sua SMART POS não tiver a loja de aplicativos disponível você precisa acionar a adquirencia para verificação. No seu caso a própria SafraPay.
+- Se tiver problemas em acessar a loja de aplicativos ou qualquer mensagem de falha, você precisa acionar a adquiencia SafraPay.
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+- Mantenha o SMART POS conectado a internet.
+- Se caso não encontrar o aplicativo SMARTTEF na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+
+<hr><h1>🟣 Vero</h1><h3>Como instalar o aplicativo</h3><ol><li><p>No terminal, acesse a loja de aplicativos <strong>"Vero Store"</strong>.</p></li><li><p>Selecione o aplicativo desejado:<br><strong>"SMART TEF"</strong></p></li><li><p>Selecione o botão <strong>"INSTALAR"</strong> para instalar o aplicativo no terminal.</p></li></ol>
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se a sua SMART POS não tiver a loja de aplicativos disponível você precisa acionar a adquirencia para verificação. No seu caso a própria Vero.
+- Se tiver problemas em acessar a loja de aplicativos ou qualquer mensagem de falha, você precisa acionar a adquiencia Vero.
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+- Mantenha o SMART POS conectado a internet.
+- Se caso não encontrar o aplicativo SMART TEF na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+
+
+<hr><h1>🟦 SiPag</h1><h2>Como instalar o aplicativo?</h2><p>Identifique abaixo o <strong>MODELO do seu TERMINAL</strong> e siga a instrução correspondente para <strong>BAIXAR o aplicativo</strong>.</p><h3>⚠️ IMPORTANTE</h3><p>Para os dispositivos <strong>X990 e DX8000</strong>, a SiPag <strong>não disponibiliza loja de aplicativo</strong>.</p><p>O aplicativo vem <strong>instalado nativamente na máquina</strong>, não sendo necessário fazer instalação manual.</p>
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Como os 2 modelos citados não possui loja de aplicativos, a aplicação precisa vir nativamente instalada. Então certifique que ela esteja conectada a internet e reinicie a POS caso a aplicação não aparece.
+- Se caso não encontrar o aplicativo SMART TEF na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+
+<hr><h2>📱 Modelo P2</h2><ol><li><p>Na tela de apps, selecione <strong>"App Market"</strong>.</p></li><li><p>Busque o aplicativo <strong>"Smart TEF"</strong>.</p></li><li><p>Clique em <strong>"Instalar"</strong>.</p></li><li><p>O app <strong>"Smart TEF"</strong> será exibido na tela de apps.</p></li></ol><hr><h3>🔎 Onde encontro o aplicativo?</h3><ol><li><p>Acesse a tela de aplicativos da maquininha.</p></li><li><p>Localize o app <strong>"Smart TEF"</strong>.</p></li></ol><p>Caso o aplicativo <strong>não esteja visível</strong>, siga o procedimento para atualização/instalação correspondente ao modelo do terminal.</p>
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se a sua SMART POS não tiver a loja de aplicativos disponível você precisa acionar a adquirencia para verificação. No seu caso a própria Sipag.
+- Se tiver problemas em acessar a loja de aplicativos ou qualquer mensagem de falha, você precisa acionar a adquiencia Sipag.
+- Também é importante que sua SMMART POS não esteja com nível de bateria baixo, caso esteja, recomendamos que carrega-a antes de fazer o processo. 
+- Mantenha o SMART POS conectado a internet.
+- Se caso não encontrar o aplicativo SMART TEF na loja, veja se a SMART POS de seu cliente realmente é o modelo homologado e liberado. 
+Você pode ver a lista logo no inicio desse artigo. 
+- Se mesmo assim não conseguir encontrar a aplicação, acionar nosso suporte produção Elgin para auxilio. 
+
+
+
+<hr><h2>📱 Modelo X990</h2><ol><li><p>Certifique-se de que o terminal esteja <strong>ligado, carregado e conectado a uma rede Wi-Fi (preferencialmente) ou rede móvel (via chip)</strong>.</p></li><li><p>Reinicie o terminal.</p></li><li><p>Após alguns minutos, o terminal se comunicará automaticamente com a plataforma e iniciará o <strong>download da atualização</strong>.</p></li><li><p>Não haverá exibição de tela de carregamento.</p></li><li><p>A atualização ocorre <strong>em segundo plano</strong>.</p></li></ol><blockquote><p>ℹ️ Após a atualização, o aplicativo <strong>Smart TEF</strong> deverá estar disponível na tela de aplicativos.</p></blockquote><hr><h2>📱 Modelo DX8000</h2><ol><li><p>Pressione o botão de <strong>liga/desliga</strong>.</p></li><li><p>Será exibido um menu na lateral direita da tela.</p></li><li><p>Clique em <strong>"Services"</strong>.</p></li><li><p>Clique em <strong>"TEM Call"</strong>.</p></li><li><p>Em seguida, clique em <strong>"Check for updates"</strong>.</p></li><li><p>Aguarde o processo de instalação.</p></li><li><p>Ao finalizar, clique em <strong>"Close"</strong>.</p></li><li><p>O aplicativo <strong>"Smart TEF"</strong> será exibido na tela de apps.</p></li></ol>  
+
+
+## Se tiver problemas na instalação, Verifique as soluções abaixo:
+
+- Se tiver problemas/falhas na atualização da POS acione a adquirencia Sipag.
+
+
 </body>
 </html>
 
