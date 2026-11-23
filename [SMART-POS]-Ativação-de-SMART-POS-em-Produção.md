@@ -77,9 +77,6 @@ Você será avisado no campo mensagens no pedido e tambem por email assim que pu
 [SafraPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-safrapay)  
 [Vero](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-vero)  
 [Sipag](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-sipag)   
-[Mercado Pago](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-mercado-pago)  
-
-
 
 </blockquote><hr><h1>🔵 PagSeguro</h1><h3>Como instalar o aplicativo</h3><ol><li><p>Clique sobre o ícone <strong>"Loja de apps"</strong>, presente na tela inicial.</p></li><li><p>Digite na busca o nome do aplicativo desejado:<br><strong>"Smart TEF"</strong></p></li><li><p>Após encontrar o aplicativo, clique em <strong>baixar/instalar</strong>.</p></li>
 
