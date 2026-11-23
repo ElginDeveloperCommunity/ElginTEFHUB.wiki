@@ -236,6 +236,10 @@ Abra a aplicação SMART TEF e siga a ordem de ativação usando o Token e senha
 
 <img width="900" height="600" alt="WhatsApp Image 2026-08-14 at 10 02 26" src="https://github.com/user-attachments/assets/286d91f5-aa86-4e99-96ce-d7726c390178" />
 
+Caso tenha alguma falha na ativação, certifique-se que a SMART POS esteja conectado a uma rede de internet e que o token e senha digitados estão corretos conforme histórico de seu pedido. Importante respeitar Maiúsculo e Minúsculo. 
+Em caso de Duvidas, acione nosso Suporte produção Elgin. 
+
+
 ### Pronto!! viu como é fácil? 
 
 Agora você precisa retornar ao pedido do seu cliente no portal para concluir o processo.
