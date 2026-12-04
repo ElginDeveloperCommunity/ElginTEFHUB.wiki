@@ -4,8 +4,7 @@
 - Ter um POS de **produção**
 
 ## 🖥️ Modelos Homologados por Adquirente
-<img width="350" height="550" alt="WhatsApp Image 2026-11-03 at 14 08 01" src="https://github.com/user-attachments/assets/c93fc0f5-b6bc-45ca-a35a-e73d1473600b" />
-
+<img width="350" height="550" alt="WhatsApp Image 2026-12-04 at 09 26 34" src="https://github.com/user-attachments/assets/d6d0d085-7e10-4c75-aac5-bb410dc5644d" />
 
 
 ## Procedimento de Homologação
