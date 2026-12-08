@@ -12,10 +12,10 @@
 
 
 
-#### 💾 [PIX Pagseguro](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/blob/master/ELGIN%20TEF%20HUB/Documentos/ELGIN%20TEF%20HUB%20%20-%20PIX%20SICOOB.pdf)
+#### 💾 [PIX Pagseguro](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/blob/master/ELGIN%20TEF%20HUB/Documentos/ELGIN%20TEF%20HUB%20-%20PIX%20%20PagSeguro%20-%20PagBank.pdf)
 
 
-#### 💾 [PIX Banco do Nordeste](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/blob/master/ELGIN%20TEF%20HUB/Documentos/ELGIN%20TEF%20HUB%20%20-%20PIX%20SICOOB.pdf)
+#### 💾 [PIX Banco do Nordeste](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/blob/master/ELGIN%20TEF%20HUB/Documentos/ELGIN%20TEF%20HUB%20-%20PIX%20Banco%20Nordeste.pdf)
 
 #### 💾 [PIX Mercado Pago](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/blob/master/ELGIN%20TEF%20HUB/Documentos/ELGIN%20TEF%20HUB%20-%20PIX%20Mercado%20Pago.pdf)
 
