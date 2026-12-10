@@ -115,16 +115,16 @@ Utilize a tabela abaixo para acessar diretamente o procedimento correspondente �
 
 | Adquirente | Loja / Aplicativo | Exige liberação prévia? | Procedimento |
 |---|---|---|---|
-| 🔵 **PagSeguro** | Loja de apps | Sim | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-41-pagseguro) |
-| 🟢 **Stone** | Instalação automática | Sim | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-42-stone) |
-| 🟢 **PicPay** | Instalação automática | Sim | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-43-picpay) |
-| 🔵 **Cielo** | Apps | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-44-cielo) |
-| 🟢 **Clover** | App Market | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-45-clover) |
-| 🔴 **GetNet** | GetStore | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-46-getnet) |
-| 🔴 **Rede** | Laranjinha Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-47-rede) |
-| 🟠 **SafraPay** | SafraPay Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-48-safrapay) |
-| 🟣 **Vero** | Vero Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-49-vero) |
-| 🟦 **SiPag** | App Market / Atualização nativa | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-410-sipag)
+| 🔵 **PagSeguro** | Loja de apps | Sim | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-41-pagseguro) |
+| 🟢 **Stone** | Instalação automática | Sim | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-42-stone) |
+| 🟢 **PicPay** | Instalação automática | Sim | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-43-picpay) |
+| 🔵 **Cielo** | Apps | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-44-cielo) |
+| 🟢 **Clover** | App Market | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-45-clover) |
+| 🔴 **GetNet** | GetStore | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-46-getnet) |
+| 🔴 **Rede** | Laranjinha Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-47-rede) |
+| 🟠 **SafraPay** | SafraPay Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-48-safrapay) |
+| 🟣 **Vero** | Vero Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-49-vero) |
+| 🟦 **SiPag** | App Market / Atualização nativa | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%90-Solu%C3%A7%C3%A3o-POS-PIN#-410-sipag)
 
 ---
 
