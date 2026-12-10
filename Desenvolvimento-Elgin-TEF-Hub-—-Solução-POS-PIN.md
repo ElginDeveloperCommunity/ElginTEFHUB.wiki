@@ -388,6 +388,11 @@ Após concluir a instalação ou atualização, acesse a tela inicial da Smart P
 | Vero | Smart TEF |
 | SiPag | Smart TEF |
 
+
+
+<img width="737" height="637" alt="WhatsApp Image 2026-12-10 at fff11 34 44" src="https://github.com/user-attachments/assets/e64e095f-0b56-4176-b840-82b1871781d7" />
+
+
 > [!NOTE]
 > A identificação do aplicativo pode variar conforme a adquirente. Para a Rede, utilize o nome **Smart TEF MOBI**.
 
