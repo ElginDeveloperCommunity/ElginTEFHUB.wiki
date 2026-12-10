@@ -1,37 +1,33 @@
 <html>
 <body>
-
 ## 📑 Índice
 
-1. [[📌 Visão geral da solução POS PIN](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-1-vis%C3%A3o-geral-da-solu%C3%A7%C3%A3o-pos-pin)](#-1-visão-geral-da-solução-pos-pin)
-2. [[📱 Modelos de Smart POS homologados](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-2-verifique-os-modelos-de-smart-pos-homologados)](#-2-verifique-os-modelos-de-smart-pos-homologados)
-   - [[2.1. Informações necessárias para liberação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#21-informa%C3%A7%C3%B5es-necess%C3%A1rias-para-libera%C3%A7%C3%A3o)](#21-informações-necessárias-para-liberação)
-3. [[📲 Instalação do aplicativo Smart TEF](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-3-instala%C3%A7%C3%A3o-do-aplicativo-smart-tef)](#-3-instalação-do-aplicativo-smart-tef)
-   - [[3.1. Acesso rápido aos procedimentos por adquirente](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
-4. [[🛠️ Procedimentos detalhados de instalação por adquirente](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#%EF%B8%8F-4-procedimentos-detalhados-de-instala%C3%A7%C3%A3o-por-adquirente)](#️-4-procedimentos-detalhados-de-instalação-por-adquirente)
-   - [[4.1. PagSeguro](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-41-pagseguro)](#-41-pagseguro)
-   - [[4.2. Stone](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-42-stone)](#-42-stone)
-   - [[4.3. PicPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-43-picpay)](#-43-picpay)
-   - [[4.4. Cielo](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-44-cielo)](#-44-cielo)
-   - [[4.5. Clover](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-45-clover)](#-45-clover)
-   - [[4.6. GetNet](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-46-getnet)](#-46-getnet)
-   - [[4.7. Rede](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-47-rede)](#-47-rede)
-   - [[4.8. SafraPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-48-safrapay)](#-48-safrapay)
-   - [[4.9. Vero](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-49-vero)](#-49-vero)
-   - [[4.10. SiPag](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-410-sipag)](#-410-sipag)
-     - Modelo P2
-     - Modelo X990
-     - Modelo DX8000
-5. [[🔎 Localizando o aplicativo após a instalação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-5-localizando-o-aplicativo-ap%C3%B3s-a-instala%C3%A7%C3%A3o)](#-5-localizando-o-aplicativo-após-a-instalação)
-6. [[🔐 Ativação do aplicativo Smart TEF](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-6-ativa%C3%A7%C3%A3o-do-aplicativo-smart-tef)](#-6-ativação-do-aplicativo-smart-tef)
-   - [[6.1. Credenciais de homologação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#61-credenciais-de-homologa%C3%A7%C3%A3o)](#61-credenciais-de-homologação)
-   - [[6.2. Problemas durante a ativação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#62-problemas-durante-a-ativa%C3%A7%C3%A3o)](#62-problemas-durante-a-ativação)
-7. [[📋 Solicitação das credenciais de ativação do Elgin TEF Hub](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-7-solicita%C3%A7%C3%A3o-das-credenciais-de-ativa%C3%A7%C3%A3o-do-elgin-tef-hub)](#-7-solicitação-das-credenciais-de-ativação-do-elgin-tef-hub)
-   - [[7.1. Procedimento para solicitar as credenciais](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#71-procedimento-para-solicitar-as-credenciais)](#71-procedimento-para-solicitar-as-credenciais)
-   - [[7.2. Informações recebidas](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#72-informa%C3%A7%C3%B5es-recebidas)](#72-informações-recebidas)
-8. [[💻 Instalação e ativação do Elgin TEF Hub no Windows](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-8-instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-do-elgin-tef-hub-no-windows)](#-8-instalação-e-ativação-do-elgin-tef-hub-no-windows)
-9. [[⭐ Boas práticas para utilização da Smart POS](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-9-boas-pr%C3%A1ticas-para-utiliza%C3%A7%C3%A3o-da-smart-pos)](#-9-boas-práticas-para-utilização-da-smart-pos)
-10. [[✅ Checklist final de validação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-10-checklist-final-de-valida%C3%A7%C3%A3o)](#-10-checklist-final-de-validação)
+- [[📌 Visão geral da solução POS PIN](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-1-vis%C3%A3o-geral-da-solu%C3%A7%C3%A3o-pos-pin)](#-1-visão-geral-da-solução-pos-pin)
+- [[📱 Modelos de Smart POS homologados](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-2-verifique-os-modelos-de-smart-pos-homologados)](#-2-verifique-os-modelos-de-smart-pos-homologados)
+  - [[2.1. Informações necessárias para liberação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#21-informa%C3%A7%C3%B5es-necess%C3%A1rias-para-libera%C3%A7%C3%A3o)](#21-informações-necessárias-para-liberação)
+- [[📲 Instalação do aplicativo Smart TEF](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-3-instala%C3%A7%C3%A3o-do-aplicativo-smart-tef)](#-3-instalação-do-aplicativo-smart-tef)
+  - [[3.1. Acesso rápido aos procedimentos por adquirente](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+- [[🛠️ Procedimentos detalhados de instalação por adquirente](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#%EF%B8%8F-4-procedimentos-detalhados-de-instala%C3%A7%C3%A3o-por-adquirente)](#️-4-procedimentos-detalhados-de-instalação-por-adquirente)
+  - [[4.1. PagSeguro](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-41-pagseguro)](#-41-pagseguro)
+  - [[4.2. Stone](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-42-stone)](#-42-stone)
+  - [[4.3. PicPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-43-picpay)](#-43-picpay)
+  - [[4.4. Cielo](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-44-cielo)](#-44-cielo)
+  - [[4.5. Clover](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-45-clover)](#-45-clover)
+  - [[4.6. GetNet](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-46-getnet)](#-46-getnet)
+  - [[4.7. Rede](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-47-rede)](#-47-rede)
+  - [[4.8. SafraPay](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-48-safrapay)](#-48-safrapay)
+  - [[4.9. Vero](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-49-vero)](#-49-vero)
+  - [[4.10. SiPag](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-410-sipag)](#-410-sipag)
+- [[🔎 Localizando o aplicativo após a instalação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-5-localizando-o-aplicativo-ap%C3%B3s-a-instala%C3%A7%C3%A3o)](#-5-localizando-o-aplicativo-após-a-instalação)
+- [[🔐 Ativação do aplicativo Smart TEF](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-6-ativa%C3%A7%C3%A3o-do-aplicativo-smart-tef)](#-6-ativação-do-aplicativo-smart-tef)
+  - [[6.1. Credenciais de homologação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#61-credenciais-de-homologa%C3%A7%C3%A3o)](#61-credenciais-de-homologação)
+  - [[6.2. Problemas durante a ativação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#62-problemas-durante-a-ativa%C3%A7%C3%A3o)](#62-problemas-durante-a-ativação)
+- [[📋 Solicitação das credenciais de ativação do Elgin TEF Hub](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-7-solicita%C3%A7%C3%A3o-das-credenciais-de-ativa%C3%A7%C3%A3o-do-elgin-tef-hub)](#-7-solicitação-das-credenciais-de-ativação-do-elgin-tef-hub)
+  - [[7.1. Procedimento para solicitar as credenciais](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#71-procedimento-para-solicitar-as-credenciais)](#71-procedimento-para-solicitar-as-credenciais)
+  - [[7.2. Informações recebidas](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#72-informa%C3%A7%C3%B5es-recebidas)](#72-informações-recebidas)
+- [[💻 Instalação e ativação do Elgin TEF Hub no Windows](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-8-instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-do-elgin-tef-hub-no-windows)](#-8-instalação-e-ativação-do-elgin-tef-hub-no-windows)
+- [[⭐ Boas práticas para utilização da Smart POS](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-9-boas-pr%C3%A1ticas-para-utiliza%C3%A7%C3%A3o-da-smart-pos)](#-9-boas-práticas-para-utilização-da-smart-pos)
+- [[✅ Checklist final de validação](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#-10-checklist-final-de-valida%C3%A7%C3%A3o)](#-10-checklist-final-de-validação)
 
 ## 📌 1. Visão geral da solução POS PIN
 
