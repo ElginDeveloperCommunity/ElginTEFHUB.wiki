@@ -12,9 +12,9 @@
   - [3.1. Manual de instalação](#31-manual-de-instalação)
   - [3.2. Dados para ativação](#32-dados-para-ativação)
 - [4. PIX no Elgin TEF Hub](#4-pix-no-elgin-tef-hub)
-- [5. Processo de homologação](#4-processo-de-homologação)
-- [6. Suporte durante a homologação](#5-suporte-durante-a-homologação)
-- [7. Links úteis – Resumo](#6-links-úteis--resumo)
+- [5. Processo de homologação](#5-processo-de-homologação)
+- [6. Suporte durante a homologação](#6-suporte-durante-a-homologação)
+- [7. Links úteis – Resumo](#7-links-úteis-resumo)
 
 ---
 
