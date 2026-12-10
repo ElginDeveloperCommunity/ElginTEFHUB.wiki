@@ -92,6 +92,8 @@ Para realizar a instalação e ativação no Windows, consulte o manual disponib
 OBS: Selecionar a opção Homologação durante a instalação conforme imagem abaixo:
 
 [Manual de Instalação e Ativação – Windows](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)
+[Manual de Instalação e Ativação – Android](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Como-ativar-TEF-HUB-ANDROID-%E2%80%90-Homologa%C3%A7%C3%A3o)
+[Manual de Instalação e Ativação – Linux](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Como-instalar-Elgin-TEF-HUB-%E2%80%90-LINUX)
 
 ### 3.2. Dados para ativação
 
