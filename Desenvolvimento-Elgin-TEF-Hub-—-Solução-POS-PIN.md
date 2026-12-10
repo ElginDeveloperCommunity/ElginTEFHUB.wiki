@@ -109,7 +109,7 @@ Utilize a tabela abaixo para acessar diretamente o procedimento correspondente �
 - Verifique se a bateria possui carga suficiente.
 - Se o aplicativo continuar indisponível após o prazo de liberação, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
