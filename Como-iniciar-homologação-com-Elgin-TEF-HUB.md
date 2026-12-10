@@ -203,13 +203,13 @@ O objetivo é validar a integração, garantindo que as operações de pagamento
 
 Realizar o download do instalador correspondente ao sistema operacional, efetuar a instalação e concluir a ativação utilizando os dados informados neste guia.
 
-**2. Desenvolvimento da integração**
-
-Implementar a comunicação entre o sistema de automação comercial e o Elgin TEF Hub, seguindo a documentação técnica e os exemplos disponibilizados.
-
-**3. Acesso à documentação e aos exemplos**
+**2. Acesso à documentação e aos exemplos**
 
 O desenvolvedor deverá consultar a documentação técnica e os exemplos disponibilizados pela Elgin, de acordo com a modalidade de integração escolhida.
+
+**3. Desenvolvimento da integração**
+
+Implementar a comunicação entre o sistema de automação comercial e o Elgin TEF Hub, seguindo a documentação técnica e os exemplos disponibilizados.
 
 **4. Execução dos testes**
 
