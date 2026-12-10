@@ -12,9 +12,11 @@
   - [3.1. Manual de instalação](#31-manual-de-instalação)
   - [3.2. Dados para ativação](#32-dados-para-ativação)
 - [4. PIX no Elgin TEF Hub](#4-pix-no-elgin-tef-hub)
+  - [4.1. Leitura do pagamento PIX](#41-leitura-do-pagamento-pix)
+  - [4.2. Validação do QR Code PIX em homologação](#42-validação-do-qr-code-pix-em-homologação)
 - [5. Processo de homologação](#5-processo-de-homologação)
 - [6. Suporte durante a homologação](#6-suporte-durante-a-homologação)
-- [7. Links úteis – Resumo](#7-links-úteis-resumo)
+- [7. Links úteis – Resumo](#7-links-úteis--resumo)
 
 ---
 
@@ -89,10 +91,15 @@ Após escolher a modalidade de integração e realizar o download do instalador 
 ### 3.1. Manual de instalação
 
 Para realizar a instalação e ativação no Windows, consulte o manual disponibilizado pela Elgin:
+
 OBS: Selecionar a opção Homologação durante a instalação conforme imagem abaixo:
 
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/af6d19fc-3150-4505-9c8e-274ea811baf4" />
+
 [Manual de Instalação e Ativação – Windows](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)
+
 [Manual de Instalação e Ativação – Android](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Como-ativar-TEF-HUB-ANDROID-%E2%80%90-Homologa%C3%A7%C3%A3o)
+
 [Manual de Instalação e Ativação – Linux](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Como-instalar-Elgin-TEF-HUB-%E2%80%90-LINUX)
 
 ### 3.2. Dados para ativação
@@ -220,3 +227,8 @@ Importante: Em casos de erro 0240 na ativação Linux, encaminhar também o host
 Elgin – Integração e Homologação
 
 Estamos à disposição para apoiar os parceiros durante o processo de integração e homologação do Elgin TEF Hub.
+
+### Contato do suporte técnico
+
+- *Telefone/WhatsApp:* [ (11) 99851-9559](https://wa.me/5511998519559)
+- *Opção:* 2 – Homologação TEF e DFE.
