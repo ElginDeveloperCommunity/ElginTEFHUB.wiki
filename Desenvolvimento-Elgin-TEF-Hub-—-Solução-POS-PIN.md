@@ -430,7 +430,7 @@ Caso ocorra alguma falha durante o processo de ativação, verifique os seguinte
 - Verifique se as letras foram digitadas respeitando corretamente **maiúsculas e minúsculas**.
 
 > [!IMPORTANT]
-> Caso o problema persista após essas verificações, entre em contato com o **Suporte de Produção Elgin**.
+> Caso o problema persista após essas verificações, entre em contato com o **Time de Integração*.
 
 ---
 
@@ -448,6 +448,9 @@ Siga as etapas abaixo:
 4. Encaminhe a imagem ao **Suporte de Homologação Elgin**.
 5. Aguarde a análise, geração e envio das credenciais de ativação.
 
+<img width="382" height="197" alt="hhhhhhhhhh" src="https://github.com/user-attachments/assets/5dda8f76-b163-45f7-ba8c-e887fa54380d" />
+
+
 ### 7.2. Informações recebidas
 
 Após a análise, serão disponibilizadas as seguintes informações:
@@ -458,7 +461,7 @@ Após a análise, serão disponibilizadas as seguintes informações:
 | **ID Terminal** | Identificação do terminal Smart POS integrado. |
 
 > [!IMPORTANT]
-> As credenciais **CNPJ e ID Terminal** serão utilizadas na configuração e ativação do Elgin TEF Hub no computador do cliente.
+> As credenciais **CNPJ e ID Terminal** serão utilizadas na configuração e ativação do Elgin TEF Hub no seu Computador.
 >
 > Guarde essas informações, pois serão necessárias na próxima etapa do processo.
 
@@ -466,15 +469,21 @@ Após a análise, serão disponibilizadas as seguintes informações:
 
 ## 💻 8. Instalação e ativação do Elgin TEF Hub no Windows
 
-Com as credenciais de ativação em mãos (**CNPJ e ID Terminal**), o próximo passo é realizar a instalação e configuração do **Elgin TEF Hub** no ambiente Windows do cliente.
+Com as credenciais de ativação em mãos (**CNPJ e ID Terminal**), o próximo passo é realizar a instalação e configuração do **Elgin TEF Hub** no ambiente Windows selecionando a opção de Homologação.
+
+<img width="1145" height="726" alt="Captura de tela 202ggg6-12-10 132507" src="https://github.com/user-attachments/assets/8090a5a9-5010-4183-8d5f-9079860840da" />
+
 
 Para isso, acesse a documentação específica:
 
 ### 📖 Documentação de instalação
 
-👉 **[[POS PIN — Instalação e ativação do Elgin TEF Hub no Windows](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BPOS-PIN%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BPOS-PIN%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)**
+👉 **[[POS PIN — Instalação e ativação do Elgin TEF Hub no Windows](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BPOS-PIN%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-do-TEF-HUB-no-Windows)**
 
-Siga todas as orientações descritas na documentação para concluir a instalação, configuração e ativação do serviço.
+Siga todas as orientações descritas na documentação para concluir a instalação, configuração e ativação do serviço. 
+OBS: A DOC é para instalação em produção, a unica coisa que você vai fazer de diferente, é selecionar Homologação na instalação. 
+
+Após a instalação, só reiniciar o seu windows e ativar o HUB com os dados fornecidos pelo suporte homologação. 
 
 ---
 
