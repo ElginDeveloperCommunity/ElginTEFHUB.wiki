@@ -183,14 +183,6 @@ Para realizar a ativação da Smart POS em ambiente de homologação, siga as or
 
 [*Manual de Ativação do POS PIN – Homologação*](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN)
 
-### 5.3. Modo híbrido
-
-O Elgin TEF Hub também disponibiliza o *modo híbrido*, que permite trabalhar com o pinpad convencional e a Smart POS simultaneamente.
-
-Dessa forma, o parceiro poderá utilizar os dois dispositivos, conforme a configuração definida para o terminal.
-
-*Importante:* Para realizar os testes do modo híbrido durante o processo de homologação, é necessário acionar o *Suporte Técnico – Homologação TEF e DFE*, pelo telefone/WhatsApp [(11) 99851-9559](https://wa.me/5511998519559), opção 2, para solicitar a configuração do terminal.
-
 ## 6. Processo de homologação
 
 Para utilizar o Elgin TEF Hub em conjunto com o sistema de automação comercial do parceiro, é necessário realizar o processo de homologação.
