@@ -1,5 +1,23 @@
 # Guia do Parceiro – Elgin TEF Hub
 
+## 📑 Índice
+
+- [1. O que é o Elgin TEF Hub?](#1-o-que-é-o-elgin-tef-hub)
+- [2. Materiais e documentação](#2-materiais-e-documentação)
+  - [2.1. Repositório principal](#21-repositório-principal)
+  - [2.2. Exemplos de integração](#22-exemplos-de-integração)
+  - [2.3. Instaladores](#23-instaladores)
+  - [2.4. Documentações técnicas](#24-documentações-técnicas)
+- [3. Instalação e ativação](#3-instalação-e-ativação)
+  - [3.1. Manual de instalação](#31-manual-de-instalação)
+  - [3.2. Dados para ativação](#32-dados-para-ativação)
+- [4. PIX no Elgin TEF Hub](#4-pix-no-elgin-tef-hub)
+- [5. Processo de homologação](#4-processo-de-homologação)
+- [6. Suporte durante a homologação](#5-suporte-durante-a-homologação)
+- [7. Links úteis – Resumo](#6-links-úteis--resumo)
+
+---
+
 ## 1. O que é o Elgin TEF Hub?
 
 O Elgin TEF Hub é a solução de Transferência Eletrônica de Fundos (TEF) da Elgin, desenvolvida para permitir a integração entre sistemas de automação comercial (PDV) e soluções de pagamento.
@@ -101,8 +119,29 @@ Após realizar a ativação e executar uma venda de teste, poderá ser apresenta
 Nesse caso, o parceiro deverá acionar o suporte de Homologação Elgin e encaminhar o hostname do computador utilizado nos testes para que seja realizada a liberação necessária.
 
 ---
+## 4. PIX no Elgin TEF Hub
 
-## 4. Processo de homologação
+O Elgin TEF Hub permite realizar operações de pagamento via PIX, possibilitando que o sistema de automação comercial integrado à solução execute transações utilizando essa modalidade de pagamento.
+
+### 4.1. Leitura do pagamento PIX
+
+Para implementar a leitura e o tratamento do pagamento PIX, o parceiro deverá consultar a documentação técnica e os exemplos disponibilizados pela Elgin, observando os procedimentos correspondentes à modalidade de integração utilizada.
+
+Consulte os exemplos e a documentação:
+
+- [Repositório de exemplos de integração Elgin TEF Hub](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/tree/master/Exemplos%20TEF)
+
+### 4.2. Validação do QR Code PIX em homologação
+
+Durante os testes de homologação, o parceiro poderá utilizar o ambiente abaixo para validar o QR Code PIX gerado pela solução.
+
+Para testar o pagamento do pix em homologação, abra o link abaixo no seu celular e aponte para o qrcode. 
+
+[*Acessar ambiente de validação do QR Code PIX – Shipay*](https://apptest-staging.shipay.com.br/)
+
+*Importante:* Utilize o ambiente de homologação para realizar as validações e os testes necessários antes de concluir o processo de homologação.
+
+## 5. Processo de homologação
 
 Para utilizar o Elgin TEF Hub em conjunto com o sistema de automação comercial do parceiro, é necessário realizar o processo de homologação.
 
@@ -142,7 +181,7 @@ Após a execução da validação do roteiro, a equipe de homologação dará o 
 
 ---
 
-## 5. Suporte durante a homologação
+## 6. Suporte durante a homologação
 
 Caso o parceiro encontre dificuldades durante a instalação, ativação ou desenvolvimento da integração, deverá acionar a equipe de suporte de Homologação Elgin.
 
@@ -160,7 +199,7 @@ Importante: Em casos de erro 0240 na ativação Linux, encaminhar também o host
 
 ---
 
-## 6. Links úteis – Resumo
+## 7. Links úteis – Resumo
 
 | Material | Link |
 |---|---|
