@@ -93,7 +93,7 @@ Após escolher a modalidade de integração e realizar o download do instalador 
 
 ### 3.1. Manual de instalação
 
-Para realizar a instalação e ativação no Windows, consulte o manual disponibilizado pela Elgin:
+Para realizar a instalação e ativação, consulte o manual disponibilizado pela Elgin:
 
 OBS: Selecionar a opção Homologação durante a instalação conforme imagem abaixo:
 
