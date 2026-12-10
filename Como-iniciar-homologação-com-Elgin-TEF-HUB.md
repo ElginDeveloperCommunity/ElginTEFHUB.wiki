@@ -206,6 +206,11 @@ Para agilizar o atendimento, é importante encaminhar:
 
 Importante: Em casos de erro 0240 na ativação Linux, encaminhar também o hostname do computador.
 
+### Contato do suporte técnico homologação
+
+- *Telefone/WhatsApp:* [ (11) 99851-9559](https://wa.me/5511998519559)
+- *Opção:* 2 – Homologação TEF e DFE.
+
 ---
 
 ## 7. Links úteis – Resumo
@@ -227,8 +232,3 @@ Importante: Em casos de erro 0240 na ativação Linux, encaminhar também o host
 Elgin – Integração e Homologação
 
 Estamos à disposição para apoiar os parceiros durante o processo de integração e homologação do Elgin TEF Hub.
-
-### Contato do suporte técnico
-
-- *Telefone/WhatsApp:* [ (11) 99851-9559](https://wa.me/5511998519559)
-- *Opção:* 2 – Homologação TEF e DFE.
