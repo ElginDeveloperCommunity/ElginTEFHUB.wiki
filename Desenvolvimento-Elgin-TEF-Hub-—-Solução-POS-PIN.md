@@ -30,6 +30,8 @@ Todo o material de desenvolvimento permanece o mesmo, independentemente da modal
 - Integração via Troca de Arquivos;
 - Integração via TEF Web.
 
+Para acessa a documentação clique aqui: [Documentação Elgin TF HUB](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Como-iniciar-homologa%C3%A7%C3%A3o-com-Elgin-TEF-HUB)
+
 **Pré-requisito:** ter uma Smart POS de produção de um modelo homologado.
 
 ---
