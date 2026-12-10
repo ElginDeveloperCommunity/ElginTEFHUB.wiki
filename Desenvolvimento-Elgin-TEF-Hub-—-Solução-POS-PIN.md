@@ -69,7 +69,6 @@ Existem duas modalidades de disponibilização:
 - **Instalação mediante liberação prévia:** PagSeguro, Stone e PicPay.
 - **Instalação diretamente pela loja de aplicativos:** demais adquirentes homologadas.
 
-Após a abertura do pedido de liberação, será enviada uma notificação pelo campo **Mensagens do pedido** e também por e-mail quando a aplicação estiver liberada para instalação.
 
 ### 3.1. Acesso rápido aos procedimentos por adquirente
 
