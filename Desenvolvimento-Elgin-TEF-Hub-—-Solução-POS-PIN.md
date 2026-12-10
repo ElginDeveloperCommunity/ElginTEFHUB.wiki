@@ -398,8 +398,6 @@ Após concluir a instalação ou atualização, acesse a tela inicial da Smart P
 > [!NOTE]
 > A identificação do aplicativo pode variar conforme a adquirente. Para a Rede, utilize o nome **Smart TEF MOBI**.
 
-
-
 ## 🔐 6. Ativação do aplicativo Smart TEF
 
 Após localizar e abrir o aplicativo Smart TEF, será necessário realizar a ativação utilizando o token e a senha disponibilizados para o ambiente de homologação.
