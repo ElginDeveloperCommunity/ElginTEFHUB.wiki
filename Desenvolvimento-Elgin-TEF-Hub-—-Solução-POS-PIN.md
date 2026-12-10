@@ -87,7 +87,7 @@ Utilize a tabela abaixo para acessar diretamente o procedimento correspondente �
 | 🔴 **Rede** | Laranjinha Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-47-rede) |
 | 🟠 **SafraPay** | SafraPay Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-48-safrapay) |
 | 🟣 **Vero** | Vero Store | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-49-vero) |
-| 🟦 **SiPag** | App Market / Atualização nativa | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BSMART-POS%5D-Ativa%C3%A7%C3%A3o-de-SMART-POS-em-Produ%C3%A7%C3%A3o#-sipag) |https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-410-sipag
+| 🟦 **SiPag** | App Market / Atualização nativa | Não | [Acessar procedimento](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#-410-sipag)
 
 ---
 
@@ -111,7 +111,7 @@ Utilize a tabela abaixo para acessar diretamente o procedimento correspondente �
 - Verifique se a bateria possui carga suficiente.
 - Se o aplicativo continuar indisponível após o prazo de liberação, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -134,7 +134,7 @@ Após a liberação da aplicação pela adquirência:
 - Verifique se a bateria possui carga suficiente.
 - Se a instalação automática não ocorrer, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -157,7 +157,7 @@ Após a liberação da aplicação pela adquirência:
 - Verifique se a bateria possui carga suficiente.
 - Se a instalação automática não ocorrer, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -181,7 +181,7 @@ Após a liberação da aplicação pela adquirência:
 - Caso não encontre o Smart TEF na loja, confirme se o modelo da Smart POS está homologado.
 - Se o aplicativo continuar indisponível, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -203,7 +203,7 @@ Após a liberação da aplicação pela adquirência:
 - Caso não encontre o Smart TEF na loja, confirme se o modelo da Smart POS está homologado.
 - Se o aplicativo continuar indisponível, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -230,7 +230,7 @@ Após a liberação da aplicação pela adquirência:
 - Caso não encontre o aplicativo, confirme se o modelo da Smart POS está homologado.
 - Se o aplicativo continuar indisponível, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -256,7 +256,7 @@ Após a liberação da aplicação pela adquirência:
 > [!NOTE]
 > Para os terminais da adquirente Rede, o aplicativo é identificado pelo nome **Smart TEF MOBI**.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -281,7 +281,7 @@ Após a liberação da aplicação pela adquirência:
 - Caso não encontre o SMARTTEF na loja, confirme se o modelo da Smart POS está homologado.
 - Se o aplicativo continuar indisponível, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -303,7 +303,7 @@ Após a liberação da aplicação pela adquirência:
 - Caso não encontre o Smart TEF na loja, confirme se o modelo da Smart POS está homologado.
 - Se o aplicativo continuar indisponível, entre em contato com o Suporte de Produção Elgin.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
@@ -374,7 +374,7 @@ Nesse modelo, a atualização e disponibilização do aplicativo ocorrem automat
 
 Caso ocorram falhas ou problemas durante a atualização do terminal, entre em contato diretamente com o suporte da adquirente SiPag.
 
-[[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN/_edit#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)](#31-acesso-rápido-aos-procedimentos-por-adquirente)
+[⬆️ Voltar ao índice de adquirentes](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN#31-acesso-r%C3%A1pido-aos-procedimentos-por-adquirente)
 
 ---
 
