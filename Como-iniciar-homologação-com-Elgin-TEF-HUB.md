@@ -110,33 +110,33 @@ O objetivo é validar a integração, garantindo que as operações de pagamento
 
 ### Etapas da homologação
 
-1. Instalação e ativação
+**1. Instalação e ativação**
 
 Realizar o download do instalador correspondente ao sistema operacional, efetuar a instalação e concluir a ativação utilizando os dados informados neste guia.
 
-2. Desenvolvimento da integração
+**2. Desenvolvimento da integração**
 
 Implementar a comunicação entre o sistema de automação comercial e o Elgin TEF Hub, seguindo a documentação técnica e os exemplos disponibilizados.
 
-3. Acesso à documentação e aos exemplos
+**3. Acesso à documentação e aos exemplos**
 
 O desenvolvedor deverá consultar a documentação técnica e os exemplos disponibilizados pela Elgin, de acordo com a modalidade de integração escolhida.
 
-4. Execução dos testes
+**4. Execução dos testes**
 
 Realizar os testes necessários para validar as operações de pagamento, contemplando os fluxos aplicáveis à integração.
 
-5. Preenchimento do roteiro de homologação
+**5. Preenchimento do roteiro de homologação**
 
 Preencher o formulário com as informações do parceiro, sistema utilizado, modalidade de integração e demais dados necessários.
 
 [Acessar formulário – Roteiro de Homologação Elgin TEF Hub](https://forms.office.com/r/NkYti38dfc)
 
-6. Análise das informações
+**6. Análise das informações**
 
 Após o envio do formulário, a equipe responsável realizará a análise das informações e dará andamento ao processo de homologação.
 
-7. Validação e conclusão
+**7. Validação e conclusão**
 
 Após a execução da validação do roteiro, a equipe de homologação dará o retorno da conclusão da homologação.
 
