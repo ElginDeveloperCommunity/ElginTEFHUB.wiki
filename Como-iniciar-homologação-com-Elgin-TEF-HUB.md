@@ -17,7 +17,6 @@
 - [5. POS PIN no Elgin TEF Hub](#5-pos-pin-no-elgin-tef-hub)
   - [5.1. Utilização do POS PIN](#51-utilização-do-pos-pin)
   - [5.2. Ativação da Smart POS em homologação](#52-ativação-da-smart-pos-em-homologação)
-  - [5.3. Modo híbrido](#53-modo-híbrido)
 - [6. Processo de homologação](#6-processo-de-homologação)
 - [7. Suporte durante a homologação](#7-suporte-durante-a-homologação)
 - [8. Links úteis – Resumo](#8-links-úteis--resumo)
