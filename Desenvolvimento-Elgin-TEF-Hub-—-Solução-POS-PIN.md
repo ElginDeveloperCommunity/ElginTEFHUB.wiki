@@ -500,7 +500,7 @@ Para garantir uma melhor experiência ao cliente e evitar problemas durante a ut
 > [!TIP]
 > Manter o terminal atualizado, conectado à internet e com bateria suficiente contribui para o bom funcionamento da solução.
 
-Em caso de dúvidas ou dificuldades durante qualquer etapa do processo, entre em contato com o **Suporte Elgin**.
+Em caso de dúvidas ou dificuldades durante qualquer etapa do processo, entre em contato com o **Suporte Integração*.
 
 ---
 
@@ -535,4 +535,8 @@ Após concluir todas as verificações, o ambiente estará preparado para inicia
 **Elgin TEF Hub | Documentação Técnica**
 
 *Integração de pagamentos com Smart POS.*
+
+**Contato do suporte técnico homologação**
+Telefone/WhatsApp: [(11) 99851-9559](https://wa.me/5511998519559)
+Opção: 2 – Homologação TEF e DFE.
 
