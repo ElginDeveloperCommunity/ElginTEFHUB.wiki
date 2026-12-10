@@ -428,7 +428,8 @@ Senha
 [!WARNING]
 Importante: as credenciais acima são exclusivas para o ambiente de homologação. Não devem ser utilizadas em produção.
 
-<img width="900" height="600" alt="Ativação do Smart TEF" src="https://github.com/user-attachments/assets/286d91f5-aa86-4e99-96ce-d7726c390178" />
+<img width="900" height="600" alt="WhatsApp Image 2026-12-10hhh at 11 34 43" src="https://github.com/user-attachments/assets/c7f47a6f-621a-47d0-ba89-ac3a0265ead5" />
+
 
 Problemas durante a ativação
 
