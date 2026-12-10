@@ -8,7 +8,9 @@
 <img width="350" height="550" alt="WhatsApp Image 2026-12-10 at 11 3ff4 44" src="https://github.com/user-attachments/assets/f1002f17-a5db-4529-a240-6e0c131fc197" />
 
 
-<blockquote><p><span>[!IMPORTANT]</span><br><strong><span>Liberação prévia da aplicação Smart TEF</span></strong></p><p><span>Para as adquirentes </span><strong><span>PagSeguro, Stone e PicPay</span></strong><span>, é necessário solicitar previamente a liberação da aplicação Smart TEF junto à adquirência.</span></p><p><span>A Elgin realiza esse processo. Para isso, é fundamental preencher corretamente as informações solicitadas durante a abertura do pedido do cliente.</span></p></blockquote><h3><span>2.1. Informações necessárias para liberação</span></h3>
+<blockquote><p><span>[!IMPORTANT]</span><br><strong><span>Liberação prévia da aplicação Smart TEF</span></strong></p><p><span>Para as adquirentes </span><strong><span>PagSeguro, Stone e PicPay</span></strong><span>, é necessário solicitar previamente a liberação da aplicação Smart TEF junto à adquirência.</span></p><p><span>A Elgin realiza esse processo. 
+
+</span></p></blockquote><h3><span>2.1. Informações necessárias para liberação</span></h3>
 Adquirente | Informação necessária | Onde localizar | Prazo de liberação
 -- | -- | -- | --
 PagSeguro | NS (Número de Série) | Atrás da bandeja de impressão do terminal. | Até 24 horas
