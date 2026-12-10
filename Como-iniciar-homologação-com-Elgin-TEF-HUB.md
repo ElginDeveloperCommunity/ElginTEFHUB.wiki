@@ -14,10 +14,13 @@
 - [4. PIX no Elgin TEF Hub](#4-pix-no-elgin-tef-hub)
   - [4.1. Leitura do pagamento PIX](#41-leitura-do-pagamento-pix)
   - [4.2. Validação do QR Code PIX em homologação](#42-validação-do-qr-code-pix-em-homologação)
-- [5. Processo de homologação](#5-processo-de-homologação)
-- [6. Suporte durante a homologação](#6-suporte-durante-a-homologação)
-- [7. Links úteis – Resumo](#7-links-úteis--resumo)
-
+- [5. POS PIN no Elgin TEF Hub](#5-pos-pin-no-elgin-tef-hub)
+  - [5.1. Utilização do POS PIN](#51-utilização-do-pos-pin)
+  - [5.2. Ativação da Smart POS em homologação](#52-ativação-da-smart-pos-em-homologação)
+  - [5.3. Modo híbrido](#53-modo-híbrido)
+- [6. Processo de homologação](#6-processo-de-homologação)
+- [7. Suporte durante a homologação](#7-suporte-durante-a-homologação)
+- [8. Links úteis – Resumo](#8-links-úteis--resumo)
 ---
 
 ## 1. O que é o Elgin TEF Hub?
@@ -111,6 +114,15 @@ Durante o processo de ativação, utilize os dados correspondentes ao sistema op
 - CNPJ: 85240446000146
 - ID do Terminal: deixar em branco.
 
+#### Windows - POS PIN (Smart POS)
+
+- *CNPJ:* 50059011000115
+- *ID do Terminal:* deverá ser solicitado ao Suporte Técnico – Homologação TEF e DFE.
+
+*Importante ⚠️:* Primeiro, realize a ativação da Smart POS conforme as orientações descritas no tópico [5.2. Ativação da Smart POS em homologação](#52-ativação-da-smart-pos-em-homologação).
+
+Após concluir a ativação da Smart POS, entre em contato com o suporte técnico homologação para solicitar a configuração e liberação do ID do Terminal.
+
 #### Android
 
 - CNPJ: 52556578000807
@@ -150,7 +162,37 @@ Para testar o pagamento do pix em homologação, abra o link abaixo no seu celul
 
 *Importante:* Utilize o ambiente de homologação para realizar as validações e os testes necessários antes de concluir o processo de homologação.
 
-## 5. Processo de homologação
+## 5. POS PIN no Elgin TEF Hub
+
+O *POS PIN* faz parte da solução Elgin TEF Hub e permite que o parceiro utilize uma Smart POS (maquininha inteligente) no lugar do pinpad convencional para realizar o processamento das vendas.
+
+Nessa modalidade, a transação é processada diretamente pela Smart POS, e o retorno da operação é enviado ao sistema de automação comercial (PDV), mantendo a integração entre o PDV e o meio de pagamento.
+
+> ⚠️ *ATENÇÃO – COMPATIBILIDADE POS PIN*
+>
+> A solução *POS PIN é compatível exclusivamente com o sistema operacional Windows*. Portanto, sua utilização está disponível somente para integrações executadas nesse ambiente.
+
+### 5.1. Utilização do POS PIN
+
+Para utilizar o POS PIN, *não é necessário realizar uma nova homologação*.
+
+Durante o processo de homologação do Elgin TEF Hub, o parceiro poderá validar a integração utilizando tanto o pinpad convencional quanto a Smart POS, permitindo testar as duas modalidades de operação.
+
+### 5.2. Ativação da Smart POS em homologação
+
+Para realizar a ativação da Smart POS em ambiente de homologação, siga as orientações disponíveis no manual abaixo:
+
+[*Manual de Ativação do POS PIN – Homologação*](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/POS-PIN-%E2%80%90-HOMOLOGA%C3%87%C3%83O)
+
+### 5.3. Modo híbrido
+
+O Elgin TEF Hub também disponibiliza o *modo híbrido*, que permite trabalhar com o pinpad convencional e a Smart POS simultaneamente.
+
+Dessa forma, o parceiro poderá utilizar os dois dispositivos, conforme a configuração definida para o terminal.
+
+*Importante:* Para realizar os testes do modo híbrido durante o processo de homologação, é necessário acionar o *Suporte Técnico – Homologação TEF e DFE*, pelo telefone/WhatsApp [(11) 99851-9559](https://wa.me/5511998519559), opção 2, para solicitar a configuração do terminal.
+
+## 6. Processo de homologação
 
 Para utilizar o Elgin TEF Hub em conjunto com o sistema de automação comercial do parceiro, é necessário realizar o processo de homologação.
 
@@ -180,11 +222,11 @@ Preencher o formulário com as informações do parceiro, sistema utilizado, mod
 
 [Acessar formulário – Roteiro de Homologação Elgin TEF Hub](https://forms.office.com/r/NkYti38dfc)
 
-**6. Análise das informações**
+**7. Análise das informações**
 
 Após o envio do formulário, a equipe responsável realizará a análise das informações e dará andamento ao processo de homologação.
 
-**7. Validação e conclusão**
+**8. Validação e conclusão**
 
 Após a execução da validação do roteiro, a equipe de homologação dará o retorno da conclusão da homologação.
 
