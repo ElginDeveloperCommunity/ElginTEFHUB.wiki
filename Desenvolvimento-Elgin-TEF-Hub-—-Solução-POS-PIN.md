@@ -46,7 +46,7 @@ Consulte a relação de adquirentes e dispositivos homologados:
 >
 > Para as adquirentes **PagSeguro, Stone e PicPay**, é necessário solicitar previamente a liberação da aplicação Smart TEF junto à adquirência.
 >
-> A Elgin realiza esse processo. Para isso, é fundamental preencher corretamente as informações solicitadas durante a abertura do pedido do cliente.
+> A Elgin realiza esse processo. Para isso, envie ao time de integração os dados abaixo.
 
 ### 2.1. Informações necessárias para liberação
 
