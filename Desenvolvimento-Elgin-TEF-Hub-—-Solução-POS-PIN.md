@@ -35,12 +35,12 @@ Para acessa a documentação clique aqui: [Documentação Elgin TF HUB](https://
 **Pré-requisito:** ter uma Smart POS de produção de um modelo homologado.
 
 > [!IMPORTANT]
-
+>
 > - As vendas realizadas serão descontadas do seu cartão. Isso acontece porque a SMART POS é de produção. 
-Porem, basta mandar o cancelamento que o valor é estornado.
-Recomendamos fazer testes em valores baixos. Na POS o valor mínimo para transação é de R$1,00.
+>Porem, basta mandar o cancelamento que o valor é estornado.
+>Recomendamos fazer testes em valores baixos. Na POS o valor mínimo para transação é de R$1,00.
 > - As vendas de PIX dependem exclusivamente da SMART POS. A maquina deve estar cadastrada a chave PIX e liberado para utilização. 
-Esse processo é exclusivo de cada adquirência. Para saber como ativar PIX na sua POS, entre em contato com a sua adquirência. 
+>Esse processo é exclusivo de cada adquirência. Para saber como ativar PIX na sua POS, entre em contato com a sua adquirência. 
 
 
 ## 📱 2. Verifique os modelos de Smart POS homologados
