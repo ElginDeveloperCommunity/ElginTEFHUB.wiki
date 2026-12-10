@@ -2,6 +2,7 @@
 <body>
 
 
+
 ## 📌 1. Visão geral da solução POS PIN
 
 O **POS PIN Elgin** é uma solução de integração que conecta uma **Smart POS (maquininha inteligente de cartão)** ao sistema de PDV (Ponto de Venda) por meio do **Elgin TEF Hub**.
