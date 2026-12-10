@@ -4,6 +4,9 @@
 
 Sabe qual é a melhor parte? O sistema que já é homologado com nosso ELGIN TEF HUB, não precisa fazer novo desenvolvimento e nem Rehomologar o sistema, pois o POS PIN vai funcionar igual o PINPAD. Você desconecta o Pinpad e o POS entra no lugar. 
 
+Todo material de desenvolvimento é o mesmo para integração DLL, Troca de arquivos e TEF WEB. 
+Você só precisa ter uma SMART POS de produção em mãos.
+
 <h1><span>📱 1. Verifique os modelos de Smart POS homologados</span></h1><p><span>Antes de iniciar o desenvolvimento e a implantação da solução, é importante verificar se o modelo de Smart POS utilizado pelo cliente está homologado para trabalhar com o Elgin TEF Hub.</span></p><p><span>Consulte abaixo a relação de adquirentes e dispositivos homologados:</span></p><p><span>&lt;img width="350" height="550" alt="Smart POS homologadas" src="https://github.com/user-attachments/assets/dde09fc0-71d7-4f99-9a0c-861bc92dc786" /&gt;</span></p><blockquote><p><span>[!IMPORTANT]</span><br><strong><span>Atenção: liberação prévia da aplicação</span></strong></p><p><span>Para as adquirentes </span><strong><span>PagSeguro, Stone e PicPay</span></strong><span>, é necessário solicitar a liberação da aplicação Smart TEF junto à adquirência.</span></p><p><span>Não se preocupe! A Elgin realiza esse processo para você. Basta acionar nosso time de integração para realizar a liberação</span></p>
 Adquirente | Informação necessária | Onde localizar | Prazo
 -- | -- | -- | --
