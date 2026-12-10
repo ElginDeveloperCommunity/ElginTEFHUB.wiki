@@ -536,7 +536,9 @@ Após concluir todas as verificações, o ambiente estará preparado para inicia
 
 *Integração de pagamentos com Smart POS.*
 
-**Contato do suporte técnico homologação**
-Telefone/WhatsApp: [(11) 99851-9559](https://wa.me/5511998519559)
-Opção: 2 – Homologação TEF e DFE.
+## Contato do suporte técnico homologação
+
+**Telefone/WhatsApp:** [(11) 99851-9559](https://wa.me/5511998519559)
+
+**Opção:** 2 – Homologação TEF e DFE.
 
