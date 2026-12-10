@@ -412,22 +412,17 @@ Senha | 12345
 
 Após localizar e abrir o aplicativo Smart TEF, será necessário realizar a ativação utilizando o token e a senha disponibilizados para o ambiente de homologação.
 
-6.1. Credenciais de homologação
+<html>
+<body>
+<!--StartFragment--><h2><span>🔐 6. Ativação do aplicativo Smart TEF</span></h2><p><span>Após localizar e abrir o aplicativo Smart TEF, será necessário realizar a ativação utilizando o token e a senha disponibilizados para o ambiente de homologação.</span></p><h3><span>6.1. Credenciais de homologação</span></h3>
+Campo | Credencial
+-- | --
+Token | NL1E
+Senha | 12345
 
-Campo
-
-Credencial
-
-Token
-
-NL1E
-
-Senha
-
-12345
-
-[!WARNING]
-Importante: as credenciais acima são exclusivas para o ambiente de homologação. Não devem ser utilizadas em produção.
+<blockquote><p><span>[!WARNING]</span><br><strong><span>Importante:</span></strong><span> as credenciais acima são exclusivas para o </span><strong><span>ambiente de homologação</span></strong><span>. Não devem ser utilizadas em produção.</span></p></blockquote><!--EndFragment-->
+</body>
+</html>
 
 
 
