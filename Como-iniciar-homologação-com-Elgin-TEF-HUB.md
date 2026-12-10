@@ -163,7 +163,7 @@ Para testar o pagamento do pix em homologação, abra o link abaixo no seu celul
 
 ## 5. POS PIN no Elgin TEF Hub
 
-O *POS PIN* faz parte da solução Elgin TEF Hub e permite que o parceiro utilize uma Smart POS (maquininha inteligente) no lugar do pinpad convencional para realizar o processamento das vendas.
+O *POS PIN* faz parte da solução Elgin TEF Hub e permite que o parceiro utilize uma Smart POS no lugar do pinpad convencional para realizar o processamento das vendas.
 
 Nessa modalidade, a transação é processada diretamente pela Smart POS, e o retorno da operação é enviado ao sistema de automação comercial (PDV), mantendo a integração entre o PDV e o meio de pagamento.
 
