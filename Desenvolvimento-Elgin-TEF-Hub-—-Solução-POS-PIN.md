@@ -398,6 +398,11 @@ Após concluir a instalação ou atualização, acesse a tela inicial da Smart P
 > [!NOTE]
 > A identificação do aplicativo pode variar conforme a adquirente. Para a Rede, utilize o nome **Smart TEF MOBI**.
 
+
+
+<img width="737" height="637" alt="WhatsApp Image 2026-12-10 at fff11 34 44" src="https://github.com/user-attachments/assets/b0cb7c8f-d952-4a7e-bfab-b3f959ae2b43" />
+
+
 ## 🔐 6. Ativação do aplicativo Smart TEF
 
 Após localizar e abrir o aplicativo Smart TEF, será necessário realizar a ativação utilizando o token e a senha disponibilizados para o ambiente de homologação.
@@ -408,6 +413,9 @@ Após localizar e abrir o aplicativo Smart TEF, será necessário realizar a ati
 |:---:|:---:|
 | **Token** | `NL1E` |
 | **Senha** | `12345` |
+
+<img width="900" height="600" alt="WhatsApp Image 2026-12-10hhh at 11 34 43" src="https://github.com/user-attachments/assets/fce3add4-93d2-4ebd-aa40-fcee202b51f9" />
+
 
 > [!WARNING]
 > **Importante:** as credenciais acima são exclusivas para o **ambiente de homologação**. Não devem ser utilizadas em produção.
