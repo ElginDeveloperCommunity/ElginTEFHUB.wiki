@@ -181,7 +181,7 @@ Durante o processo de homologação do Elgin TEF Hub, o parceiro poderá validar
 
 Para realizar a ativação da Smart POS em ambiente de homologação, siga as orientações disponíveis no manual abaixo:
 
-[*Manual de Ativação do POS PIN – Homologação*](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/POS-PIN-%E2%80%90-HOMOLOGA%C3%87%C3%83O)
+[*Manual de Ativação do POS PIN – Homologação*](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/Desenvolvimento-Elgin-TEF-Hub-%E2%80%94-Solu%C3%A7%C3%A3o-POS-PIN)
 
 ### 5.3. Modo híbrido
 
