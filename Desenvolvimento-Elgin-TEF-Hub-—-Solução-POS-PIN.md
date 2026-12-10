@@ -396,6 +396,103 @@ Após concluir a instalação ou atualização, acesse a tela inicial da Smart P
 > [!NOTE]
 > A identificação do aplicativo pode variar conforme a adquirente. Para a Rede, utilize o nome **Smart TEF MOBI**.
 
+
+<html>
+<body>
+<!--StartFragment--><h1 data-pm-slice="1 1 []"><span>🔐 5. Ativação do aplicativo Smart TEF</span></h1><p><span>Após localizar e abrir o aplicativo Smart TEF, será necessário realizar a ativação utilizando o token e a senha disponibilizados para o ambiente de homologação.</span></p><h3><span>Credenciais de homologação</span></h3>
+Campo | Credencial
+-- | --
+Token | NL1E
+Senha | 12345
+
+<blockquote><p><span>[!WARNING]</span><br><strong><span>Importante:</span></strong><span> as credenciais acima são exclusivas para o </span><strong><span>ambiente de homologação</span></strong><span>. Não devem ser utilizadas em produção.</span></p></blockquote><p><span>&lt;img width="900" height="600" alt="Ativação do Smart TEF" src="</span><a href="https://github.com/user-attachments/assets/286d91f5-aa86-4e99-96ce-d7726c390178" data-rich-text-autolink="" data-rich-text-generated-autolink=""><span>https://github.com/user-attachments/assets/286d91f5-aa86-4e99-96ce-d7726c390178</span></a><span>" /&gt;</span></p><h3><span>Problemas durante a ativação</span></h3><p><span>Caso ocorra alguma falha durante o processo, verifique:</span></p><ul data-spread="false"><li><p><span>Se a Smart POS está conectada à internet.</span></p></li><li><p><span>Se o token e a senha foram digitados corretamente, conforme as informações disponibilizadas no histórico do pedido.</span></p></li><li><p><span>Se as letras foram digitadas respeitando corretamente maiúsculas e minúsculas.</span></p></li></ul><p><span>Se o problema persistir, entre em contato com o </span><strong><span>Suporte de Produção Elgin</span></strong><span>.</span></p><div><hr></div><h1><span>📋 6. Solicitação das credenciais de ativação do Elgin TEF Hub</span></h1><p><span>Após concluir a ativação do Smart TEF, será necessário solicitar as credenciais que permitirão a integração com o Elgin TEF Hub.</span></p><h3><span>Procedimento</span></h3><ol data-spread="false" start="1"><li><p><span>Abra o aplicativo </span><strong><span>Smart TEF</span></strong><span>.</span></p></li><li><p><span>Clique no ícone representado pelos </span><strong><span>três tracinhos</span></strong><span>, localizado no canto inferior esquerdo da tela.</span></p></li><li><p><span>Tire uma foto nítida das informações exibidas.</span></p></li><li><p><span>Encaminhe a imagem ao </span><strong><span>Suporte de Homologação Elgin</span></strong><span>.</span></p></li><li><p><span>Aguarde a geração e o envio das credenciais de ativação.</span></p></li></ol><p><span>Após a análise, você receberá as seguintes informações:</span></p><ul data-spread="false"><li><p><strong><span>CNPJ</span></strong></p></li><li><p><strong><span>ID Terminal</span></strong></p></li></ul><p><span>Essas credenciais serão utilizadas na configuração e ativação do Elgin TEF Hub no computador do cliente.</span></p><div><hr></div><h1><span>💻 7. Instalação e ativação do Elgin TEF Hub no Windows</span></h1><p><span>Com as credenciais em mãos (</span><strong><span>CNPJ e ID Terminal</span></strong><span>), o próximo passo é realizar a instalação e ativação do Elgin TEF Hub no ambiente Windows.</span></p><p><span>Acesse a documentação específica para seguir o procedimento:</span></p><p><span>👉 </span><a href="https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BPOS-PIN%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows"><strong><span>POS PIN — Instalação e ativação do Elgin TEF Hub no Windows</span></strong></a></p><p><span>Siga todas as orientações descritas na documentação para concluir a configuração.</span></p><div><hr></div><h1><span>✅ 8. Conclusão</span></h1><p><span>Pronto! Com esses procedimentos, você terá concluído a preparação da Smart POS para utilização com a solução </span><strong><span>Elgin TEF Hub — POS PIN</span></strong><span>.</span></p><p><span>Agora, o ambiente estará preparado para avançar com a integração entre o sistema de PDV e a Smart POS.</span></p><div><hr></div><h1><span>⭐ 9. Boas práticas para utilização da Smart POS</span></h1><p><span>Para garantir uma melhor experiência ao cliente e evitar problemas durante a utilização da solução, recomendamos seguir as boas práticas abaixo:</span></p><p><span>&lt;img width="720" height="850" alt="Boas práticas para Smart POS" src="</span><a href="https://github.com/user-attachments/assets/09f5b36d-dbcb-4284-b68d-f7002bea1e14" data-rich-text-autolink="" data-rich-text-generated-autolink=""><span>https://github.com/user-attachments/assets/09f5b36d-dbcb-4284-b68d-f7002bea1e14</span></a><span>" /&gt;</span></p><p><strong><span>Lembre-se:</span></strong><span> manter o terminal atualizado, conectado à internet e com bateria suficiente contribui para o bom funcionamento da solução.</span></p><p><span>Em caso de dúvidas ou dificuldades durante qualquer etapa do processo, entre em contato com o suporte Elgin.</span></p><!--EndFragment-->
+</body>
+</html>🔐 5. Ativação do aplicativo Smart TEF
+
+Após localizar e abrir o aplicativo Smart TEF, será necessário realizar a ativação utilizando o token e a senha disponibilizados para o ambiente de homologação.
+
+Credenciais de homologação
+
+Campo
+
+Credencial
+
+Token
+
+NL1E
+
+Senha
+
+12345
+
+[!WARNING]
+Importante: as credenciais acima são exclusivas para o ambiente de homologação. Não devem ser utilizadas em produção.
+
+<img width="900" height="600" alt="Ativação do Smart TEF" src="https://github.com/user-attachments/assets/286d91f5-aa86-4e99-96ce-d7726c390178" />
+
+Problemas durante a ativação
+
+Caso ocorra alguma falha durante o processo, verifique:
+
+Se a Smart POS está conectada à internet.
+
+Se o token e a senha foram digitados corretamente, conforme as informações disponibilizadas no histórico do pedido.
+
+Se as letras foram digitadas respeitando corretamente maiúsculas e minúsculas.
+
+Se o problema persistir, entre em contato com o Suporte de Produção Elgin.
+
+📋 6. Solicitação das credenciais de ativação do Elgin TEF Hub
+
+Após concluir a ativação do Smart TEF, será necessário solicitar as credenciais que permitirão a integração com o Elgin TEF Hub.
+
+Procedimento
+
+Abra o aplicativo Smart TEF.
+
+Clique no ícone representado pelos três tracinhos, localizado no canto inferior esquerdo da tela.
+
+Tire uma foto nítida das informações exibidas.
+
+Encaminhe a imagem ao Suporte de Homologação Elgin.
+
+Aguarde a geração e o envio das credenciais de ativação.
+
+Após a análise, você receberá as seguintes informações:
+
+CNPJ
+
+ID Terminal
+
+Essas credenciais serão utilizadas na configuração e ativação do Elgin TEF Hub no computador do cliente.
+
+💻 7. Instalação e ativação do Elgin TEF Hub no Windows
+
+Com as credenciais em mãos (CNPJ e ID Terminal), o próximo passo é realizar a instalação e ativação do Elgin TEF Hub no ambiente Windows.
+
+Acesse a documentação específica para seguir o procedimento:
+
+👉 [POS PIN — Instalação e ativação do Elgin TEF Hub no Windows](https://github.com/ElginDeveloperCommunity/ElginTEFHUB/wiki/%5BPOS-PIN%5D-Instala%C3%A7%C3%A3o-e-ativa%C3%A7%C3%A3o-no-Windows)
+
+Siga todas as orientações descritas na documentação para concluir a configuração.
+
+✅ 8. Conclusão
+
+Pronto! Com esses procedimentos, você terá concluído a preparação da Smart POS para utilização com a solução Elgin TEF Hub — POS PIN.
+
+Agora, o ambiente estará preparado para avançar com a integração entre o sistema de PDV e a Smart POS.
+
+⭐ 9. Boas práticas para utilização da Smart POS
+
+Para garantir uma melhor experiência ao cliente e evitar problemas durante a utilização da solução, recomendamos seguir as boas práticas abaixo:
+
+<img width="720" height="850" alt="Boas práticas para Smart POS" src="https://github.com/user-attachments/assets/09f5b36d-dbcb-4284-b68d-f7002bea1e14" />
+
+Lembre-se: manter o terminal atualizado, conectado à internet e com bateria suficiente contribui para o bom funcionamento da solução.
+
+Em caso de dúvidas ou dificuldades durante qualquer etapa do processo, entre em contato com o suporte Elgin.
+
+
 ## ✅ 6. Checklist de validação
 
 Antes de iniciar a utilização da solução POS PIN, confira os seguintes itens:
