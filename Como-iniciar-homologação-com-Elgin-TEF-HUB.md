@@ -133,10 +133,9 @@ Após concluir a ativação da Smart POS, entre em contato com o suporte técnic
 - CNPJ: 14200166000166
 - ID do Terminal: deixar em branco.
 
-Atenção – Ativação Linux:
+**Atenção ⚠️ – Ativação Linux:**
 
 Após realizar a ativação e executar uma venda de teste, poderá ser apresentado o erro 0240.
-
 Nesse caso, o parceiro deverá acionar o suporte de Homologação Elgin e encaminhar o hostname do computador utilizado nos testes para que seja realizada a liberação necessária.
 
 ---
