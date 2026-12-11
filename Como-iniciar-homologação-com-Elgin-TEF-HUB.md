@@ -30,10 +30,10 @@ A solução disponibiliza diferentes modalidades de integração, permitindo que
 
 ### Modalidades de integração disponíveis
 
-- TEF via DLL: integração por meio de biblioteca disponibilizada pela Elgin, permitindo a comunicação direta entre o sistema do parceiro e o TEF Hub.
-- Troca de arquivos: integração utilizando o Gerenciador Padrão Elgin, por meio da geração e leitura de arquivos de comunicação.
-- TEF Web: integração por meio de comunicação via Web.
-- TEF Android: integração destinada a aplicações desenvolvidas para o sistema operacional Android.
+- **TEF via DLL:** integração por meio de biblioteca disponibilizada pela Elgin, permitindo a comunicação direta entre o sistema do parceiro e o TEF Hub.
+- **Troca de arquivos:** integração utilizando o Gerenciador Padrão Elgin, por meio da geração e leitura de arquivos de comunicação.
+- **TEF Web:** integração por meio de comunicação via Web.
+- **TEF Android:** integração destinada a aplicações desenvolvidas para o sistema operacional Android.
 
 ---
 
