@@ -188,6 +188,10 @@ Para utilizar o Elgin TEF Hub em conjunto com o sistema de automação comercial
 
 O objetivo é validar a integração, garantindo que as operações de pagamento sejam executadas corretamente e que o sistema esteja preparado para trabalhar com a solução.
 
+**OBS:** Para o processo de homologação é necessário você ter um pinpad ou SmartPOS para realização dos testes necessários.
+No ambiente de homologação não é disponibilizado venda digitada (sem PINPAD).
+
+
 ### Etapas da homologação
 
 **1. Instalação e ativação**
