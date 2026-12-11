@@ -262,8 +262,9 @@ Importante: Em casos de erro 0240 na ativação Linux, encaminhar também o host
 | Documentação TEF Web | [Acessar](https://elgindevelopercommunity.github.io/group__g14.html) |
 | Documentação TEF Android | [Acessar](https://elgindevelopercommunity.github.io/group__idh1.html) |
 | Manual de instalação Windows | [Acessar](https://elgindevelopercommunity.github.io/group__idh1.html) |
-| Roteiro de homologação | [Preencher formulário](https://forms.office.com/r/NkYti38dfc) |
 | Adquirencias e Bandeiras aceitas | [Acessar](https://docs.google.com/spreadsheets/u/0/d/e/2PACX-1vSwSBblaOyk5WydiGHspGU77Wacscm8JbNX79PshbuyN8zmYsbS-OZXjHM5DXy83cw6IAog7UmFJVLt/pubhtml?pli=1#gid=321797834) |
+| Roteiro de homologação | [Preencher formulário](https://forms.office.com/r/NkYti38dfc) |
+
 
 ---
 
