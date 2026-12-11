@@ -190,6 +190,7 @@ O objetivo é validar a integração, garantindo que as operações de pagamento
 
 **OBS:** Para o processo de homologação é necessário você ter um pinpad ou SmartPOS para realização dos testes necessários.
 No ambiente de homologação não é disponibilizado venda digitada (sem PINPAD).
+[clique aqui para ver os modelos de pinpad compativeis](https://docs.google.com/spreadsheets/d/e/2PACX-1vSwSBblaOyk5WydiGHspGU77Wacscm8JbNX79PshbuyN8zmYsbS-OZXjHM5DXy83cw6IAog7UmFJVLt/pubhtml#gid=1250024031)
 
 
 ### Etapas da homologação
@@ -262,6 +263,7 @@ Importante: Em casos de erro 0240 na ativação Linux, encaminhar também o host
 | Documentação TEF Android | [Acessar](https://elgindevelopercommunity.github.io/group__idh1.html) |
 | Manual de instalação Windows | [Acessar](https://elgindevelopercommunity.github.io/group__idh1.html) |
 | Roteiro de homologação | [Preencher formulário](https://forms.office.com/r/NkYti38dfc) |
+| Adquirencias e Bandeiras aceitas | [Acessar](https://docs.google.com/spreadsheets/u/0/d/e/2PACX-1vSwSBblaOyk5WydiGHspGU77Wacscm8JbNX79PshbuyN8zmYsbS-OZXjHM5DXy83cw6IAog7UmFJVLt/pubhtml?pli=1#gid=321797834) |
 
 ---
 
